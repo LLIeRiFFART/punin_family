@@ -21,7 +21,7 @@
     const xs=nodes.map(n=>n.x);
     return (Math.min(...xs)+Math.max(...xs))/2;
   };
-  const order=['sergey','lyalya','georgiy','gala','vlad','as','adel','victor','vs','vsh'];
+  const order=['sergey','lyalya','valentin_protopopov','vera_shnurov','georgiy','gala','vlad','as','adel','victor','vs','vsh'];
   const priority=id=>order.includes(id)?order.indexOf(id):order.length;
 
   // Если нескольким семьям тесно, разводим их симметрично.
@@ -78,8 +78,12 @@
     // при переходе от общего вида к любой из четырёх ветвей.
     const upperPitch=2*Math.max(116,...row(-2).map(n=>n.w))+gap+20;
     for(let i=-1;i>=low;i--){
-      const groups=familiesAt(i).map(({parents,children})=>{
+      const familyGroups=familiesAt(i);
+      // Общая мать может быть известна у двух детей с разным набором известных родителей.
+      // Для позиционирования используем одну карточку, связи с каждым ребёнком рисуем отдельно.
+      const groups=familyGroups.filter(g=>!familyGroups.some(h=>h.parents.length>g.parents.length&&g.parents.every(n=>h.parents.includes(n)))).map(({parents,children})=>{
         const pair=parents.slice().sort((a,b)=>({m:0,u:1,f:2})[a.p.sex]-({m:0,u:1,f:2})[b.p.sex]);
+        if(pair.some(n=>n.id==='slot_gala_f'))pair.sort((a,b)=>+(b.id==='slot_gala_f')-+(a.id==='slot_gala_f'));
         const before=pair.length===1?pair[0].w/2:pair[0].w+gap/2;
         const after=pair.length===1?before:pair.at(-1).w+gap/2;
         return {pair,before,after,x:middle(children)};
@@ -87,10 +91,11 @@
       if(!side&&i===-1&&groups.length===4){
         const outer=2*upperPitch+step/2;
         // Центральная пара остаётся ровно над двумя дочерьми.
-        groups.forEach((g,j)=>g.x=[-outer,-step,step,outer][j]);
+        const origin=groups[2].x-step;
+        groups.forEach((g,j)=>g.x=j===3&&g.pair.some(n=>n.id==='slot_victor_m')?g.x:origin+[-outer,-step,step,outer][j]);
       }
-      if(i===-2){
-        const origin=side?middle(row(-1)):0;
+      if(i===-2&&side){
+        const origin=middle(row(-1));
         groups.forEach((g,j)=>g.x=origin+(j-(groups.length-1)/2)*upperPitch);
       }
       spaceOut(groups,i===-1?32:20);
