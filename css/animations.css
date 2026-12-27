@@ -1,0 +1,26 @@
+/* Переходы и наведение */
+@media (prefers-reduced-motion:no-preference){
+  button,a,.btn,.avatar,.views>button svg,.thumbs button,.directory-item{
+    transition:background-color .2s,color .2s,border-color .2s,box-shadow .2s,opacity .2s,transform .24s cubic-bezier(.2,.7,.26,1);
+  }
+  .ease-map{transition:transform .33s cubic-bezier(.23,.76,.27,1)}
+  .menu{animation:menu-in .2s ease-out}
+  dialog[open]::backdrop{animation:veil .2s ease-out}
+  dialog[open].out::backdrop{animation:veil .15s ease-in backwards reverse}
+  .thumbs{scroll-behavior:smooth}
+  .btn:active,.icon-btn:active,.zoom-bar button:active{scale:.97}
+  @keyframes menu-in{from{opacity:0;transform:translateY(-5px) scale(.995)}}
+  @keyframes veil{from{opacity:0}}
+}
+@media (hover:hover){
+  .nav-tab:not(.active):hover,.zoom-bar button:hover,#viewer .icon-btn:hover{background-color:#fff1;color:white}
+  .person:hover{background:#f4f1ff}
+  .directory-item:hover{transform:translateY(-3px);background:white}
+  .person:hover .avatar{transform:scale(1.04)}
+  .btn.secondary:hover{background:#343c56;border-color:#ffffff4f}
+  .icon-btn:hover{background:#e4e2f4;color:#302943}
+  .thumbs button:hover{opacity:1}
+}
+@media(prefers-reduced-motion:reduce){
+  *{scroll-behavior:auto!important;transition:none!important;animation:none!important}
+}

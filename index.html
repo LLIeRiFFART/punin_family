@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data: blob:; font-src 'self' file: data:; script-src 'self' file:; connect-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Родословная Пуниных</title>
+  <link rel="icon" href="img/tree.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+<div id="kin">
+<header class="top">
+  <button type="button" class="brand" data-act="home" aria-label="Родословная" title="К началу дерева"><img src="img/tree.svg" alt=""><span>Родословная</span></button>
+  <nav aria-label="Разделы">
+    <button data-act="tree" class="nav-tab active"><i data-icon="Network"></i>Древо</button>
+    <button data-act="people" class="nav-tab"><i data-icon="UsersRound"></i>Люди</button>
+  </nav>
+  <div class="views">
+    <button class="btn secondary" data-act="view" aria-expanded="false" aria-controls="modes" title="Фильтры"><i data-icon="SlidersHorizontal"></i><span>Вся семья</span><i data-icon="ChevronDown"></i></button>
+    <div class="menu" id="modes" hidden></div>
+  </div>
+</header>
+<main>
+  <section class="overview">
+    <div class="heading" aria-live="polite"><h1 id="treeTitle"></h1><div id="counts"></div></div>
+  </section>
+  <section id="tree" aria-label="Генеалогическое дерево">
+    <div id="board"><div id="map"></div></div>
+    <div class="tree-footer">
+      <div class="zoom-bar">
+        <button title="Уменьшить" data-act="minus" aria-label="Уменьшить"><i data-icon="Minus"></i></button>
+        <button title="Масштаб 100%" data-act="actual" id="scale">100%</button>
+        <button title="Увеличить" data-act="plus" aria-label="Увеличить"><i data-icon="Plus"></i></button>
+        <b></b>
+        <button title="Вписать в экран" data-act="fit" aria-label="Вписать в экран"><i data-icon="Scan"></i></button>
+        <button title="К выбранному человеку" data-act="center" aria-label="К выбранному человеку"><i data-icon="LocateFixed"></i></button>
+      </div>
+    </div>
+  </section>
+  <section id="people" hidden aria-label="Родственники"></section>
+</main>
+<dialog id="panel" aria-label="Карточка человека"></dialog>
+<dialog id="viewer" aria-label="Просмотр вложения"></dialog>
+<div id="toast" role="status" hidden></div>
+
+</div>
+<script src="data/family.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/lineage.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/animations.js"></script>
+<script src="js/tree.js"></script>
+<script src="js/profile.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
