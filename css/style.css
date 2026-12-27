@@ -169,7 +169,7 @@ h3{font-size:1.025rem;letter-spacing:-.025em;line-height:1.3;margin:0 0 14px}
 .person strong{flex-shrink:0;font-size:1.16rem;line-height:1.14;padding-bottom:2px;margin:6px 0 0;letter-spacing:-.033em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;max-width:100%;text-wrap:balance}
 .person strong.long{font-size:1.04rem}
 .person .years{margin-top:1px;font-size:.98rem;letter-spacing:-.026em;color:#555e74;line-height:1.25;white-space:nowrap;font-variant-numeric:tabular-nums}
-.selected .person{background:#f3efff;box-shadow:inset 0 0 0 3px #7865c0,inset 0 0 0 5px #d8cfff,0 8px 28px #12163144}
+.selected .person,.directory-item.selected{background:#f3efff;box-shadow:inset 0 0 0 3px #7865c0,inset 0 0 0 5px #d8cfff,0 8px 28px #12163144}
 .clip{position:absolute;right:9px;top:10px;color:#737c95;display:grid;place-items:center}
 .dense .person .avatar{--size:41px}
 .dense .person strong{margin-top:4px}
@@ -422,3 +422,18 @@ h3{font-size:1.025rem;letter-spacing:-.025em;line-height:1.3;margin:0 0 14px}
   .entry{display:block}
   .biography{gap:13px}
 }
+
+/* Даты и девичьи фамилии остаются видимыми даже в плотном дереве. */
+.person .maiden{font-size:.82rem;color:#555e74;line-height:1.15;max-width:100%;white-space:nowrap}
+.person .years{font-size:.82rem;display:flex;flex-wrap:wrap;justify-content:center;gap:2px 4px;line-height:1.15}
+.person .years span{white-space:nowrap}
+.person:has(.maiden) .avatar,.person:has(.years span:nth-child(2)) .avatar{--size:40px}
+.dense .person:has(.maiden) .avatar,.dense .person:has(.years span:nth-child(2)) .avatar{--size:32px}
+.person:has(.maiden) strong{margin-top:3px}
+.identity .death-date{margin-top:3px}
+
+/* Диапазон дат компактный, с переносом только между датами. */
+.person .years:has(.date-first){font-size:.76rem;column-gap:3px;letter-spacing:-.035em}
+
+/* Номер брака — небольшой контрастный знак на сердечке. */
+.knot .marriage-number{position:absolute;top:-4px;right:-4px;display:grid;place-items:center;width:14px;height:14px;border-radius:50%;background:#f5bbd0;color:#262a40;border:1px solid #272e49;font-size:10px;font-weight:800;line-height:1;font-variant-numeric:tabular-nums}

@@ -7,11 +7,13 @@
   const icon=(name,size=20)=>'<svg aria-hidden="true" width="'+size+'" height="'+size+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+(FamilyIcons[name]||'')+'</svg>';
   const only=(act,label,svg)=>'<button type="button" class="icon-btn" data-act="'+act+'" title="'+esc(label)+'" aria-label="'+esc(label)+'">'+icon(svg)+'</button>';
   const person=id=>K.family.people.find(p=>p.id===id);
-  const short=p=>[p.first,p.last].filter(Boolean).join(' ')||p.nick||p.label;
-  const full=p=>[p.last,p.first,p.middle].filter(Boolean).join(' ')||p.nick||p.label;
-  const year=v=>v?(/≈|около|ок\./i.test(v)?'≈ ':'')+(v.match(/\d{4}/)?.[0]||v):'';
-  const years=p=>p.died?(year(p.born)?year(p.born)+' — ':'ум. ')+year(p.died):year(p.born);
+  const surname=p=>[p.last,p.maiden?'('+p.maiden+')':''].filter(Boolean).join(' ');
+  const short=p=>[p.first,surname(p)].filter(Boolean).join(' ')||p.nick||p.label;
+  const full=p=>[p.last,p.first,p.middle].filter(Boolean).join(' ')+(p.maiden?' ('+p.maiden+')':'')||p.nick||p.label;
+  const diedLabel=p=>p.sex==='f'?'Умерла':p.sex==='m'?'Умер':'Смерть:';
+  const years=p=>p.born&&p.died?p.born+' - '+p.died:p.died?diedLabel(p)+(/^\d{4}$/.test(p.died)?' в ':' ')+p.died:p.born;
   const textDate=d=>d.replace(/(\d{1,2})\.(\d{1,2})\.(\d{4})/,(s,a,b,y)=>Number(a)+' '+['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря'][+b-1]+' '+y);
+  const countPeople=people=>people.length+(people.some(p=>p.id==='twins')?1:0);
   const count=(n,a,b,c)=>n+' '+(n%10===1&&n%100!==11?a:[2,3,4].includes(n%10)&&!(n%100>=12&&n%100<=14)?b:c);
   function face(p,usePhoto=true){
     const photo=usePhoto&&p.gallery.find(x=>x.kind==='photo');
@@ -26,8 +28,8 @@
   function directoryList(){
     const list=[...(K.side?K.scope.record:K.family.people)].sort((a,b)=>full(a).localeCompare(full(b),'ru'));
     directory.innerHTML=list.map(p=>{
-      const yearsText=[p.maiden?'урожд. '+p.maiden:'',years(p)].filter(Boolean).join(' · ');
-      return '<button type="button" class="directory-item" data-person="'+p.id+'">'+face(p)+
+      const yearsText=years(p);
+      return '<button type="button" class="directory-item'+(p.id===K.focus?' selected':'')+'" aria-current="'+(p.id===K.focus)+'" data-person="'+p.id+'">'+face(p)+
         '<span><strong>'+esc(full(p))+'</strong><small>'+esc(yearsText)+'</small></span></button>';
     }).join('');
     directory.scrollTop=0;
@@ -52,9 +54,9 @@
     const people=K.tab==='people',scope=K.scope=K.diagram(f,K.side,K.focus);
     if(!scope.record.some(p=>p.id===K.focus))K.focus=K.side||f.home;
     const current=K.side?short(person(K.side)):'Вся семья';
-    const title=K.focus!==f.home||K.side||K.located?short(person(K.focus)):f.title;
+    const title=K.focus!==f.home||K.side||K.located||K.explicitFocus?short(person(K.focus)):f.title;
     q('#treeTitle').textContent=people?(K.side?current:'Люди'):title;
-    q('#counts').innerHTML='<span>'+count(scope.generations,'поколение','поколения','поколений')+'</span><b></b><span>'+count(people&&!K.side?f.people.length:scope.record.length,'человек','человека','человек')+'</span>';
+    q('#counts').innerHTML='<span>'+count(scope.generations,'поколение','поколения','поколений')+'</span><b></b><span>'+count(countPeople(people&&!K.side?f.people:scope.record),'человек','человека','человек')+'</span>';
     q('span',viewButton).textContent=current;
     viewButton.setAttribute('aria-label','Фильтры · '+current);
     viewButton.classList.toggle('filtered',!!K.side);
@@ -62,8 +64,21 @@
     directory.hidden=!people;tree.hidden=people;
     if(people)directoryList();else K.drawTree();
   }
+  // Выбор не перерисовывает холст и не сбрасывает масштаб или положение.
+  function selectPerson(id){
+    const p=person(id);
+    if(!p)return;
+    K.focus=id;K.explicitFocus=true;
+    if(K.tab==='tree')q('#treeTitle').textContent=short(p);
+    K.selectTreeFocus(id);
+    all('.directory-item',directory).forEach(el=>{
+      const selected=el.dataset.person===id;
+      el.classList.toggle('selected',selected);
+      el.setAttribute('aria-current',String(selected));
+    });
+  }
   function chooseLine(id=''){
-    K.side=id;K.focus=id||K.family.home;K.located=false;
+    K.side=id;K.focus=id||K.family.home;K.located=false;K.explicitFocus=false;
     closeMenus();render();
   }
   function modal(type,html,close){
@@ -71,7 +86,7 @@
     panel.className='dialog '+type;
     panel.innerHTML=html;K.fx.show(panel);
   }
-  Object.assign(K,{q,all,esc,icon,only,person,short,full,years,textDate,face,panel,viewer,modal,render,actions:{},tab:'tree',located:false,side:''});
+  Object.assign(K,{q,all,esc,icon,only,person,short,full,years,textDate,face,panel,viewer,modal,render,selectPerson,actions:{},tab:'tree',located:false,side:''});
   async function start(){
     K.family=await K.store.load();K.focus=K.family.home;
     all('[data-icon]').forEach(el=>el.outerHTML=icon(el.dataset.icon));
@@ -100,7 +115,7 @@
       if(act==='view'){modeMenu();return}
       closeMenus();
       if(side!==undefined){chooseLine(side);viewButton.focus({preventScroll:true});return}
-      if(id||slot){K.profile(id||slot);return}
+      if(id||slot){if(id)selectPerson(id);K.profile(id||slot);return}
       if(panel.open){if(act==='close')K.close();else K.actions[act]?.(el);return}
       if(act==='home'){K.tab='tree';chooseLine();return}
       if(act==='people'||act==='tree'){K.tab=act;render()}

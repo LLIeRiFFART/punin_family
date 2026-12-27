@@ -58,21 +58,32 @@
         const hasFile=p.gallery.some(g=>g.kind==='document');
         const attach=hasFile?'<span class="clip" title="Документы">'+icon('Paperclip',16)+'</span>':'';
         const name=p.first&&p.last?esc(p.first)+'<br>'+esc(p.last):esc(title);
+        const maiden=p.maiden?'<span class="maiden">('+esc(p.maiden)+')</span>':'';
         const date=years(p);
+        const dates=p.born&&p.died?'<span class="date-first">'+esc(p.born)+' -</span><span>'+esc(p.died)+'</span>':esc(date);
         return '<div class="seat'+selected+(small?' child-seat':'')+'" style="'+style+'">'+
-          '<button class="person" data-person="'+id+'" aria-label="'+esc([title,date].filter(Boolean).join(' '))+'">'+attach+face(p)+
-          '<strong class="'+(title.length>19?'long':'')+'">'+name+'</strong>'+(date?'<span class="years">'+esc(date)+'</span>':'')+'</button></div>';
+          '<button class="person" aria-current="'+(id===focus)+'" data-person="'+id+'" aria-label="'+esc([title,date].filter(Boolean).join(' '))+'">'+attach+face(p)+
+          '<strong class="'+(title.length>19?'long':'')+'">'+name+'</strong>' +maiden+(dates?'<span class="years">'+dates+'</span>':'')+'</button></div>';
       }).join('');
       const tags=badges.map(b=>{
-        const title=esc(b.caption||{parents:'Родители',sibling:'Брат или сестра',partner:'Супруги',kin:'Родственники'}[b.kind]);
+        const title=esc(b.marriage?b.marriage+'-й брак':b.caption||{parents:'Родители',sibling:'Брат или сестра',partner:'Супруги',kin:'Родственники'}[b.kind]);
         const link=b.kind==='sibling'||b.kind==='kin';
         const glyph=link?'UsersRound':'Heart';
-        return '<span class="knot '+(link?'same':'couple')+'" data-left="'+b.a+'" data-right="'+b.b+'" style="top:'+b.y+'px;left:'+b.x+'px" title="'+title+'">'+icon(glyph,16)+'</span>';
+        return '<span class="knot '+(link?'same':'couple')+'" data-left="'+b.a+'" data-right="'+b.b+'" style="top:'+b.y+'px;left:'+b.x+'px" title="'+title+'">'+icon(glyph,16)+(b.marriage?'<span class="marriage-number">'+b.marriage+'</span>':'')+'</span>';
       }).join('');
       map.innerHTML='<svg class="wires" aria-hidden="true">'+lines.map(l=>'<path class="'+l.type+'" d="'+l.d+'"'+(l.dash?' stroke-dasharray="5 6"':'')+'/>').join('')+'</svg>'+tags+seats;
       reset(false,true);
       if(animate)K.fx.cards(map);
     }
+    K.selectTreeFocus=id=>{
+      const chosen=plan?.all.find(n=>n.id===id);
+      if(chosen)plan.center=chosen;
+      map.querySelectorAll('.seat .person').forEach(el=>{
+        const selected=el.dataset.person===id;
+        el.closest('.seat').classList.toggle('selected',selected);
+        el.setAttribute('aria-current',String(selected));
+      });
+    };
     K.drawTree=draw;
     K.zoomAction=op=>{
       if(!plan)return;

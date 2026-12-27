@@ -48,7 +48,7 @@
     const pivot=levels.get(side||order.find(id=>levels.has(id))||focus)||0;
     for(const p of people){
       const level=levels.get(p.id)-pivot;
-      const small=!p.empty&&p.sex==='u'&&!p.first&&!p.last&&!p.nick&&!p.born&&!p.gallery?.length;
+      const small=!p.empty&&p.id!=='twins'&&p.sex==='u'&&!p.first&&!p.last&&!p.nick&&!p.born&&!p.gallery?.length;
       const n={id:p.id,p,level,x:0,y:0,w:p.empty?116:W,h:p.empty?64:small?72:H,small};
       n.before=n.after=n.w/2;
       if(!rows.has(level))rows.set(level,[]);
@@ -81,13 +81,25 @@
       const familyGroups=familiesAt(i);
       // Общая мать может быть известна у двух детей с разным набором известных родителей.
       // Для позиционирования используем одну карточку, связи с каждым ребёнком рисуем отдельно.
-      const groups=familyGroups.filter(g=>!familyGroups.some(h=>h.parents.length>g.parents.length&&g.parents.every(n=>h.parents.includes(n)))).map(({parents,children})=>{
+      let groups=familyGroups.filter(g=>!familyGroups.some(h=>h.parents.length>g.parents.length&&g.parents.every(n=>h.parents.includes(n)))).map(({parents,children})=>{
         const pair=parents.slice().sort((a,b)=>({m:0,u:1,f:2})[a.p.sex]-({m:0,u:1,f:2})[b.p.sex]);
         if(pair.some(n=>n.id==='slot_gala_f'))pair.sort((a,b)=>+(b.id==='slot_gala_f')-+(a.id==='slot_gala_f'));
         const before=pair.length===1?pair[0].w/2:pair[0].w+gap/2;
         const after=pair.length===1?before:pair.at(-1).w+gap/2;
         return {pair,before,after,x:middle(children)};
       }).sort((a,b)=>a.x-b.x);
+      // Два брака с общим супругом: единая плашка Зои между её мужьями.
+      const sh=groups.filter(g=>g.pair.some(n=>n.id==='slot_gala_f'));
+      if(sh.length===2&&sh.every(g=>g.pair.length===2)){
+        const pair=['bazhenov','slot_gala_f','kostya'].map(id=>nodes.get(id));
+        if(pair.every(Boolean)){
+          const [a,b,c]=pair;
+          const before=b.w/2+gap+a.w,after=b.w/2+gap+c.w;
+          const leftGroup=sh.find(g=>g.pair.includes(a)),rightGroup=sh.find(g=>g.pair.includes(c));
+          const x=(leftGroup.x+(b.w+gap)/2+rightGroup.x-(b.w+gap)/2)/2;
+          groups=groups.filter(g=>!sh.includes(g)).concat({pair,before,after,x,shared:true}).sort((a,b)=>a.x-b.x);
+        }
+      }
       if(!side&&i===-1&&groups.length===4){
         const outer=2*upperPitch+step/2;
         // Центральная пара остаётся ровно над двумя дочерьми.
@@ -110,7 +122,18 @@
           for(const g of groups.slice().reverse()){g.x=Math.min(cursor-g.after,g.x);cursor=g.x-g.before-20}
         }
       }
-      for(const {pair,x} of groups){
+      // Ось родителей Андрея совпадает с центром его карточки.
+      // Сдвигаем ряд целиком, чтобы не нарушить интервалы между парами.
+      const centered=groups.find(g=>g.pair.some(n=>n.id==='slot_adel_m_m')&&g.pair.some(n=>n.id==='slot_adel_m_f'));
+      if(centered&&nodes.has('andrei')){
+        const delta=nodes.get('andrei').x-centered.x;
+        groups.forEach(g=>g.x+=delta);
+      }
+      for(const {pair,x,shared} of groups){
+        if(shared){
+          const [a,b,c]=pair;b.x=x;a.x=x-(a.w+b.w)/2-gap;c.x=x+(b.w+c.w)/2+gap;
+          continue;
+        }
         if(pair.length===1)pair[0].x=x;
         else if(pair.length===2){
           pair[0].x=x-(gap+pair[0].w)/2;
@@ -127,7 +150,7 @@
       const current=row(i),placed=new Set();
       for(const {parents,children} of familiesAt(i-1)){
         const center=parentCenter(parents);
-        const rank=n=>({anna:-1,vsd:-1,brother:-1,father:1,vsson:1,artem:1})[n.id]||0;
+        const rank=n=>({twins:-1,anna:-1,vsd:-1,brother:-1,father:1,vsson:1,artem:1})[n.id]||0;
         const sibs=children.slice().sort((a,b)=>rank(a)-rank(b));
         sibs.forEach((n,j)=>{
           n.x=center+(j-(sibs.length-1)/2)*step;placed.add(n.id);
@@ -170,7 +193,7 @@
     for(const n of all){n.x-=axis;n.y-=height/2}
     const line=(d,type='',dash=false)=>lines.push({d,type,dash});
     const pairs=new Set();
-    function bridge(a,b,kind,caption='',dash=false){
+    function bridge(a,b,kind,caption='',dash=false,marriage){
       const k=key([a,b]);
       if(pairs.has(k))return;
       pairs.add(k);
@@ -186,7 +209,7 @@
         return;
       }
       line('M'+right(a)+' '+y+'H'+left(b),type,dash);
-      badges.push({x,y,kind,caption,a:a.id,b:b.id});
+      badges.push({x,y,kind,caption,a:a.id,b:b.id,...(marriage?{marriage}:{})});
     }
     function elbow(x,y,u,v,mid,type,dash){
       if(x===u){line('M'+x+' '+y+'V'+v,type,dash);return}
@@ -198,7 +221,7 @@
     for(const {parents,children} of families.values()){
       const [a,b]=parents;
       const rel=b&&relation(a,b);
-      if(b)bridge(a,b,rel?.kind==='partner'?'partner':'parents',rel?.note||'');
+      if(b)bridge(a,b,rel?.kind==='partner'?'partner':'parents',rel?.note||'',false,rel?.marriage);
       const x=parentCenter(parents),y=b?a.y:a.y+a.h/2;
       const mid=bounds.get(children[0].level).top-height/2-rowGap/2;
       const type=parents.some(n=>n.p.empty)?'vacant':'';
@@ -212,7 +235,7 @@
       // Один общий ствол и симметричная развилка вместо отдельных пересекающихся линий.
       const l=kids[0],r=kids.at(-1),cx=middle(kids);
       const radius=Math.min(10,rowGap/4,(r.x-l.x)/4);
-      elbow(x,y,cx,mid,(y+mid)/2,type,dash);
+      elbow(x,y,cx,mid,mid-rowGap/4,type,dash);
       line('M'+l.x+' '+top(l)+'V'+(mid+radius)+'Q'+l.x+' '+mid+' '+(l.x+radius)+' '+mid+
         'H'+(r.x-radius)+'Q'+r.x+' '+mid+' '+r.x+' '+(mid+radius)+'V'+top(r),type,dash);
       for(const n of kids.slice(1,-1))line('M'+n.x+' '+mid+'V'+top(n),type,dash);
@@ -220,7 +243,7 @@
     for(const e of lateral){
       const a=nodes.get(e.a),b=nodes.get(e.b);
       if(e.kind==='sibling'&&above(a).some(n=>above(b).includes(n)))continue;
-      bridge(a,b,e.kind,e.note,e.uncertain);
+      bridge(a,b,e.kind,e.note,e.uncertain,e.marriage);
     }
     return {all,lines,badges,branches,width,height,center:nodes.get(focus)||all[0]};
   }

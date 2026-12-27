@@ -81,12 +81,12 @@
     const value=s=>s?esc(s):'<span class="unknown">—</span>';
     const line=(label,s)=>'<div class="entry"><dt>'+esc(label)+'</dt><dd>'+value(s)+'</dd></div>';
     const forms=(m,f,u)=>p.sex==='f'?f:p.sex==='m'?m:u;
-    const birth=[textDate(p.born),p.birthplace].filter(Boolean).join(' · ');
-    const death=[textDate(p.died),p.deathplace].filter(Boolean).join(' · ');
-    const dates=[birth,death&&!birth?'Смерть · '+death:death].filter(Boolean).map(esc).join(' <span class="time-dash">—</span> ');
-    const names=[p.maiden?'При рождении — '+p.maiden:'',
+    const date=K.years(p);
+    const dates=date?'<p class="life-dates">'+esc(date)+'</p>':'<p class="life-dates">Рождение: '+value('')+'</p><p class="life-dates death-date">Смерть: '+value('')+'</p>';
+    const locations=[p.birthplace?'Место рождения — '+p.birthplace:'',p.deathplace?'Место смерти — '+p.deathplace:''].filter(Boolean);
+    const names=[
       p.nick&&full(p)!==p.nick&&p.nick.toLowerCase().replaceAll('ё','е')!==p.first.toLowerCase().replaceAll('ё','е')?'В семье — '+p.nick:''].filter(Boolean);
-    const facts=[p.bio,p.places?'Места жизни — '+p.places:'',p.grave?'Захоронение — '+p.grave:''].filter(Boolean);
+    const facts=[p.bio,...locations,p.places?'Места жизни — '+p.places:'',p.grave?'Захоронение — '+p.grave:''].filter(Boolean);
     const allReview=docs.length>0&&docs.every(m=>m.review);
     const links=docs.map(it=>'<a class="source-link" href="'+esc(store.url(it.path))+'" data-file="'+items.indexOf(it)+'">'+icon('FileText',18)+
       '<span>'+esc(it.title)+'</span>'+(it.review&&!allReview?'<small>Для сверки</small>':'')+'</a>').join('');
@@ -97,7 +97,7 @@
     const html='<div class="profile-shell"><div class="profile-top">'+header+'</div>'+
       '<div class="gallery"><div class="showcase"></div>'+film+'</div>'+
       '<div class="about"><div class="about-scroll"><div class="identity"><h2>'+esc(full(p))+'</h2>'+
-      (dates?'<p class="life-dates">'+dates+'</p>':'')+(names.length?'<p>'+esc(names.join(' · '))+'</p>':'')+'</div>'+
+      dates+(names.length?'<p>'+esc(names.join(' · '))+'</p>':'')+'</div>'+
       '<dl class="biography">'+line(forms('Где учился','Где училась','Образование'),p.education)+
       line(forms('Кем работал','Кем работала','Работа'),p.occupation)+
       line('Факты из жизни',facts.join('\n'))+'</dl>'+sources+'</div></div></div>';

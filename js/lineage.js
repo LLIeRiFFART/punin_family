@@ -24,6 +24,8 @@ window.Kin = window.Kin || {};
       }
       for(const id of children)for(const e of f.edges)if(isParent(e)&&e.a===id)children.add(e.b);
       for(const id of collateral)for(const e of f.edges){
+        // Показываем второго родителя в семье с общим предком, не его родословную.
+        if(isParent(e)&&e.b===id&&f.edges.some(k=>isParent(k)&&k.b===id&&ancestors.has(k.a)))shown.add(e.a);
         if(isParent(e)&&e.a===id)collateral.add(e.b);
         if(e.kind==='partner'&&(e.b===id||e.a===id))shown.add(e.b===id?e.a:e.b);
       }
@@ -42,7 +44,7 @@ window.Kin = window.Kin || {};
   }
   // Подпись относится к ближайшему известному члену семьи.
   // Для имён без заданной формы показываем исходное написание.
-  const genitive={Зоя:'Зои',Игнат:'Игната',Евдокия:'Евдокии',Андрей:'Андрея',Ольга:'Ольги',Константин:'Константина',Галина:'Галины',Владимир:'Владимира',Виктор:'Виктора',Адель:'Адель'};
+  const genitive={Зоя:'Зои',Игнат:'Игната',Евдокия:'Евдокии',Андрей:'Андрея',Ольга:'Ольги',Константин:'Константина',Галина:'Галины',Владимир:'Владимира',Виктор:'Виктора',Адель:'Адель',Василий:'Василия',Илья:'Ильи',Пелагея:'Пелагеи',Макар:'Макара',Антонина:'Антонины',Омельян:'Омельяна'};
   function slotText(f,id){
     const seats=new Map(f.slots.map(s=>[s.id,s]));
     const slot=seats.get(id);
