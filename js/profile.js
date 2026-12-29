@@ -90,8 +90,10 @@
     const allReview=docs.length>0&&docs.every(m=>m.review);
     const links=docs.map(it=>'<a class="source-link" href="'+esc(store.url(it.path))+'" data-file="'+items.indexOf(it)+'">'+icon('FileText',18)+
       '<span>'+esc(it.title)+'</span>'+(it.review&&!allReview?'<small>Для сверки</small>':'')+'</a>').join('');
+    const check=K.family.research?.[id];
+    const report=check?'<a class="source-link" target="_blank" rel="noopener noreferrer" href="research/index.html#'+esc(id)+'">'+icon('FileText',18)+'<span>Разбор и архивные источники</span></a>':'';
     const sources='<section class="citations"><h3>Источники'+(allReview?'<small class="source-status">Для сверки</small>':'')+'</h3>'+
-      (links||'<span class="unknown">—</span>')+'</section>';
+      ((report+links)||'<span class="unknown">—</span>')+'</section>';
     const film=items.length>1?'<div class="thumbs">'+items.map((it,i)=>'<button data-act="thumb" data-index="'+i+'" title="'+esc(it.title)+'" aria-label="'+esc(it.title)+'">'+galleryItem(it)+'</button>').join('')+'</div>':'';
     const header=only('close','Закрыть карточку','X');
     const html='<div class="profile-shell"><div class="profile-top">'+header+'</div>'+
@@ -100,7 +102,7 @@
       dates+(names.length?'<p>'+esc(names.join(' · '))+'</p>':'')+'</div>'+
       '<dl class="biography">'+line(forms('Где учился','Где училась','Образование'),p.education)+
       line(forms('Кем работал','Кем работала','Работа'),p.occupation)+
-      line('Факты из жизни',facts.join('\n'))+'</dl>'+sources+'</div></div></div>';
+      line(check&&id!=='kostya'?'Сведения семьи':'Факты из жизни',facts.join('\n'))+(check?line('Архивная проверка · '+check.status,check.note):'')+'</dl>'+sources+'</div></div></div>';
     K.modal('profile',html);
     const main=q('.showcase'),strip=q('.thumbs');
     let active=0;
@@ -126,7 +128,7 @@
     q('.profile-shell').onkeydown=e=>{
       if(e.key==='ArrowLeft')select(active-1);if(e.key==='ArrowRight')select(active+1);
     };
-    K.all('.source-link').forEach(link=>link.onclick=e=>{
+    K.all('.source-link[data-file]').forEach(link=>link.onclick=e=>{
       e.preventDefault();select(+link.dataset.file);viewer(items,active,select);
     });
     K.actions={
