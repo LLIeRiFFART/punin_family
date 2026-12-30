@@ -31,15 +31,17 @@ window.Kin = window.Kin || {};
       }
       for(const ids of [ancestors,collateral,children])for(const id of ids)shown.add(id);
     }
+    for(const p of f.people)if(p.candidateFor&&shown.has(p.candidateFor))shown.add(p.id);
     const people=[...list.values()].filter(p=>shown.has(p.id));
     const edges=f.edges.filter(e=>shown.has(e.a)&&shown.has(e.b));
     const record=people.filter(p=>!p.empty);
     const start=side||f.home;
-    const levels=K.distances({edges},start);
-    for(const p of people)if(!levels.has(p.id)){
-      for(const [id,l] of K.distances({edges},p.id))levels.set(id,l);
+    const genealogical=edges.filter(e=>!['hypothesis','association'].includes(e.kind));
+    const levels=K.distances({edges:genealogical},start);
+    for(const p of people)if(!p.candidateFor&&!levels.has(p.id)){
+      for(const [id,l] of K.distances({edges:genealogical},p.id))levels.set(id,l);
     }
-    const generations=new Set(record.map(p=>levels.get(p.id))).size;
+    const generations=new Set(record.filter(p=>!p.candidateFor).map(p=>levels.get(p.id))).size;
     return {people,edges,record,levels,generations};
   }
   // Подпись относится к ближайшему известному члену семьи.

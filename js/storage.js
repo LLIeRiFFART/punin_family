@@ -48,7 +48,7 @@
       if(p.born&&p.died&&number(p.born)>number(p.died,true))throw Error('Дата смерти раньше рождения.');
     }
     for(const e of f.edges){
-      if(!ids.has(e.a)||!ids.has(e.b)||e.a===e.b||!['parent','grand','sibling','kin','partner'].includes(e.kind))throw Error('Проверьте связь с родственником.');
+      if(!ids.has(e.a)||!ids.has(e.b)||e.a===e.b||!['parent','grand','sibling','kin','partner','hypothesis','association'].includes(e.kind))throw Error('Проверьте связь с родственником.');
       const pair=[e.a,e.b].sort().join(':');
       if(pairs.has(pair))throw Error('У этих людей уже есть связь.');
       pairs.add(pair);

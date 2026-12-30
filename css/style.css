@@ -437,3 +437,19 @@ h3{font-size:1.025rem;letter-spacing:-.025em;line-height:1.3;margin:0 0 14px}
 
 /* Номер брака — небольшой контрастный знак на сердечке. */
 .knot .marriage-number{position:absolute;top:-4px;right:-4px;display:grid;place-items:center;width:14px;height:14px;border-radius:50%;background:#f5bbd0;color:#262a40;border:1px solid #272e49;font-size:10px;font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
+
+/* v15: отдельные исследовательские ветви, без присвоения родства или поколения. */
+.graph-content{position:absolute;left:0;top:0;width:0;height:0;overflow:visible}
+.wires .hypothesis{stroke:#e8bd83;stroke-width:2.25;opacity:.94}
+.wires .known-association{stroke:#cdbfff;opacity:.85}
+.knot.question{pointer-events:auto;width:26px;height:26px;background:#30283c;color:#ffdda9;border:1.5px solid #e8bd83;font-weight:800;font-size:17px;line-height:1;z-index:2}
+.research-seat .person{border:2px dashed #b99b70;background:#fffaf2}
+.research-seat.selected .person{background:#f3efff}
+.research-seat .person .avatar{--size:34px}
+.research-seat .person strong{font-size:1.04rem;line-height:1.12;margin-top:3px}
+.research-seat .person .candidate-patronymic{font-size:.76rem;color:#67606a;line-height:1.1}
+.research-seat .person .years{font-size:.76rem}
+.tree-footer{gap:12px;flex-wrap:wrap}
+.research-legend{font-size:.82rem;color:#e1cba9;display:flex;align-items:center;gap:7px;line-height:1.3}
+.research-legend b{display:grid;place-items:center;width:19px;height:19px;border-radius:50%;border:1px solid #e8bd83;color:#ffdda9}
+@media(max-width:520px){.tree-footer{gap:6px;flex-direction:column}.research-legend{font-size:.74rem}}

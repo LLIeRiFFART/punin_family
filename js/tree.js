@@ -33,7 +33,7 @@
         if(K.located)z=Math.max(1,z);
         if(K.located||z>fit){
           const move=(coord,size,side)=>-Math.sign(coord)*Math.min(Math.abs(coord*z),Math.max(0,(size*z-side)/2+24));
-          x=move(plan.center.x,plan.width,w);y=move(plan.center.y,plan.height,h);
+          x=move(plan.center.x-(plan.shiftX||0),plan.width,w);y=move(plan.center.y-(plan.shiftY||0),plan.height,h);
         }
       }
       place({x,y,z},smooth);
@@ -55,23 +55,26 @@
             '<strong>'+esc(role)+'</strong><span>'+esc(who)+'</span></button></div>';
         }
         const title=short(p);
+        const candidate=!!p.candidateFor;
         const hasFile=p.gallery.some(g=>g.kind==='document');
         const attach=hasFile?'<span class="clip" title="Документы">'+icon('Paperclip',16)+'</span>':'';
         const name=p.first&&p.last?esc(p.first)+'<br>'+esc(p.last):esc(title);
+        const extra=candidate&&p.middle?'<span class="candidate-patronymic">'+esc(p.middle)+'</span>':'';
         const maiden=p.maiden?'<span class="maiden">('+esc(p.maiden)+')</span>':'';
         const date=years(p);
         const dates=p.born&&p.died?'<span class="date-first">'+esc(p.born)+' -</span><span>'+esc(p.died)+'</span>':esc(date);
-        return '<div class="seat'+selected+(small?' child-seat':'')+'" style="'+style+'">'+
+        return '<div class="seat'+selected+(small?' child-seat':'')+(candidate?' research-seat':'')+'" style="'+style+'">'+
           '<button class="person" aria-current="'+(id===focus)+'" data-person="'+id+'" aria-label="'+esc([title,date].filter(Boolean).join(' '))+'">'+attach+face(p)+
-          '<strong class="'+(title.length>19?'long':'')+'">'+name+'</strong>' +maiden+(dates?'<span class="years">'+dates+'</span>':'')+'</button></div>';
+          '<strong class="'+(title.length>19?'long':'')+'">'+name+'</strong>' +extra+maiden+(dates?'<span class="years">'+dates+'</span>':'')+'</button></div>';
       }).join('');
       const tags=badges.map(b=>{
+        if(b.kind==='question')return '<span class="knot question" data-left="'+b.a+'" data-right="'+b.b+'" style="top:'+b.y+'px;left:'+b.x+'px" title="'+esc(b.caption||'Связь не установлена')+'" aria-label="Связь не установлена">?</span>';
         const title=esc(b.marriage?b.marriage+'-й брак':b.caption||{parents:'Родители',sibling:'Брат или сестра',partner:'Супруги',kin:'Родственники'}[b.kind]);
         const link=b.kind==='sibling'||b.kind==='kin';
         const glyph=link?'UsersRound':'Heart';
         return '<span class="knot '+(link?'same':'couple')+'" data-left="'+b.a+'" data-right="'+b.b+'" style="top:'+b.y+'px;left:'+b.x+'px" title="'+title+'">'+icon(glyph,16)+(b.marriage?'<span class="marriage-number">'+b.marriage+'</span>':'')+'</span>';
       }).join('');
-      map.innerHTML='<svg class="wires" aria-hidden="true">'+lines.map(l=>'<path class="'+l.type+'" d="'+l.d+'"'+(l.dash?' stroke-dasharray="5 6"':'')+'/>').join('')+'</svg>'+tags+seats;
+      map.innerHTML='<div class="graph-content" style="transform:translate('+(-plan.shiftX)+'px,'+(-plan.shiftY)+'px)"><svg class="wires" aria-hidden="true">'+lines.map(l=>'<path class="'+l.type+'" d="'+l.d+'"'+(l.dash?' stroke-dasharray="5 6"':'')+'/>').join('')+'</svg>'+tags+seats+'</div>';
       reset(false,true);
       if(animate)K.fx.cards(map);
     }
@@ -90,7 +93,7 @@
       if(op==='fit')reset();
       else if(op==='center'){
         const z=Math.max(1,fit);
-        place({x:-plan.center.x*z,y:-plan.center.y*z,z},true);
+        place({x:-(plan.center.x-(plan.shiftX||0))*z,y:-(plan.center.y-(plan.shiftY||0))*z,z},true);
       }else zoom(op==='plus'?1.18:op==='minus'?1/1.18:1/view.z);
     };
     stage.addEventListener('wheel',e=>{

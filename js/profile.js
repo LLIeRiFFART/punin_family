@@ -102,7 +102,7 @@
       dates+(names.length?'<p>'+esc(names.join(' · '))+'</p>':'')+'</div>'+
       '<dl class="biography">'+line(forms('Где учился','Где училась','Образование'),p.education)+
       line(forms('Кем работал','Кем работала','Работа'),p.occupation)+
-      line(check&&id!=='kostya'?'Сведения семьи':'Факты из жизни',facts.join('\n'))+(check?line('Архивная проверка · '+check.status,check.note):'')+'</dl>'+sources+'</div></div></div>';
+      line(p.candidateFor?'Содержание источника / сведения семьи':check&&id!=='kostya'?'Сведения семьи':'Факты из жизни',facts.join('\n'))+(check?line('Архивная проверка · '+check.status,check.note):'')+'</dl>'+sources+'</div></div></div>';
     K.modal('profile',html);
     const main=q('.showcase'),strip=q('.thumbs');
     let active=0;

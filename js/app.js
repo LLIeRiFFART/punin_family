@@ -30,7 +30,7 @@
     directory.innerHTML=list.map(p=>{
       const yearsText=years(p);
       return '<button type="button" class="directory-item'+(p.id===K.focus?' selected':'')+'" aria-current="'+(p.id===K.focus)+'" data-person="'+p.id+'">'+face(p)+
-        '<span><strong>'+esc(full(p))+'</strong><small>'+esc(yearsText)+'</small></span></button>';
+        '<span><strong>'+esc(full(p))+'</strong><small>'+esc([yearsText,p.candidateFor?'? · Связь не установлена':''].filter(Boolean).join(' · '))+'</small></span></button>';
     }).join('');
     directory.scrollTop=0;
     K.fx.cards(directory);
@@ -56,7 +56,7 @@
     const current=K.side?short(person(K.side)):'Вся семья';
     const title=K.focus!==f.home||K.side||K.located||K.explicitFocus?short(person(K.focus)):f.title;
     q('#treeTitle').textContent=people?(K.side?current:'Люди'):title;
-    q('#counts').innerHTML='<span>'+count(scope.generations,'поколение','поколения','поколений')+'</span><b></b><span>'+count(countPeople(people&&!K.side?f.people:scope.record),'человек','человека','человек')+'</span>';
+    q('#counts').innerHTML='<span>'+count(scope.generations,'поколение','поколения','поколений')+'</span><b></b><span>'+count(countPeople((people&&!K.side?f.people:scope.record).filter(p=>!p.candidateFor)),'человек','человека','человек')+(scope.record.some(p=>p.candidateFor)?' · '+scope.record.filter(p=>p.candidateFor).length+' для сверки':'')+'</span>';
     q('span',viewButton).textContent=current;
     viewButton.setAttribute('aria-label','Фильтры · '+current);
     viewButton.classList.toggle('filtered',!!K.side);

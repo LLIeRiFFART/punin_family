@@ -42,7 +42,12 @@
   }
 
   function graph(scope,focus,side,dense=false){
-    const {edges,people,levels}=scope;
+    const {levels}=scope;
+    const hypotheses=scope.edges.filter(e=>e.kind==='hypothesis');
+    const associations=scope.edges.filter(e=>e.kind==='association');
+    const people=scope.people.filter(p=>!p.candidateFor);
+    const coreIds=new Set(people.map(p=>p.id));
+    const edges=scope.edges.filter(e=>!['hypothesis','association'].includes(e.kind)&&coreIds.has(e.a)&&coreIds.has(e.b));
     const W=146, H=dense?130:148, gap=40, step=W+gap, rowGap=dense?36:46;
     const rows=new Map(),nodes=new Map(),lines=[],badges=[];
     const pivot=levels.get(side||order.find(id=>levels.has(id))||focus)||0;
@@ -229,7 +234,8 @@
       const kids=children.slice().sort((a,b)=>a.x-b.x);
       branches.push({x,y,mid,from:parents.map(p=>p.id),to:kids.map(p=>p.id)});
       if(kids.length===1){
-        elbow(x,y,kids[0].x,top(kids[0]),mid,type,dash);
+        elbow(x,y,kids[0].x,top(kids[0]),mid,dash?'hypothesis':type,dash);
+        if(dash)badges.push({x:(x+kids[0].x)/2,y:x===kids[0].x?(y+top(kids[0]))/2:mid,kind:'question',caption:up(kids[0]).find(e=>e.uncertain)?.note||'Родство требует проверки',a:a.id,b:kids[0].id});
         continue;
       }
       // Один общий ствол и симметричная развилка вместо отдельных пересекающихся линий.
@@ -245,7 +251,105 @@
       if(e.kind==='sibling'&&above(a).some(n=>above(b).includes(n)))continue;
       bridge(a,b,e.kind,e.note,e.uncertain,e.marriage);
     }
-    return {all,lines,badges,branches,width,height,center:nodes.get(focus)||all[0]};
+    // Кандидаты не занимают поколения: отдельные группы над основным деревом.
+    const coreMinY=Math.min(...all.map(top));
+    const groups=new Map();
+    for(const e of hypotheses){
+      if(!nodes.has(e.a))continue;
+      const p=scope.people.find(p=>p.id===e.b);
+      if(!p)continue;
+      if(!groups.has(e.a))groups.set(e.a,{anchor:nodes.get(e.a),entries:[]});
+      groups.get(e.a).entries.push({p,e});
+    }
+    const list=[...groups.values()].sort((a,b)=>a.anchor.x-b.anchor.x||a.anchor.y-b.anchor.y);
+    const cw=140,ch=dense?112:132,cg=24,rg=64,fg=48;
+    // Если архивный документ подтверждает родителей и ребёнка внутри
+    // гипотетической ветви, показываем их как семью. ? остаётся на
+    // внешней связи, а не на документально подтверждённом родительстве.
+    const candidates=new Map(scope.people.filter(p=>p.candidateFor).map(p=>[p.id,p]));
+    for(const g of list){
+      const direct=new Set(g.entries.map(v=>v.p.id)),used=new Set();
+      for(const entry of g.entries){
+        const children=scope.edges.filter(e=>e.kind==='parent'&&!e.uncertain&&e.a===entry.p.id&&candidates.has(e.b)&&!direct.has(e.b)&&!used.has(e.b));
+        if(children.length!==1)continue;
+        const child=candidates.get(children[0].b);
+        const parents=scope.edges.filter(e=>e.kind==='parent'&&!e.uncertain&&e.b===child.id&&e.a!==entry.p.id&&candidates.has(e.a)&&!direct.has(e.a)&&!used.has(e.a));
+        if(parents.length!==1)continue;
+        const coparent=candidates.get(parents[0].a);
+        entry.family={child,coparent};
+        used.add(child.id);used.add(coparent.id);
+      }
+      if(g.entries.some(v=>v.family)){
+        g.family=true;g.rows=1;
+        g.w=g.entries.reduce((a,v)=>a+(v.family?2*cw+fg:cw),0)+(g.entries.length-1)*cg+38;
+        g.x=g.anchor.x;g.before=g.after=g.w/2;
+        continue;
+      }
+      g.cols=Math.min(g.entries.length,g.entries.length>=10?4:g.entries.length>=5?3:Math.min(3,g.entries.length));
+      g.rows=Math.ceil(g.entries.length/g.cols);
+      g.w=g.cols*cw+(g.cols-1)*cg+38;
+      g.x=g.anchor.x;g.before=g.after=g.w/2;
+    }
+    spaceOut(list,45);
+    function roofLink(anchor,targetX,targetY){
+      const sameRow=row(anchor.level);
+      const turn=Math.min(...sameRow.map(top))-rowGap/2;
+      const upper=all.filter(n=>!n.p.candidateFor&&n.y<anchor.y);
+      const choices=[anchor.x,...upper.flatMap(n=>[left(n)-12,right(n)+12])].filter(x=>!upper.some(n=>x>left(n)-8&&x<right(n)+8));
+      const lane=choices.sort((x,y)=>Math.abs(x-anchor.x)+.18*Math.abs(x-targetX)-Math.abs(y-anchor.x)-.18*Math.abs(y-targetX))[0]??anchor.x;
+      const roof=coreMinY-28;
+      line('M'+anchor.x+' '+top(anchor)+'V'+turn+'H'+lane+'V'+roof+'H'+targetX+'V'+targetY,'hypothesis',true);
+    }
+    for(const g of list){
+      const railX=g.x-g.w/2+9, railBottom=coreMinY-94;
+      roofLink(g.anchor,railX,railBottom);
+      if(g.family){
+        let start=railX+34;
+        const lowerY=railBottom-34-ch/2;
+        const add=(p,x,y)=>{
+          const n={id:p.id,p,level:null,x,y,w:cw,h:ch,small:false};
+          all.push(n);nodes.set(n.id,n);return n;
+        };
+        for(const {p,e,family} of g.entries){
+          const x=start+cw/2,y=family?lowerY-ch-rg:lowerY;
+          const n=add(p,x,y);
+          line('M'+railX+' '+railBottom+'H'+x+'V'+(y+ch/2),'hypothesis',true);
+          badges.push({x,y:railBottom-17,kind:'question',caption:e.note||'Возможная связь',a:e.a,b:e.b});
+          if(family){
+            const mate=add(family.coparent,x+cw+fg,y);
+            const kid=add(family.child,joint(n,mate),lowerY);
+            // Нет значка брака: акт о рождении подтверждает родителей,
+            // но не подтверждает регистрацию их брака.
+            line('M'+right(n)+' '+y+'H'+left(mate));
+            line('M'+kid.x+' '+y+'V'+top(kid));
+            branches.push({x:kid.x,y,mid:(y+top(kid))/2,from:[n.id,mate.id],to:[kid.id]});
+            start+=2*cw+fg+cg;
+          }else start+=cw+cg;
+        }
+        continue;
+      }
+      const railTop=railBottom-(g.rows-1)*(ch+rg);
+      if(g.rows>1)line('M'+railX+' '+railBottom+'V'+railTop,'hypothesis',true);
+      for(let i=0;i<g.entries.length;i++){
+        const {p,e}=g.entries[i],r=Math.floor(i/g.cols),c=i%g.cols;
+        const railY=railTop+r*(ch+rg);
+        const x=railX+34+cw/2+c*(cw+cg),y=railY-34-ch/2;
+        const n={id:p.id,p,level:null,x,y,w:cw,h:ch,small:false};
+        all.push(n);nodes.set(n.id,n);
+        line('M'+railX+' '+railY+'H'+x+'V'+(y+ch/2),'hypothesis',true);
+        badges.push({x,y:railY-17,kind:'question',caption:e.note||'Возможная связь',a:e.a,b:e.b});
+      }
+    }
+    for(const e of associations){
+      const a=nodes.get(e.a),b=nodes.get(e.b);if(!a||!b)continue;
+      const x=a.x,u=b.x,y=a.y<=b.y?a.y+a.h/2:top(a),v=a.y<=b.y?top(b):b.y+b.h/2;
+      const m=(y+v)/2;
+      line('M'+x+' '+y+'V'+m+'H'+u+'V'+v,e.uncertain?'hypothesis':'known-association',true);
+      if(e.uncertain)badges.push({x:(x+u)/2,y:m,kind:'question',caption:e.note,a:e.a,b:e.b});
+    }
+    const minX=Math.min(...all.map(left)),maxX=Math.max(...all.map(right)),minY=Math.min(...all.map(top)),maxY=Math.max(...all.map(n=>n.y+n.h/2));
+    const shiftX=(maxX+minX)/2,shiftY=(maxY+minY)/2;
+    return {all,lines,badges,branches,width:maxX-minX+24,height:maxY-minY+24,shiftX,shiftY,center:nodes.get(focus)||all[0]};
   }
   Object.assign(K,{graph,distances});
 })(window.Kin);
