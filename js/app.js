@@ -8,7 +8,7 @@
   const only=(act,label,svg)=>'<button type="button" class="icon-btn" data-act="'+act+'" title="'+esc(label)+'" aria-label="'+esc(label)+'">'+icon(svg)+'</button>';
   const person=id=>K.family.people.find(p=>p.id===id);
   const surname=p=>[p.last,p.maiden?'('+p.maiden+')':''].filter(Boolean).join(' ');
-  const short=p=>[p.first,surname(p)].filter(Boolean).join(' ')||p.nick||p.label;
+  const short=p=>[p.first,surname(p)||p.middle].filter(Boolean).join(' ')||p.nick||p.label;
   const full=p=>[p.last,p.first,p.middle].filter(Boolean).join(' ')+(p.maiden?' ('+p.maiden+')':'')||p.nick||p.label;
   const diedLabel=p=>p.sex==='f'?'Умерла':p.sex==='m'?'Умер':'Смерть:';
   const years=p=>p.born&&p.died?p.born+' - '+p.died:p.died?diedLabel(p)+(/^\d{4}$/.test(p.died)?' в ':' ')+p.died:p.born;
@@ -30,7 +30,7 @@
     directory.innerHTML=list.map(p=>{
       const yearsText=years(p);
       return '<button type="button" class="directory-item'+(p.id===K.focus?' selected':'')+'" aria-current="'+(p.id===K.focus)+'" data-person="'+p.id+'">'+face(p)+
-        '<span><strong>'+esc(full(p))+'</strong><small>'+esc([yearsText,p.candidateFor?'? · Связь не установлена':''].filter(Boolean).join(' · '))+'</small></span></button>';
+        '<span><strong>'+esc(full(p))+'</strong><small>'+esc([yearsText,p.archivedCandidate?'Архивный след · гипотеза снята':p.candidateFor?'? · Связь не установлена':''].filter(Boolean).join(' · '))+'</small></span></button>';
     }).join('');
     directory.scrollTop=0;
     K.fx.cards(directory);

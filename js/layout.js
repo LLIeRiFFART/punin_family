@@ -21,7 +21,7 @@
     const xs=nodes.map(n=>n.x);
     return (Math.min(...xs)+Math.max(...xs))/2;
   };
-  const order=['sergey','lyalya','valentin_protopopov','vera_shnurov','georgiy','gala','vlad','as','adel','victor','vs','vsh'];
+  const order=['sergey','lyalya','valentin_protopopov','vera_shnurov','georgiy','gala','vlad','vasiliy_vlad_brother','shura_vlad_sister','as','adel','victor','vs','vsh'];
   const priority=id=>order.includes(id)?order.indexOf(id):order.length;
 
   // Если нескольким семьям тесно, разводим их симметрично.
@@ -115,6 +115,13 @@
         const origin=middle(row(-1));
         groups.forEach((g,j)=>g.x=origin+(j-(groups.length-1)/2)*upperPitch);
       }
+      // Братья Константина известны как братья, но общие родители не установлены.
+      // Держим их рядом с его карточкой, не добавляя недоказанное родительство.
+      const kostyaGroup=groups.find(g=>g.pair.some(n=>n.id==='kostya'));
+      if(kostyaGroup){
+        kostyaGroup.brothers=['alexander_shnurov','valentin_shnurov','sister_kostya'].map(id=>nodes.get(id)).filter(n=>n&&n.level===i&&!groups.some(g=>g.pair.includes(n)));
+        kostyaGroup.after+=kostyaGroup.brothers.length*step;
+      }
       spaceOut(groups,i===-1?32:20);
       if(i===-3&&!side&&groups.length&&row(-2).length){
         // Дальний ряд помещается в границы основного, если хватает места.
@@ -145,7 +152,11 @@
           pair[1].x=x+(gap+pair[1].w)/2;
         }else pair.forEach((n,j)=>n.x=x+(j-(pair.length-1)/2)*step);
       }
-      const spare=row(i).filter(n=>!groups.some(g=>g.pair.includes(n)));
+      if(kostyaGroup?.brothers.length){
+        let edge=Math.max(...kostyaGroup.pair.map(right));
+        for(const n of kostyaGroup.brothers){n.x=edge+gap+n.w/2;edge=right(n);}
+      }
+      const spare=row(i).filter(n=>!groups.some(g=>g.pair.includes(n)||g.brothers?.includes(n)));
       const end=Math.max(0,...row(i).map(n=>n.x));
       spare.forEach((n,j)=>n.x=end+step*(j+1));
     }
@@ -236,6 +247,18 @@
       if(kids.length===1){
         elbow(x,y,kids[0].x,top(kids[0]),mid,dash?'hypothesis':type,dash);
         if(dash)badges.push({x:(x+kids[0].x)/2,y:x===kids[0].x?(y+top(kids[0]))/2:mid,kind:'question',caption:up(kids[0]).find(e=>e.uncertain)?.note||'Родство требует проверки',a:a.id,b:kids[0].id});
+        continue;
+      }
+      // При разной степени уверенности не превращаем документированные связи других детей в гипотезы.
+      if(dash && kids.some(n=>!up(n).some(e=>e.uncertain))){
+        const l=kids[0],r=kids.at(-1),cx=middle(kids);
+        elbow(x,y,cx,mid,mid-rowGap/4,type,false);
+        line('M'+l.x+' '+mid+'H'+r.x,type,false);
+        for(const n of kids){
+          const doubt=up(n).find(e=>e.uncertain);
+          line('M'+n.x+' '+mid+'V'+top(n),doubt?'hypothesis':type,!!doubt);
+          if(doubt)badges.push({x:n.x,y:(mid+top(n))/2,kind:'question',caption:doubt.note||'Родство требует проверки',a:a.id,b:n.id});
+        }
         continue;
       }
       // Один общий ствол и симметричная развилка вместо отдельных пересекающихся линий.

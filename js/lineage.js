@@ -11,7 +11,7 @@ window.Kin = window.Kin || {};
     if(!side){
       // В общем дереве показываем все связанные группы. Отдельные записи доступны в «Людях».
       for(const e of f.edges){shown.add(e.a);shown.add(e.b)}
-      if(list.has(focus))shown.add(focus);
+      if(list.has(focus)&&!list.get(focus).archivedCandidate)shown.add(focus);
       shown.add(f.home);
     }else{
       // Прямые предки, братья и сёстры с их семьями, потомки выбранного человека.
@@ -31,7 +31,7 @@ window.Kin = window.Kin || {};
       }
       for(const ids of [ancestors,collateral,children])for(const id of ids)shown.add(id);
     }
-    for(const p of f.people)if(p.candidateFor&&shown.has(p.candidateFor))shown.add(p.id);
+    for(const p of f.people)if(p.candidateFor&&!p.archivedCandidate&&shown.has(p.candidateFor))shown.add(p.id);
     const people=[...list.values()].filter(p=>shown.has(p.id));
     const edges=f.edges.filter(e=>shown.has(e.a)&&shown.has(e.b));
     const record=people.filter(p=>!p.empty);
@@ -46,7 +46,7 @@ window.Kin = window.Kin || {};
   }
   // Подпись относится к ближайшему известному члену семьи.
   // Для имён без заданной формы показываем исходное написание.
-  const genitive={Зоя:'Зои',Игнат:'Игната',Евдокия:'Евдокии',Андрей:'Андрея',Ольга:'Ольги',Константин:'Константина',Галина:'Галины',Владимир:'Владимира',Виктор:'Виктора',Адель:'Адель',Василий:'Василия',Илья:'Ильи',Пелагея:'Пелагеи',Макар:'Макара',Антонина:'Антонины',Омельян:'Омельяна'};
+  const genitive={Нионила:'Нионилы',Полина:'Полины',Олимпиада:'Олимпиады',Зоя:'Зои',Игнат:'Игната',Евдокия:'Евдокии',Андрей:'Андрея',Ольга:'Ольги',Константин:'Константина',Галина:'Галины',Владимир:'Владимира',Виктор:'Виктора',Адель:'Адель',Василий:'Василия',Илья:'Ильи',Пелагея:'Пелагеи',Макар:'Макара',Антонина:'Антонины',Омельян:'Омельяна'};
   function slotText(f,id){
     const seats=new Map(f.slots.map(s=>[s.id,s]));
     const slot=seats.get(id);

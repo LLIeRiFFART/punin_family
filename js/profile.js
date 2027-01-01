@@ -91,7 +91,10 @@
     const links=docs.map(it=>'<a class="source-link" href="'+esc(store.url(it.path))+'" data-file="'+items.indexOf(it)+'">'+icon('FileText',18)+
       '<span>'+esc(it.title)+'</span>'+(it.review&&!allReview?'<small>Для сверки</small>':'')+'</a>').join('');
     const check=K.family.research?.[id];
-    const report=check?'<a class="source-link" target="_blank" rel="noopener noreferrer" href="research/index.html#'+esc(id)+'">'+icon('FileText',18)+'<span>Разбор и архивные источники</span></a>':'';
+    const researchPage=K.family.researchPages?.includes(id);
+    const archived=K.family.profileArchive?.includes(id);
+    const reportLink=researchPage?'research/index.html#'+id:archived?'research/profile-notes-v30.html#'+id:check?'research/index.html':'';
+    const report=reportLink?'<a class="source-link" target="_blank" rel="noopener noreferrer" href="'+esc(reportLink)+'">'+icon('FileText',18)+'<span>Материалы исследования</span></a>':'';
     const sources='<section class="citations"><h3>Источники'+(allReview?'<small class="source-status">Для сверки</small>':'')+'</h3>'+
       ((report+links)||'<span class="unknown">—</span>')+'</section>';
     const film=items.length>1?'<div class="thumbs">'+items.map((it,i)=>'<button data-act="thumb" data-index="'+i+'" title="'+esc(it.title)+'" aria-label="'+esc(it.title)+'">'+galleryItem(it)+'</button>').join('')+'</div>':'';
@@ -102,7 +105,7 @@
       dates+(names.length?'<p>'+esc(names.join(' · '))+'</p>':'')+'</div>'+
       '<dl class="biography">'+line(forms('Где учился','Где училась','Образование'),p.education)+
       line(forms('Кем работал','Кем работала','Работа'),p.occupation)+
-      line(p.candidateFor?'Содержание источника / сведения семьи':check&&id!=='kostya'?'Сведения семьи':'Факты из жизни',facts.join('\n'))+(check?line('Архивная проверка · '+check.status,check.note):'')+'</dl>'+sources+'</div></div></div>';
+      line('Факты из жизни',facts.join('\n'))+'</dl>'+sources+'</div></div></div>';
     K.modal('profile',html);
     const main=q('.showcase'),strip=q('.thumbs');
     let active=0;
