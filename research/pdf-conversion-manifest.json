@@ -1,0 +1,772 @@
+[
+  {
+    "original": "documents/nki-r881-op2-t1.pdf",
+    "anchor": "nki",
+    "title": "Опись НКИ · Р-881, оп. 2, т. 1",
+    "url": "https://archive.mk.ua/resources/nda/stories/r0881-002-01.pdf",
+    "source_bytes": 20228647,
+    "source_sha256": "393335f47062015598ad33452ae3ad2721e087e98a7cfd657b7deeacb64f660d",
+    "pages": [
+      {
+        "page": 1,
+        "local_page": 1,
+        "image": "documents/nki-r881-op2-p01.jpg",
+        "width": 1033,
+        "height": 1462,
+        "sha256": "95666d67c8e2b173a1bd6aa4d87fa6c7292b797f039fdfa22b6b454f38cb8c16",
+        "bytes": 160013,
+        "origin": "Существовавший снимок той же исходной страницы; сохранён без изменений."
+      },
+      {
+        "page": 2,
+        "local_page": 2,
+        "image": "documents/nki-r881-op2-p02.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "be226c61d2a25d427f425370fa30765c2736f38f28d3e34d4a51d5b49b1a3ba2",
+        "bytes": 77922,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 3,
+        "local_page": 3,
+        "image": "documents/nki-r881-op2-p03.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "5f0f30265728f3c5bc294be0e36d604747d2448f9d2de8150b0331d6c309b744",
+        "bytes": 82590,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 4,
+        "local_page": 4,
+        "image": "documents/nki-r881-op2-p04.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "9f3f7bb82d5e12e830667b7c540c58e7991757dcc32b0739d416a23aff2cb72c",
+        "bytes": 83592,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 5,
+        "local_page": 5,
+        "image": "documents/nki-r881-op2-p05.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "bdca83822259524105ce824896a9383bcbe5ee0b6592ec4973f55514b142dfc8",
+        "bytes": 79690,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 6,
+        "local_page": 6,
+        "image": "documents/nki-r881-op2-p06.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "7998ff2e3f287b81f35fd3162b98456a30b5de8c82fb97a7632c555bca1de89e",
+        "bytes": 98894,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 7,
+        "local_page": 7,
+        "image": "documents/nki-r881-op2-p07.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "dab670a7ebdbbb027161fe2b79d1e13ac49f8267c8f002fa1eb339fb3326d2c6",
+        "bytes": 107280,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 8,
+        "local_page": 8,
+        "image": "documents/nki-r881-op2-p08.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "e2a992bcac86484875b1256b7ff6f44ea387a96aef138685e89f35b592291e0f",
+        "bytes": 82362,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 9,
+        "local_page": 9,
+        "image": "documents/nki-r881-op2-p09.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "302d843fb3e63b24dbd682b0fa31a2958e97e4acc23484c9b98c4160b55f2051",
+        "bytes": 202036,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 10,
+        "local_page": 10,
+        "image": "documents/nki-r881-op2-p10.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "d71a94b47f990f7e8a34bba6a087f173241e85ac54cec682d2e0a7bf1b421310",
+        "bytes": 159340,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 11,
+        "local_page": 11,
+        "image": "documents/nki-r881-op2-p11.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "d28bb82a267505fdea891924fb586eadaf657d25e32c394c6072c6eb8f4cac10",
+        "bytes": 107124,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 12,
+        "local_page": 12,
+        "image": "documents/nki-r881-op2-p12.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "7009860fae47887e42ead4cbf5a0ed7c5f488257cc8053f5f454527bb2884a03",
+        "bytes": 117762,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 13,
+        "local_page": 13,
+        "image": "documents/nki-r881-op2-p13.jpg",
+        "width": 1033,
+        "height": 1462,
+        "sha256": "b2f03834fde649bf54ce359b96843d29a701b6dba4d5b9cbcb1a041de702ab80",
+        "bytes": 191077,
+        "origin": "Существовавший снимок той же исходной страницы; сохранён без изменений."
+      },
+      {
+        "page": 14,
+        "local_page": 14,
+        "image": "documents/nki-r881-op2-p14.jpg",
+        "width": 1033,
+        "height": 1462,
+        "sha256": "9811ef5a82f2a14faa1ffcf54cfd2e34f9d589616c5aaa3eab9834dfa09ed80b",
+        "bytes": 218409,
+        "origin": "Существовавший снимок той же исходной страницы; сохранён без изменений."
+      },
+      {
+        "page": 15,
+        "local_page": 15,
+        "image": "documents/nki-r881-op2-p15.jpg",
+        "width": 1033,
+        "height": 1462,
+        "sha256": "e45b4b2fa487c63f81bff461b71fcd7e2a227d4652d109d04948ee2af5c9707e",
+        "bytes": 198140,
+        "origin": "Существовавший снимок той же исходной страницы; сохранён без изменений."
+      },
+      {
+        "page": 16,
+        "local_page": 16,
+        "image": "documents/nki-r881-op2-p16.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "daca354d5f2c5eafa9e1d7d50396c0def414be26784a94c84149e606d2bfd32f",
+        "bytes": 136960,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 17,
+        "local_page": 17,
+        "image": "documents/nki-r881-op2-p17.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "7f5332df1a702186cfdd87dd5fbcac5b51786419bc18c5a02882ad4f89250465",
+        "bytes": 127690,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 18,
+        "local_page": 18,
+        "image": "documents/nki-r881-op2-p18.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "f2b795c4584a3da142fc2dd24a5f0c7010735d3aa9209eda0ed9b28d73ab42ae",
+        "bytes": 136518,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 19,
+        "local_page": 19,
+        "image": "documents/nki-r881-op2-p19.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "5262442648e879301ea324bbf685d3180d74961ede6075a81533f8624b2f8ded",
+        "bytes": 164836,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 20,
+        "local_page": 20,
+        "image": "documents/nki-r881-op2-p20.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "b30888cdd57668a3b4213f65f01db71394240361e5fea25c2b69edafb62fd0fc",
+        "bytes": 128790,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 21,
+        "local_page": 21,
+        "image": "documents/nki-r881-op2-p21.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "be1536cce048895c9487878acb1ef720d2fff1db8b497d268ba3fb8d284483e1",
+        "bytes": 144008,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 22,
+        "local_page": 22,
+        "image": "documents/nki-r881-op2-p22.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "a8a6b823bde03b175dbc0e30f07137bba496adcd2d9e614ff225ff340c9ba26b",
+        "bytes": 147188,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 23,
+        "local_page": 23,
+        "image": "documents/nki-r881-op2-p23.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "0d9ced2afe9abf48233201a012027c19abb9fb3299ea4d4ef5f1d57093cdda00",
+        "bytes": 140206,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 24,
+        "local_page": 24,
+        "image": "documents/nki-r881-op2-p24.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "327d93847ab2af4088d9a4e7a45dbc1caf3cda1b08ca5f5d80815fd1536d4be4",
+        "bytes": 134808,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 25,
+        "local_page": 25,
+        "image": "documents/nki-r881-op2-p25.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "0de37411cbfbf8da94be1a4f7ab89b045e6237f304cbed0ee9b86d611671f019",
+        "bytes": 164042,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 26,
+        "local_page": 26,
+        "image": "documents/nki-r881-op2-p26.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "3965be6aa9e642810fe3615a5c906960e0b5c9b24208716890eda3f25feadf89",
+        "bytes": 135542,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 27,
+        "local_page": 27,
+        "image": "documents/nki-r881-op2-p27.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "c05f171997339529c708c7bbbd63ff890809b0db50b63f21168dd96c9fd297e1",
+        "bytes": 143606,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 28,
+        "local_page": 28,
+        "image": "documents/nki-r881-op2-p28.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "90d2af74fb67b100a4ad3d5544188963512cb57e3d3310e61996737590afb16e",
+        "bytes": 130474,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 29,
+        "local_page": 29,
+        "image": "documents/nki-r881-op2-p29.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "1fa49b0153ced4922d49ac3c91368453248c975f7560e91ed8bb85124008330e",
+        "bytes": 163102,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 30,
+        "local_page": 30,
+        "image": "documents/nki-r881-op2-p30.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "4fd24b6081702a25852bc24ee519123d88d2cf824ac961aeb1eddf60500a9fb0",
+        "bytes": 150758,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 31,
+        "local_page": 31,
+        "image": "documents/nki-r881-op2-p31.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "1f169cedd8b73605a324d3f8babc952ec841743e873967d5865f0e30aa76b377",
+        "bytes": 165510,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 32,
+        "local_page": 32,
+        "image": "documents/nki-r881-op2-p32.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "8138a23bcd991de15bbb975cb68cf8ffdb7d42c235f44d8f1d8d22177fada422",
+        "bytes": 129430,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 33,
+        "local_page": 33,
+        "image": "documents/nki-r881-op2-p33.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "13538abd928de2feaa0078d622714a272846f5a875b97e63fc1f03ff3e55452e",
+        "bytes": 155520,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 34,
+        "local_page": 34,
+        "image": "documents/nki-r881-op2-p34.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "e996d426da53828247a399630f4ad0d30149498ae4e992ee57d93f8287d54e00",
+        "bytes": 142830,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 35,
+        "local_page": 35,
+        "image": "documents/nki-r881-op2-p35.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "e87c6be8f29e08da768e4d27ef4a20299287888f96b8ee0815d0274d9c17e8be",
+        "bytes": 127160,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 36,
+        "local_page": 36,
+        "image": "documents/nki-r881-op2-p36.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "e9a89ef6c8e3302b589f5fa944f8e62b0f01a0cd2f2ebcc5750f1b4d4965c732",
+        "bytes": 148614,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 37,
+        "local_page": 37,
+        "image": "documents/nki-r881-op2-p37.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "635854dc00ab8f590082491d1b092631d2579d340bfa82e4eb2a67ec23d9a467",
+        "bytes": 158422,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 38,
+        "local_page": 38,
+        "image": "documents/nki-r881-op2-p38.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "d57892105680be1fddb6e8b193ee8dfd80f0ca7fc5c8ef5aedc1ccac3f55e251",
+        "bytes": 141184,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 39,
+        "local_page": 39,
+        "image": "documents/nki-r881-op2-p39.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "af64e705b9c09dbd608044014c4ff74dbcc8061b51e08757843fe8ce00871f98",
+        "bytes": 150864,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 40,
+        "local_page": 40,
+        "image": "documents/nki-r881-op2-p40.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "a4ffa1597537e51e769f7042fca8e8f368d9139e6516ea7be602f9a6c7600ab3",
+        "bytes": 143986,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 41,
+        "local_page": 41,
+        "image": "documents/nki-r881-op2-p41.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "d7b61b83eebd23edf3043289ba875cd1c11de94a9b59b4d4502a82cfb3aa3420",
+        "bytes": 137724,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 42,
+        "local_page": 42,
+        "image": "documents/nki-r881-op2-p42.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "6cb987dd6a0320abe6307a4f203d9510fa1fa09bbb331e8997b4d069b5a1d078",
+        "bytes": 162258,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 43,
+        "local_page": 43,
+        "image": "documents/nki-r881-op2-p43.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "f2e1373adbe3e41c59b84cc0af998d4ce16291f86537b8a2d1005bd1b72fbdd3",
+        "bytes": 139318,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 44,
+        "local_page": 44,
+        "image": "documents/nki-r881-op2-p44.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "797688e9c9246f57a2e233ac75744f4ff875e134cea8214cf2d36cf0be29e349",
+        "bytes": 156676,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 45,
+        "local_page": 45,
+        "image": "documents/nki-r881-op2-p45.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "b21441cdc488513a561bcae4ff2d310e30859002abbfdc3577e07402816a9243",
+        "bytes": 159244,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 46,
+        "local_page": 46,
+        "image": "documents/nki-r881-op2-p46.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "a5e5b3f239f0c102d99c272ec3b4faa74b250ccda604bda17cd8e3b425e63c67",
+        "bytes": 154554,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 47,
+        "local_page": 47,
+        "image": "documents/nki-r881-op2-p47.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "8caa370c96f9104f976697aed394ee3c66001b65ab0094a3dea0116c44f32eba",
+        "bytes": 104792,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 48,
+        "local_page": 48,
+        "image": "documents/nki-r881-op2-p48.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "b773ffeb2f06232d47baad8b58eb48b2a58b0268043b2c16c31828ecce9e5083",
+        "bytes": 154496,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 49,
+        "local_page": 49,
+        "image": "documents/nki-r881-op2-p49.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "4c9680d403cdc98b698ecb94e909bd0a6eb035b614f8f07e4655c0f461d5e0ba",
+        "bytes": 113294,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 50,
+        "local_page": 50,
+        "image": "documents/nki-r881-op2-p50.webp",
+        "width": 1166,
+        "height": 1650,
+        "sha256": "62aae129d113804c1082bab24cbf754fdd626b16229c4a4cbdfc4ce0e1e6fb17",
+        "bytes": 86332,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      }
+    ]
+  },
+  {
+    "original": "documents/punin-57542715.pdf",
+    "anchor": "punin-57542715",
+    "title": "Донесение · запись 238",
+    "url": "https://obd-memorial.ru/html/info.htm?id=57542715",
+    "source_bytes": 198628,
+    "source_sha256": "e2139db749174684b0dd1d61306846c4269631a438b83194de34af75df438258",
+    "pages": [
+      {
+        "page": 1,
+        "local_page": 1,
+        "image": "documents/punin-57542715-frame001.webp",
+        "width": 2500,
+        "height": 1767,
+        "sha256": "e6c75d93764c4d2c02f442549662966210b1c4b8b4a067f2acf65f757d632cd1",
+        "bytes": 107490,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 2,
+        "local_page": 2,
+        "image": "documents/punin-57542715-frame002.webp",
+        "width": 2500,
+        "height": 1767,
+        "sha256": "3788b6c32a123d92cf6de116bb02e5c5320327a8b4cda43260f6a05f8f19a58d",
+        "bytes": 359986,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      }
+    ]
+  },
+  {
+    "original": "documents/punin-75063345.pdf",
+    "anchor": "punin-75063345",
+    "title": "Приказ · запись 2",
+    "url": "https://obd-memorial.ru/html/info.htm?id=75063345",
+    "source_bytes": 449977,
+    "source_sha256": "25f15a876f5124ab8b2e0c92e05781f0e4e59787681185cdbba9f2f0134dba42",
+    "pages": [
+      {
+        "page": 1,
+        "local_page": 1,
+        "image": "documents/punin-75063345-frame001.webp",
+        "width": 2500,
+        "height": 1767,
+        "sha256": "9c7d02ce225993848229b5cd28adf815dc3ecbc635113d83b0aacd3fc0223155",
+        "bytes": 102708,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 2,
+        "local_page": 2,
+        "image": "documents/punin-75063345-frame002.webp",
+        "width": 2500,
+        "height": 1767,
+        "sha256": "aa354b4c3cb6aeadf27c00c06f66e99a6163d9b76299bc6ff8d06a704d83b54e",
+        "bytes": 301888,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      }
+    ]
+  },
+  {
+    "original": "documents/punin-9765718.pdf",
+    "anchor": "punin-9765718",
+    "title": "Госпитальная книга · строка 21",
+    "url": "https://obd-memorial.ru/html/info.htm?id=9765718",
+    "source_bytes": 1269267,
+    "source_sha256": "612500863480e32fe838a23d262d7228f9c86788f7c4d0094928893bd379299a",
+    "pages": [
+      {
+        "page": 1,
+        "local_page": 1,
+        "image": "documents/punin-9765718-frame001.webp",
+        "width": 2500,
+        "height": 1767,
+        "sha256": "de32e4d4f50216e7da6ffd286fe23c08845872a69788556c5541bcff4f5e38a4",
+        "bytes": 110570,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 2,
+        "local_page": 2,
+        "image": "documents/punin-9765718-frame002.webp",
+        "width": 2500,
+        "height": 1767,
+        "sha256": "7b8a569202d8974cbd719573db3b94a6dfc9ee7b40a7e078d96fa24b314010b3",
+        "bytes": 465800,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      }
+    ]
+  },
+  {
+    "original": "documents/shnurov-484-1-1581-p079.pdf",
+    "anchor": "shnurov-1581",
+    "title": "Метрическая книга 1914 · Валентин Харитонович",
+    "url": "https://old.archive.mk.ua/images/stories/nda/metrik/1581-1665/f484op1spr1581.pdf",
+    "source_bytes": 3049644,
+    "source_sha256": "a0b51d1ab4335d2f51a9219c26d772fc8dd10feb3b03ada87e652b8d7e8f9719",
+    "pages": [
+      {
+        "page": 1,
+        "local_page": 1,
+        "image": "documents/shnurov-484-1-1581-p079-frame001.webp",
+        "width": 2500,
+        "height": 1611,
+        "sha256": "871b7a73b31bea7b82b6b6ccd928ab6717a5e6b1c37b08ca5815c15a5bd1ed2c",
+        "bytes": 202056,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 2,
+        "local_page": 2,
+        "image": "documents/shnurov-484-1-1581-p079-frame002.webp",
+        "width": 2500,
+        "height": 1896,
+        "sha256": "d7d2f8dc72ee79b8ff7e6d68677fd07829ff416e1e597a99d21636bef5f518f2",
+        "bytes": 989634,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 79,
+        "local_page": 3,
+        "image": "documents/shnurov-484-1-1581-p079.jpg",
+        "width": 3752,
+        "height": 2773,
+        "sha256": "e1e6ff0f544b699ac3b3c57af86b9f31427e074dd2d3353c8089ed300d06c4be",
+        "bytes": 1302671,
+        "origin": "Существовавший снимок той же исходной страницы; сохранён без изменений."
+      }
+    ]
+  },
+  {
+    "original": "documents/shnurov-484-1-1583-p068.pdf",
+    "anchor": "shnurov-1583",
+    "title": "Метрическая книга 1916 · Александр Харитонович",
+    "url": "https://old.archive.mk.ua/images/stories/nda/metrik/1581-1665/f484op1spr1583.pdf",
+    "source_bytes": 4101493,
+    "source_sha256": "546c742a9b6e38dad139edbd64b58fb154ef9e0b77ba10c337d1d8caa3bed8c8",
+    "pages": [
+      {
+        "page": 1,
+        "local_page": 1,
+        "image": "documents/shnurov-484-1-1583-p068-frame001.webp",
+        "width": 2500,
+        "height": 1737,
+        "sha256": "b0f5e1bd1a974f06b19fb76ac3d5525abb01e13fd02f86ec499c186314b1ec4c",
+        "bytes": 576844,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 2,
+        "local_page": 2,
+        "image": "documents/shnurov-484-1-1583-p068-frame002.webp",
+        "width": 2500,
+        "height": 1747,
+        "sha256": "701fcd1cddbf00554b1f93b7d612481b6358fb5480d4944531e584874ed2099d",
+        "bytes": 804148,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 68,
+        "local_page": 3,
+        "image": "documents/shnurov-484-1-1583-p068.jpg",
+        "width": 3832,
+        "height": 2915,
+        "sha256": "5b6fdf597fd6f5d5b6b4dc8520f28738564a654b1b6fbe0c2500d7052402db30",
+        "bytes": 1493117,
+        "origin": "Существовавший снимок той же исходной страницы; сохранён без изменений."
+      }
+    ]
+  },
+  {
+    "original": "documents/shnurov-484-1-1585-p181.pdf",
+    "anchor": "shnurov-1585",
+    "title": "Метрическая книга 1919 · Тамара Харитоновна",
+    "url": "https://old.archive.mk.ua/images/stories/nda/metrik/1581-1665/f484op1spr1585.pdf",
+    "source_bytes": 3609780,
+    "source_sha256": "60e8dc76cd1928d86cd59ee800092302e5e16f6506d3f408d990c228d1be99a2",
+    "pages": [
+      {
+        "page": 1,
+        "local_page": 1,
+        "image": "documents/shnurov-484-1-1585-p181-frame001.webp",
+        "width": 2500,
+        "height": 1843,
+        "sha256": "81e8821d3356154fcf83f94e8e171fbc0664a82a2f01190f24d9b2d0ccde5aed",
+        "bytes": 608218,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 2,
+        "local_page": 2,
+        "image": "documents/shnurov-484-1-1585-p181-frame002.webp",
+        "width": 2500,
+        "height": 1844,
+        "sha256": "a493ed506f9cc7729c9d8bb5a277be023f57b73d9df08cda964317f83fe6e373",
+        "bytes": 482296,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 181,
+        "local_page": 3,
+        "image": "documents/shnurov-484-1-1585-p181.jpg",
+        "width": 3756,
+        "height": 2858,
+        "sha256": "6ed13994b3697258c1b750725c93fb31becd3cbc1b64ba984455e3534e622856",
+        "bytes": 1540547,
+        "origin": "Существовавший снимок той же исходной страницы; сохранён без изменений."
+      }
+    ]
+  },
+  {
+    "original": "documents/shnurov-kasper-index-333-336.pdf",
+    "anchor": "kasper",
+    "title": "Касперовская церковь · алфавит рождений",
+    "url": "https://old.archive.mk.ua/images/stories/new_nda/metrik/alfabet/Metrich_Nik_Grech_Kasper_1898-1919.pdf",
+    "source_bytes": 7624611,
+    "source_sha256": "95b81ce088dc5a64840601278aa4a36c019ae535b1fd206429094d78993bf4f9",
+    "pages": [
+      {
+        "page": 333,
+        "local_page": 1,
+        "image": "documents/shnurov-kasper-index-p333.webp",
+        "width": 2121,
+        "height": 3000,
+        "sha256": "fd170a1db8fa8dea48c33fb3cdb5dc854225cf596495e4dc7b4d664aa647c9b2",
+        "bytes": 997758,
+        "origin": "Растровый снимок исходной страницы из локального PDF v33; без обрезки и ретуши."
+      },
+      {
+        "page": 334,
+        "local_page": 2,
+        "image": "documents/shnurov-kasper-index-p334.jpg",
+        "width": 1844,
+        "height": 2609,
+        "sha256": "121d1245b7515de59897aab31576adb5b72702c7b86e2979842f4032660bd90b",
+        "bytes": 2100355,
+        "origin": "Существовавший снимок той же исходной страницы; сохранён без изменений."
+      },
+      {
+        "page": 335,
+        "local_page": 3,
+        "image": "documents/shnurov-kasper-index-p335.jpg",
+        "width": 1844,
+        "height": 2609,
+        "sha256": "3a0005852db3efcfcde020961619bc7e5a0c03f22cb47a862da3f385424e30e7",
+        "bytes": 2240024,
+        "origin": "Существовавший снимок той же исходной страницы; сохранён без изменений."
+      },
+      {
+        "page": 336,
+        "local_page": 4,
+        "image": "documents/shnurov-kasper-index-p336.jpg",
+        "width": 1844,
+        "height": 2609,
+        "sha256": "668f720eea2af20b3e78b6b4fa17f7249144f6a9a23defdb0e981b3c43e68780",
+        "bytes": 2259929,
+        "origin": "Существовавший снимок той же исходной страницы; сохранён без изменений."
+      }
+    ]
+  }
+]

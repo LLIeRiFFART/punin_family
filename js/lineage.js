@@ -23,6 +23,9 @@ window.Kin = window.Kin || {};
         if(e.kind==='sibling'&&(e.a===id||e.b===id))collateral.add(e.a===id?e.b:e.a);
       }
       for(const id of children)for(const e of f.edges)if(isParent(e)&&e.a===id)children.add(e.b);
+      // Документированные дети предков — боковые родственники выбранной линии.
+      // Они должны остаться в своём фильтре и после снятия candidateFor.
+      for(const e of f.edges)if(e.kind==='parent'&&!e.uncertain&&ancestors.has(e.a)&&!ancestors.has(e.b)&&!children.has(e.b)&&list.get(e.b)?.status==='document')collateral.add(e.b);
       for(const id of collateral)for(const e of f.edges){
         // Показываем второго родителя в семье с общим предком, не его родословную.
         if(isParent(e)&&e.b===id&&f.edges.some(k=>isParent(k)&&k.b===id&&ancestors.has(k.a)))shown.add(e.a);
@@ -32,6 +35,7 @@ window.Kin = window.Kin || {};
       for(const ids of [ancestors,collateral,children])for(const id of ids)shown.add(id);
     }
     for(const p of f.people)if(p.candidateFor&&!p.archivedCandidate&&shown.has(p.candidateFor))shown.add(p.id);
+    for(const p of f.people)if(p.researchOnly)shown.delete(p.id);
     const people=[...list.values()].filter(p=>shown.has(p.id));
     const edges=f.edges.filter(e=>shown.has(e.a)&&shown.has(e.b));
     const record=people.filter(p=>!p.empty);
@@ -46,7 +50,7 @@ window.Kin = window.Kin || {};
   }
   // Подпись относится к ближайшему известному члену семьи.
   // Для имён без заданной формы показываем исходное написание.
-  const genitive={Нионила:'Нионилы',Полина:'Полины',Олимпиада:'Олимпиады',Зоя:'Зои',Игнат:'Игната',Евдокия:'Евдокии',Андрей:'Андрея',Ольга:'Ольги',Константин:'Константина',Галина:'Галины',Владимир:'Владимира',Виктор:'Виктора',Адель:'Адель',Василий:'Василия',Илья:'Ильи',Пелагея:'Пелагеи',Макар:'Макара',Антонина:'Антонины',Омельян:'Омельяна'};
+  const genitive={Нионила:'Нионилы',Неонила:'Неонилы',Полина:'Полины',Олимпиада:'Олимпиады',Зоя:'Зои',Игнат:'Игната',Евдокия:'Евдокии',Андрей:'Андрея',Ольга:'Ольги',Константин:'Константина',Галина:'Галины',Владимир:'Владимира',Виктор:'Виктора',Адель:'Адель',Василий:'Василия',Илья:'Ильи',Пелагея:'Пелагеи',Макар:'Макара',Антонина:'Антонины',Омельян:'Омельяна'};
   function slotText(f,id){
     const seats=new Map(f.slots.map(s=>[s.id,s]));
     const slot=seats.get(id);

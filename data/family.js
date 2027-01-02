@@ -1,5 +1,5 @@
 window.FAMILY_DATA = {
-  "revision": 33,
+  "revision": 44,
   "slots": [
     {
       "id": "slot_vlad_m_m",
@@ -255,11 +255,11 @@ window.FAMILY_DATA = {
       "died": "2002",
       "birthplace": "",
       "deathplace": "",
-      "places": "Николаев",
+      "places": "Брянщина; Ленинград; Красноярск-26 (ныне Железногорск); Николаев",
       "grave": "",
-      "education": "",
-      "occupation": "",
-      "bio": "Семья переехала из России в Николаев.",
+      "education": "Ленинградский кораблестроительный институт",
+      "occupation": "Работа в конструкторском бюро Красноярска-26",
+      "bio": "До переезда в Николаев жил с семьёй в Красноярске-26.",
       "question": "",
       "source": "",
       "status": "partial",
@@ -529,9 +529,9 @@ window.FAMILY_DATA = {
           "review": true
         },
         {
-          "path": "documents/nki-r881-op2-t1.pdf",
+          "path": "documents/nki-r881-op2-p01.jpg",
           "kind": "document",
-          "title": "НКИ · оригинал описи Р-881, оп. 2, т. 1",
+          "title": "Опись НКИ · Р-881, оп. 2, т. 1 · кадр 1",
           "review": true
         },
         {
@@ -575,18 +575,18 @@ window.FAMILY_DATA = {
       "maiden": "",
       "label": "",
       "sex": "m",
-      "born": "",
+      "born": "1910",
       "died": "",
       "birthplace": "",
       "deathplace": "",
-      "places": "",
+      "places": "Николаев, ул. Садовая, 27 (адресная картотека 1942–1944).",
       "grave": "Николаев, старое кладбище у автовокзала",
       "education": "",
       "occupation": "",
       "bio": "",
       "question": "",
-      "source": "",
-      "status": "memory",
+      "source": "ДАМО, Н-1016, карточка № 7026.",
+      "status": "partial",
       "portrait": 3,
       "photo": "",
       "gallery": [
@@ -594,7 +594,7 @@ window.FAMILY_DATA = {
           "path": "documents/address-7026.jpg",
           "kind": "document",
           "title": "Адресная карточка № 7026 · Андрей Ильич",
-          "review": true
+          "review": false
         }
       ]
     },
@@ -607,18 +607,18 @@ window.FAMILY_DATA = {
       "maiden": "Ракуленко",
       "label": "",
       "sex": "f",
-      "born": "",
+      "born": "1908",
       "died": "",
       "birthplace": "",
       "deathplace": "",
-      "places": "",
+      "places": "Николаев, ул. Садовая, 27 (адресная картотека 1942–1944).",
       "grave": "Мешковское кладбище (за Николаевом)",
       "education": "",
       "occupation": "Учитель истории.",
       "bio": "В годы войны находилась в эвакуации.",
       "question": "",
-      "source": "",
-      "status": "memory",
+      "source": "ДАМО, Н-1016, карточка № 7030.",
+      "status": "partial",
       "portrait": 3,
       "photo": "",
       "gallery": [
@@ -626,7 +626,7 @@ window.FAMILY_DATA = {
           "path": "documents/address-7030.jpg",
           "kind": "document",
           "title": "Адресная карточка № 7030 · Ольга Макаровна",
-          "review": true
+          "review": false
         }
       ]
     },
@@ -899,7 +899,7 @@ window.FAMILY_DATA = {
       "occupation": "",
       "bio": "18 декабря 1911 года по старому стилю родилась Зоя Александровна Герасименко.\n18 января 1912 года (5 января по старому стилю) крещена в Александро-Невской церкви Николаева.",
       "question": "",
-      "source": "Н33-1, Н33-2 · ДАМО, алфавит браков 1930, № 1245; метрическая книга ф. 484, оп. 1, д. 1634, запись № 18.",
+      "source": "Н33-1, Н33-2 · ДАМО, алфавит браков 1930, № 1245; метрическая книга ф. 484, оп. 1, д. 1634, запись № 18; Н37-2 и Н37-3.",
       "status": "partial",
       "portrait": 1,
       "photo": "",
@@ -926,6 +926,36 @@ window.FAMILY_DATA = {
           "path": "documents/shnurov-gerasimenko-1930-detail.jpg",
           "kind": "document",
           "title": "Алфавит браков · строка Шнуров — Герасименко",
+          "review": false
+        },
+        {
+          "path": "documents/v37-gerasimenko-marriage-484-1-1554-p091-witness.jpg",
+          "kind": "document",
+          "title": "Поручитель Николай Крючковский",
+          "review": false
+        },
+        {
+          "path": "documents/v37-gerasimenko-zoya-484-1-1634-p008-detail.jpg",
+          "kind": "document",
+          "title": "Метрика Зои · отчество Пелагии",
+          "review": false
+        },
+        {
+          "path": "documents/v37-gerasimenko-zoya-484-1-1634-p008-godparents.jpg",
+          "kind": "document",
+          "title": "Метрика Зои · крёстные",
+          "review": false
+        },
+        {
+          "path": "documents/v37-gerasimenko-olga-484-1-1636-p071.jpg",
+          "kind": "document",
+          "title": "Метрика Ольги · №171",
+          "review": false
+        },
+        {
+          "path": "documents/v37-gerasimenko-olga-484-1-1636-p071-detail.jpg",
+          "kind": "document",
+          "title": "Метрика Ольги · родители",
           "review": false
         }
       ]
@@ -1195,8 +1225,8 @@ window.FAMILY_DATA = {
     {
       "id": "slot_adel_m_m",
       "first": "Илья",
-      "last": "",
-      "middle": "",
+      "last": "Клейменов",
+      "middle": "Васильевич",
       "nick": "",
       "maiden": "",
       "label": "",
@@ -1205,14 +1235,14 @@ window.FAMILY_DATA = {
       "died": "",
       "birthplace": "",
       "deathplace": "",
-      "places": "",
+      "places": "Место сословной приписки — деревня Троицкая, Стегаловская волость, Елецкий уезд, Орловская губерния.",
       "grave": "Николаев, старое кладбище у автовокзала",
       "education": "",
       "occupation": "",
-      "bio": "",
+      "bio": "Крестьянин. Православный.\n1 марта 1905 года (16 февраля по старому стилю) венчался с Пелагеей Онуфриевной.",
       "question": "",
-      "source": "",
-      "status": "memory",
+      "source": "ДАМО, ф. 484, оп. 1, д. 1452, ч. II, № 8; д. 1637, ч. I, № 163; д. 1217, ч. I, № 36.",
+      "status": "partial",
       "portrait": 1,
       "photo": "",
       "gallery": [
@@ -1220,19 +1250,31 @@ window.FAMILY_DATA = {
           "path": "documents/m1452-30.jpg",
           "kind": "document",
           "title": "Брак Ильи и Пелагеи · 1905",
-          "review": true
+          "review": false
         },
         {
           "path": "documents/m1452-6.jpg",
           "kind": "document",
           "title": "Евдокия · Рождение, 1905",
-          "review": true
+          "review": false
         },
         {
           "path": "documents/m1637-79.jpg",
           "kind": "document",
           "title": "Антонина · Рождение, 1915",
-          "review": true
+          "review": false
+        },
+        {
+          "path": "documents/kleymenov-alexander-484-1-1217-p023-v36.jpg",
+          "kind": "document",
+          "title": "Рождение Александра · 1907, №36",
+          "review": false
+        },
+        {
+          "path": "documents/kleymenov-alexander-484-1-1217-detail-v36.jpg",
+          "kind": "document",
+          "title": "Рождение Александра · родители и дата",
+          "review": false
         }
       ]
     },
@@ -1242,21 +1284,21 @@ window.FAMILY_DATA = {
       "last": "Клейменова",
       "middle": "Онуфриевна",
       "nick": "",
-      "maiden": "Моглеванная",
+      "maiden": "Маглеванная",
       "label": "",
       "sex": "f",
-      "born": "≈ 1881",
+      "born": "1880",
       "died": "",
       "birthplace": "",
       "deathplace": "",
-      "places": "",
+      "places": "Николаев, ул. Садовая, 27 (адресная картотека 1942–1944). Место сословной приписки до брака — Худяки, Худяковская волость, Черкасский уезд, Киевская губерния.",
       "grave": "Николаев, старое кладбище у автовокзала",
       "education": "",
       "occupation": "",
-      "bio": "",
+      "bio": "Православная.\n1 марта 1905 года (16 февраля по старому стилю) венчалась с Ильёй Васильевичем.",
       "question": "",
-      "source": "",
-      "status": "memory",
+      "source": "ДАМО, Н-1016, № 7031; ф. 484, оп. 1, д. 1452, ч. II, № 8; д. 1637, ч. I, № 163; д. 1217, ч. I, № 36.",
+      "status": "partial",
       "portrait": 1,
       "photo": "",
       "gallery": [
@@ -1264,25 +1306,25 @@ window.FAMILY_DATA = {
           "path": "documents/m1452-30.jpg",
           "kind": "document",
           "title": "Брак Ильи и Пелагеи · 1905",
-          "review": true
+          "review": false
         },
         {
           "path": "documents/address-7031.jpg",
           "kind": "document",
           "title": "Пелагея Онуфриевна Клейменова",
-          "review": true
+          "review": false
         },
         {
           "path": "documents/m1452-6.jpg",
           "kind": "document",
           "title": "Евдокия · Рождение, 1905",
-          "review": true
+          "review": false
         },
         {
           "path": "documents/m1637-79.jpg",
           "kind": "document",
           "title": "Антонина · Рождение, 1915",
-          "review": true
+          "review": false
         },
         {
           "path": "documents/khudyaky-1850-p003.webp",
@@ -1361,6 +1403,18 @@ window.FAMILY_DATA = {
           "title": "Худяки · ревизия 1850 · кадр 95",
           "kind": "document",
           "review": true
+        },
+        {
+          "path": "documents/kleymenov-alexander-484-1-1217-p023-v36.jpg",
+          "kind": "document",
+          "title": "Рождение Александра · 1907, №36",
+          "review": false
+        },
+        {
+          "path": "documents/kleymenov-alexander-484-1-1217-detail-v36.jpg",
+          "kind": "document",
+          "title": "Рождение Александра · родители и дата",
+          "review": false
         }
       ]
     },
@@ -1651,13 +1705,13 @@ window.FAMILY_DATA = {
       "died": "",
       "birthplace": "",
       "deathplace": "",
-      "places": "",
+      "places": "Николаев, ул. Садовая, 27 (адресная картотека 1942–1944).",
       "grave": "",
       "education": "",
       "occupation": "",
       "bio": "",
       "question": "",
-      "source": "",
+      "source": "ДАМО, Н-1016, карточка № 7024.",
       "status": "hypothesis",
       "portrait": 1,
       "photo": "",
@@ -1666,7 +1720,7 @@ window.FAMILY_DATA = {
           "path": "documents/address-7024.jpg",
           "title": "Анна Макаровна · адресная карточка №7024",
           "kind": "document",
-          "review": true
+          "review": false
         }
       ],
       "candidateFor": "olga"
@@ -1674,13 +1728,13 @@ window.FAMILY_DATA = {
     {
       "id": "evdokia_il",
       "first": "Евдокия",
-      "last": "Клейманова",
+      "last": "Клейменова",
       "middle": "Ильинична",
       "nick": "",
       "maiden": "",
       "label": "",
       "sex": "f",
-      "born": "01.03.1905",
+      "born": "14.03.1905",
       "died": "",
       "birthplace": "",
       "deathplace": "",
@@ -1688,10 +1742,10 @@ window.FAMILY_DATA = {
       "grave": "",
       "education": "",
       "occupation": "",
-      "bio": "",
+      "bio": "Родилась 1 марта 1905 года по старому стилю.",
       "question": "",
-      "source": "",
-      "status": "hypothesis",
+      "source": "ДАМО, ф. 484, оп. 1, д. 1452, ч. I, запись № 13.",
+      "status": "document",
       "portrait": 1,
       "photo": "",
       "gallery": [
@@ -1699,7 +1753,7 @@ window.FAMILY_DATA = {
           "path": "documents/m1452-6.jpg",
           "title": "Метрическая запись Евдокии · 1905",
           "kind": "document",
-          "review": true
+          "review": false
         },
         {
           "path": "documents/address-7019.jpg",
@@ -1707,8 +1761,7 @@ window.FAMILY_DATA = {
           "kind": "document",
           "review": true
         }
-      ],
-      "candidateFor": "slot_adel_m_f"
+      ]
     },
     {
       "id": "antonina_il",
@@ -1719,18 +1772,18 @@ window.FAMILY_DATA = {
       "maiden": "",
       "label": "",
       "sex": "f",
-      "born": "12.06.1915",
+      "born": "25.06.1915",
       "died": "",
       "birthplace": "",
       "deathplace": "",
-      "places": "",
+      "places": "Николаев, ул. Садовая, 27 (адресная картотека 1942–1944).",
       "grave": "",
       "education": "",
       "occupation": "",
-      "bio": "Крещение — Александро-Невская церковь, Николаев.",
+      "bio": "Родилась 12 июня 1915 года по старому стилю.\n18 июля 1915 года (5 июля по старому стилю) крещена в Александро-Невской церкви Николаева.",
       "question": "",
-      "source": "",
-      "status": "hypothesis",
+      "source": "ДАМО, ф. 484, оп. 1, д. 1637, ч. I, № 163; Н-1016, № 7027.",
+      "status": "document",
       "portrait": 1,
       "photo": "",
       "gallery": [
@@ -1738,16 +1791,15 @@ window.FAMILY_DATA = {
           "path": "documents/m1637-79.jpg",
           "title": "Метрическая запись Антонины · 1915",
           "kind": "document",
-          "review": true
+          "review": false
         },
         {
           "path": "documents/address-7027.jpg",
           "title": "Адресная карточка Антонины",
           "kind": "document",
-          "review": true
+          "review": false
         }
-      ],
-      "candidateFor": "slot_adel_m_f"
+      ]
     },
     {
       "id": "alexander_il",
@@ -1758,35 +1810,46 @@ window.FAMILY_DATA = {
       "maiden": "",
       "label": "",
       "sex": "m",
-      "born": "1907",
+      "born": "25.02.1907",
       "died": "",
-      "birthplace": "",
+      "birthplace": "Николаев",
       "deathplace": "",
-      "places": "",
+      "places": "Николаев, ул. Садовая, 27, кв. 5 (05.05.1942).",
       "grave": "",
       "education": "",
-      "occupation": "",
-      "bio": "",
+      "occupation": "Жестянщик.",
+      "bio": "Родился 12 февраля 1907 года по старому стилю.\n9 марта 1907 года (24 февраля по старому стилю) крещён в Александро-Невской церкви Николаева.",
       "question": "",
-      "source": "",
-      "status": "hypothesis",
+      "source": "ДАМО, ф. 484, оп. 1, д. 1217, ч. I, № 36; Н-1016, № 7020 и 7021.",
+      "status": "document",
       "portrait": 1,
       "photo": "",
       "gallery": [
         {
+          "path": "documents/kleymenov-alexander-484-1-1217-p023-v36.jpg",
+          "kind": "document",
+          "title": "Рождение Александра · 1907, №36",
+          "review": false
+        },
+        {
+          "path": "documents/kleymenov-alexander-484-1-1217-detail-v36.jpg",
+          "kind": "document",
+          "title": "Рождение Александра · родители и дата",
+          "review": false
+        },
+        {
           "path": "documents/address-7020.jpg",
           "title": "Адресная карточка №7020",
           "kind": "document",
-          "review": true
+          "review": false
         },
         {
           "path": "documents/address-7021.jpg",
           "title": "Адресная карточка №7021",
           "kind": "document",
-          "review": true
+          "review": false
         }
-      ],
-      "candidateFor": "slot_adel_m_f"
+      ]
     },
     {
       "id": "maria_leont",
@@ -1801,13 +1864,13 @@ window.FAMILY_DATA = {
       "died": "",
       "birthplace": "",
       "deathplace": "",
-      "places": "",
+      "places": "Николаев, ул. Садовая, 27 (адресная картотека 1942–1944).",
       "grave": "",
       "education": "",
       "occupation": "",
       "bio": "",
       "question": "",
-      "source": "",
+      "source": "ДАМО, Н-1016, карточка № 7029.",
       "status": "hypothesis",
       "portrait": 1,
       "photo": "",
@@ -1816,7 +1879,7 @@ window.FAMILY_DATA = {
           "path": "documents/address-7029.jpg",
           "title": "Адресная карточка №7029",
           "kind": "document",
-          "review": true
+          "review": false
         }
       ],
       "candidateFor": "andrei"
@@ -1852,9 +1915,15 @@ window.FAMILY_DATA = {
           "review": false
         },
         {
-          "path": "documents/shnurov-484-1-1581-p079.pdf",
+          "path": "documents/shnurov-484-1-1581-p079-frame001.webp",
           "kind": "document",
-          "title": "Титул и запись из метрической книги",
+          "title": "Метрическая книга 1914 · Валентин Харитонович · кадр 1",
+          "review": false
+        },
+        {
+          "path": "documents/shnurov-484-1-1581-p079-frame002.webp",
+          "kind": "document",
+          "title": "Метрическая книга 1914 · Валентин Харитонович · кадр 2",
           "review": false
         },
         {
@@ -1888,9 +1957,9 @@ window.FAMILY_DATA = {
           "review": true
         },
         {
-          "path": "documents/nki-r881-op2-t1.pdf",
+          "path": "documents/nki-r881-op2-p01.jpg",
           "kind": "document",
-          "title": "НКИ · оригинал описи Р-881, оп. 2, т. 1",
+          "title": "Опись НКИ · Р-881, оп. 2, т. 1 · кадр 1",
           "review": true
         },
         {
@@ -1932,9 +2001,15 @@ window.FAMILY_DATA = {
           "review": false
         },
         {
-          "path": "documents/shnurov-484-1-1583-p068.pdf",
+          "path": "documents/shnurov-484-1-1583-p068-frame001.webp",
           "kind": "document",
-          "title": "Титул и запись из метрической книги",
+          "title": "Метрическая книга 1916 · Александр Харитонович · кадр 1",
+          "review": false
+        },
+        {
+          "path": "documents/shnurov-484-1-1583-p068-frame002.webp",
+          "kind": "document",
+          "title": "Метрическая книга 1916 · Александр Харитонович · кадр 2",
           "review": false
         },
         {
@@ -2033,7 +2108,9 @@ window.FAMILY_DATA = {
       "portrait": 1,
       "photo": "",
       "gallery": [],
-      "candidateFor": "slot_vlad_m"
+      "candidateFor": "slot_vlad_m",
+      "archivedCandidate": true,
+      "researchOnly": true
     },
     {
       "id": "motya_punin",
@@ -2500,13 +2577,15 @@ window.FAMILY_DATA = {
           "review": true
         },
         {
-          "path": "documents/punin-9765718.pdf",
+          "path": "documents/punin-9765718-frame001.webp",
           "kind": "document",
-          "title": "Госпитальная книга · строка 21 · PDF и архивный шифр",
+          "title": "Госпитальная книга · строка 21 · кадр 1",
           "review": true
         }
       ],
-      "candidateFor": "slot_vlad_m"
+      "candidateFor": "slot_vlad_m",
+      "archivedCandidate": true,
+      "researchOnly": true
     },
     {
       "first": "Иван",
@@ -2565,9 +2644,9 @@ window.FAMILY_DATA = {
           "review": true
         },
         {
-          "path": "documents/punin-9765718.pdf",
+          "path": "documents/punin-9765718-frame001.webp",
           "kind": "document",
-          "title": "Госпитальная книга · строка 21 · PDF и архивный шифр",
+          "title": "Госпитальная книга · строка 21 · кадр 1",
           "review": true
         }
       ],
@@ -2596,7 +2675,14 @@ window.FAMILY_DATA = {
       "sex": "f",
       "status": "hypothesis",
       "portrait": 1,
-      "gallery": [],
+      "gallery": [
+        {
+          "path": "documents/v40-ksenia-index.jpg",
+          "kind": "document",
+          "title": "Ксения Иосифова Пунина — восприемница 1910 · возможное совпадение, снимок указателя",
+          "review": true
+        }
+      ],
       "candidateFor": "slot_vlad_m"
     },
     {
@@ -2850,13 +2936,15 @@ window.FAMILY_DATA = {
           "review": true
         },
         {
-          "path": "documents/punin-57542715.pdf",
+          "path": "documents/punin-57542715-frame001.webp",
           "kind": "document",
-          "title": "Донесение · запись 238 · PDF и архивный шифр",
+          "title": "Донесение · запись 238 · кадр 1",
           "review": true
         }
       ],
-      "candidateFor": "slot_vlad_m"
+      "candidateFor": "slot_vlad_m",
+      "archivedCandidate": true,
+      "researchOnly": true
     },
     {
       "id": "evdokia_vasilevna_punina",
@@ -2889,14 +2977,15 @@ window.FAMILY_DATA = {
           "review": true
         },
         {
-          "path": "documents/punin-57542715.pdf",
+          "path": "documents/punin-57542715-frame001.webp",
           "kind": "document",
-          "title": "Донесение · запись 238 · PDF и архивный шифр",
+          "title": "Донесение · запись 238 · кадр 1",
           "review": true
         }
       ],
       "candidateFor": "slot_vlad_f",
-      "archivedCandidate": true
+      "archivedCandidate": true,
+      "researchOnly": true
     },
     {
       "id": "vasiliy_savelyevich_archive",
@@ -2929,13 +3018,15 @@ window.FAMILY_DATA = {
           "review": true
         },
         {
-          "path": "documents/punin-75063345.pdf",
+          "path": "documents/punin-75063345-frame001.webp",
           "kind": "document",
-          "title": "Приказ · запись 2 · PDF и архивный шифр",
+          "title": "Приказ · запись 2 · кадр 1",
           "review": true
         }
       ],
-      "candidateFor": "slot_vlad_m"
+      "candidateFor": "slot_vlad_m",
+      "archivedCandidate": true,
+      "researchOnly": true
     },
     {
       "id": "maria_andreevna_kostuchenko",
@@ -2968,18 +3059,19 @@ window.FAMILY_DATA = {
           "review": true
         },
         {
-          "path": "documents/punin-75063345.pdf",
+          "path": "documents/punin-75063345-frame001.webp",
           "kind": "document",
-          "title": "Приказ · запись 2 · PDF и архивный шифр",
+          "title": "Приказ · запись 2 · кадр 1",
           "review": true
         }
       ],
       "candidateFor": "slot_vlad_f",
-      "archivedCandidate": true
+      "archivedCandidate": true,
+      "researchOnly": true
     },
     {
       "id": "slot_vlad_f",
-      "first": "Нионила",
+      "first": "Неонила",
       "last": "",
       "middle": "",
       "nick": "",
@@ -3006,7 +3098,7 @@ window.FAMILY_DATA = {
       "id": "slot_gala_f_f",
       "first": "Пелагия",
       "last": "Герасименко",
-      "middle": "Андреевна",
+      "middle": "Адриановна",
       "nick": "Поля",
       "maiden": "",
       "label": "",
@@ -3015,13 +3107,13 @@ window.FAMILY_DATA = {
       "died": "",
       "birthplace": "",
       "deathplace": "",
-      "places": "",
+      "places": "Деревня Похвальная, Малоархангельский уезд Орловской губернии (сословная приписка в брачной записи 1911 года).",
       "grave": "",
       "education": "",
       "occupation": "",
       "bio": "Православная.",
       "question": "",
-      "source": "Н33-2 · ДАМО, ф. 484, оп. 1, д. 1634, запись № 18.",
+      "source": "ДАМО, ф. 484, оп. 1, д. 1634, № 18; д. 1554, ч. II, № 11; д. 1636, № 171 (сопоставление Н37-1–3).",
       "status": "partial",
       "photo": "",
       "portrait": 1,
@@ -3036,6 +3128,54 @@ window.FAMILY_DATA = {
           "path": "documents/gerasimenko-zoya-484-1-1634-parents.jpg",
           "kind": "document",
           "title": "Родители Зои · увеличение записи",
+          "review": false
+        },
+        {
+          "path": "documents/v37-gerasimenko-marriage-index-1911-p033.jpg",
+          "kind": "document",
+          "title": "Брачный алфавит 1911 · №11",
+          "review": false
+        },
+        {
+          "path": "documents/v37-gerasimenko-marriage-484-1-1554-p091.jpg",
+          "kind": "document",
+          "title": "Венчание · 11.02.1911, №11",
+          "review": false
+        },
+        {
+          "path": "documents/v37-gerasimenko-marriage-484-1-1554-p091-detail.jpg",
+          "kind": "document",
+          "title": "Жених и невеста · оригинал",
+          "review": false
+        },
+        {
+          "path": "documents/v37-gerasimenko-marriage-484-1-1554-p091-witness.jpg",
+          "kind": "document",
+          "title": "Поручитель Николай Крючковский",
+          "review": false
+        },
+        {
+          "path": "documents/v37-gerasimenko-zoya-484-1-1634-p008-detail.jpg",
+          "kind": "document",
+          "title": "Метрика Зои · отчество Пелагии",
+          "review": false
+        },
+        {
+          "path": "documents/v37-gerasimenko-zoya-484-1-1634-p008-godparents.jpg",
+          "kind": "document",
+          "title": "Метрика Зои · крёстные",
+          "review": false
+        },
+        {
+          "path": "documents/v37-gerasimenko-olga-484-1-1636-p071.jpg",
+          "kind": "document",
+          "title": "Метрика Ольги · №171",
+          "review": false
+        },
+        {
+          "path": "documents/v37-gerasimenko-olga-484-1-1636-p071-detail.jpg",
+          "kind": "document",
+          "title": "Метрика Ольги · родители",
           "review": false
         }
       ]
@@ -3058,7 +3198,7 @@ window.FAMILY_DATA = {
       "education": "",
       "occupation": "",
       "bio": "",
-      "question": "Возможная мать Пелагии Андреевны; родство не подтверждено.",
+      "question": "Возможная мать Пелагии Адриановны; родство не подтверждено.",
       "source": "Анна Владимировна Пунина, сообщение Артёму от 31.12.2026 (С27-1).",
       "status": "hypothesis",
       "photo": "",
@@ -3157,21 +3297,39 @@ window.FAMILY_DATA = {
           "review": false
         },
         {
-          "path": "documents/shnurov-484-1-1581-p079.pdf",
+          "path": "documents/shnurov-484-1-1581-p079-frame001.webp",
           "kind": "document",
-          "title": "Метрическая книга · титул и акт № 190",
+          "title": "Метрическая книга 1914 · Валентин Харитонович · кадр 1",
           "review": false
         },
         {
-          "path": "documents/shnurov-484-1-1583-p068.pdf",
+          "path": "documents/shnurov-484-1-1581-p079-frame002.webp",
           "kind": "document",
-          "title": "Метрическая книга · титул и акт № 144",
+          "title": "Метрическая книга 1914 · Валентин Харитонович · кадр 2",
           "review": false
         },
         {
-          "path": "documents/shnurov-484-1-1585-p181.pdf",
+          "path": "documents/shnurov-484-1-1583-p068-frame001.webp",
           "kind": "document",
-          "title": "Метрическая книга · титул и акт № 74",
+          "title": "Метрическая книга 1916 · Александр Харитонович · кадр 1",
+          "review": false
+        },
+        {
+          "path": "documents/shnurov-484-1-1583-p068-frame002.webp",
+          "kind": "document",
+          "title": "Метрическая книга 1916 · Александр Харитонович · кадр 2",
+          "review": false
+        },
+        {
+          "path": "documents/shnurov-484-1-1585-p181-frame001.webp",
+          "kind": "document",
+          "title": "Метрическая книга 1919 · Тамара Харитоновна · кадр 1",
+          "review": false
+        },
+        {
+          "path": "documents/shnurov-484-1-1585-p181-frame002.webp",
+          "kind": "document",
+          "title": "Метрическая книга 1919 · Тамара Харитоновна · кадр 2",
           "review": false
         },
         {
@@ -3219,9 +3377,15 @@ window.FAMILY_DATA = {
           "review": false
         },
         {
-          "path": "documents/shnurov-484-1-1585-p181.pdf",
+          "path": "documents/shnurov-484-1-1585-p181-frame001.webp",
           "kind": "document",
-          "title": "Титул и запись из метрической книги",
+          "title": "Метрическая книга 1919 · Тамара Харитоновна · кадр 1",
+          "review": false
+        },
+        {
+          "path": "documents/shnurov-484-1-1585-p181-frame002.webp",
+          "kind": "document",
+          "title": "Метрическая книга 1919 · Тамара Харитоновна · кадр 2",
           "review": false
         },
         {
@@ -3287,21 +3451,39 @@ window.FAMILY_DATA = {
           "review": false
         },
         {
-          "path": "documents/shnurov-484-1-1581-p079.pdf",
+          "path": "documents/shnurov-484-1-1581-p079-frame001.webp",
           "kind": "document",
-          "title": "Метрическая книга · титул и акт № 190",
+          "title": "Метрическая книга 1914 · Валентин Харитонович · кадр 1",
           "review": false
         },
         {
-          "path": "documents/shnurov-484-1-1583-p068.pdf",
+          "path": "documents/shnurov-484-1-1581-p079-frame002.webp",
           "kind": "document",
-          "title": "Метрическая книга · титул и акт № 144",
+          "title": "Метрическая книга 1914 · Валентин Харитонович · кадр 2",
           "review": false
         },
         {
-          "path": "documents/shnurov-484-1-1585-p181.pdf",
+          "path": "documents/shnurov-484-1-1583-p068-frame001.webp",
           "kind": "document",
-          "title": "Метрическая книга · титул и акт № 74",
+          "title": "Метрическая книга 1916 · Александр Харитонович · кадр 1",
+          "review": false
+        },
+        {
+          "path": "documents/shnurov-484-1-1583-p068-frame002.webp",
+          "kind": "document",
+          "title": "Метрическая книга 1916 · Александр Харитонович · кадр 2",
+          "review": false
+        },
+        {
+          "path": "documents/shnurov-484-1-1585-p181-frame001.webp",
+          "kind": "document",
+          "title": "Метрическая книга 1919 · Тамара Харитоновна · кадр 1",
+          "review": false
+        },
+        {
+          "path": "documents/shnurov-484-1-1585-p181-frame002.webp",
+          "kind": "document",
+          "title": "Метрическая книга 1919 · Тамара Харитоновна · кадр 2",
           "review": false
         },
         {
@@ -3396,7 +3578,7 @@ window.FAMILY_DATA = {
       "occupation": "",
       "bio": "Крестьянин. Место приписки — село Бужанка Лысянской волости Звенигородского уезда Киевской губернии.\nПравославный.",
       "question": "",
-      "source": "Н33-2 · ДАМО, ф. 484, оп. 1, д. 1634, запись № 18.",
+      "source": "ДАМО, ф. 484, оп. 1, д. 1634, № 18 (Александр); д. 1554, № 11 и д. 1636, № 171 (Адриан; сверка в исследовании Н37-1–3).",
       "status": "partial",
       "portrait": 2,
       "photo": "",
@@ -3412,8 +3594,256 @@ window.FAMILY_DATA = {
           "kind": "document",
           "title": "Родители Зои · увеличение записи",
           "review": false
+        },
+        {
+          "path": "documents/v37-gerasimenko-marriage-index-1911-p033.jpg",
+          "kind": "document",
+          "title": "Брачный алфавит 1911 · №11",
+          "review": false
+        },
+        {
+          "path": "documents/v37-gerasimenko-marriage-484-1-1554-p091.jpg",
+          "kind": "document",
+          "title": "Венчание · 11.02.1911, №11",
+          "review": false
+        },
+        {
+          "path": "documents/v37-gerasimenko-marriage-484-1-1554-p091-detail.jpg",
+          "kind": "document",
+          "title": "Жених и невеста · оригинал",
+          "review": false
+        },
+        {
+          "path": "documents/v37-gerasimenko-marriage-484-1-1554-p091-witness.jpg",
+          "kind": "document",
+          "title": "Поручитель Николай Крючковский",
+          "review": false
+        },
+        {
+          "path": "documents/v37-gerasimenko-zoya-484-1-1634-p008-detail.jpg",
+          "kind": "document",
+          "title": "Метрика Зои · отчество Пелагии",
+          "review": false
+        },
+        {
+          "path": "documents/v37-gerasimenko-zoya-484-1-1634-p008-godparents.jpg",
+          "kind": "document",
+          "title": "Метрика Зои · крёстные",
+          "review": false
+        },
+        {
+          "path": "documents/v37-gerasimenko-olga-484-1-1636-p071.jpg",
+          "kind": "document",
+          "title": "Метрика Ольги · №171",
+          "review": false
+        },
+        {
+          "path": "documents/v37-gerasimenko-olga-484-1-1636-p071-detail.jpg",
+          "kind": "document",
+          "title": "Метрика Ольги · родители",
+          "review": false
         }
       ]
+    },
+    {
+      "id": "alexey_gavrilovich_kleymenov",
+      "first": "Алексей",
+      "last": "Клейменов",
+      "middle": "Гаврилович",
+      "nick": "",
+      "maiden": "",
+      "label": "",
+      "sex": "m",
+      "born": "1924",
+      "died": "",
+      "birthplace": "",
+      "deathplace": "",
+      "places": "Николаев, ул. Садовая, 27 (адресная картотека 1942–1944).",
+      "grave": "",
+      "education": "",
+      "occupation": "",
+      "bio": "",
+      "question": "",
+      "source": "ДАМО, Н-1016, карточка № 7022.",
+      "status": "hypothesis",
+      "portrait": 1,
+      "photo": "",
+      "gallery": [
+        {
+          "path": "documents/address-7022.jpg",
+          "kind": "document",
+          "title": "Алексей Гаврилович · карточка № 7022",
+          "review": false
+        }
+      ],
+      "candidateFor": "andrei"
+    },
+    {
+      "id": "olga_adrianovna_gerasimenko",
+      "first": "Ольга",
+      "last": "Герасименко",
+      "middle": "Адриановна",
+      "nick": "",
+      "maiden": "",
+      "label": "",
+      "sex": "f",
+      "born": "24.07.1914",
+      "died": "",
+      "birthplace": "",
+      "deathplace": "",
+      "places": "",
+      "grave": "",
+      "education": "",
+      "occupation": "",
+      "bio": "Родилась 11 июля 1914 года по старому стилю.\n11 августа 1914 года (29 июля по старому стилю) крещена в Александро-Невской церкви Николаева.",
+      "question": "",
+      "source": "ДАМО, ф. 484, оп. 1, д. 1636, ч. I, № 171, л. 65 об.–66, кадр 071. Н37-3.",
+      "status": "document",
+      "portrait": 1,
+      "photo": "",
+      "gallery": [
+        {
+          "path": "documents/v37-gerasimenko-olga-484-1-1636-p071.jpg",
+          "kind": "document",
+          "title": "Метрика Ольги · №171",
+          "review": false
+        },
+        {
+          "path": "documents/v37-gerasimenko-olga-484-1-1636-p071-detail.jpg",
+          "kind": "document",
+          "title": "Метрика Ольги · родители",
+          "review": false
+        }
+      ]
+    },
+    {
+      "id": "neonila_spiridonovna_tolchenova",
+      "first": "Неонила",
+      "last": "Толченова",
+      "middle": "Спиридоновна",
+      "nick": "",
+      "maiden": "",
+      "label": "",
+      "sex": "f",
+      "born": "",
+      "died": "",
+      "birthplace": "",
+      "deathplace": "",
+      "places": "Щегловка, Севский уезд Орловской губернии",
+      "grave": "",
+      "education": "",
+      "occupation": "",
+      "bio": "",
+      "question": "",
+      "source": "https://genealogy.den-red.ru/places/shcheglovka/index/mk1908-1913/",
+      "status": "hypothesis",
+      "portrait": 1,
+      "photo": "",
+      "gallery": [
+        {
+          "path": "documents/punin-v40-neonila-index.jpg",
+          "kind": "document",
+          "title": "Неонила Спиридонова Толченова — две строки 1913 · снимок указателя, не оригинал",
+          "review": true
+        },
+        {
+          "path": "documents/v41-tolchenov-punin1908.jpg",
+          "kind": "document",
+          "title": "Две записи о крещении: Марина Пунина и Илья Толченов (1908) · материал для сверки, снимок указателя",
+          "review": true
+        },
+        {
+          "path": "documents/v41-andrei-olga-natalia1911.jpg",
+          "kind": "document",
+          "title": "Феодора Пунина, 1911: родители и восприемники Толченовы · материал для сверки, снимок указателя",
+          "review": true
+        }
+      ],
+      "candidateFor": "slot_vlad_f",
+      "archivedCandidate": true,
+      "researchOnly": true
+    },
+    {
+      "id": "vasiliy_punin_1910_met",
+      "first": "Василий",
+      "last": "Пунин",
+      "middle": "",
+      "nick": "",
+      "maiden": "",
+      "label": "",
+      "sex": "m",
+      "born": "16.01.1910",
+      "died": "",
+      "birthplace": "дер. Щегловка, Севский уезд Орловской губернии",
+      "deathplace": "",
+      "places": "",
+      "grave": "",
+      "education": "",
+      "occupation": "",
+      "bio": "",
+      "question": "",
+      "source": "https://genealogy.den-red.ru/places/shcheglovka/index/mk1908-1913/",
+      "status": "hypothesis",
+      "portrait": 1,
+      "photo": "",
+      "gallery": [
+        {
+          "path": "documents/v40-vasiliy-1910-detail.jpg",
+          "kind": "document",
+          "title": "Василий Пунин — рождение 03.01.1910 ст. ст. · снимок указателя, не оригинал",
+          "review": true
+        },
+        {
+          "path": "documents/v41-vasiliy1910-tolchenova.jpg",
+          "kind": "document",
+          "title": "Василий Пунин, 1910: родители и восприемники · материал для сверки, снимок указателя",
+          "review": true
+        },
+        {
+          "path": "documents/v41-ivan-vasiliev-anna1912.jpg",
+          "kind": "document",
+          "title": "Анастасия Пунина, 1912: Иван Васильев Пунин и Анна(?) Иванова · материал для сверки, снимок указателя",
+          "review": true
+        }
+      ],
+      "candidateFor": "slot_vlad_m",
+      "archivedCandidate": true,
+      "researchOnly": true
+    },
+    {
+      "id": "vasiliy_punin_1911_met",
+      "first": "Василий",
+      "last": "Пунин",
+      "middle": "",
+      "nick": "",
+      "maiden": "",
+      "label": "",
+      "sex": "m",
+      "born": "10.01.1912",
+      "died": "",
+      "birthplace": "дер. Щегловка, Севский уезд Орловской губернии",
+      "deathplace": "",
+      "places": "",
+      "grave": "",
+      "education": "",
+      "occupation": "",
+      "bio": "",
+      "question": "",
+      "source": "https://genealogy.den-red.ru/places/shcheglovka/index/mk1908-1913/",
+      "status": "hypothesis",
+      "portrait": 1,
+      "photo": "",
+      "gallery": [
+        {
+          "path": "documents/v40-vasiliy-1911-index.jpg",
+          "kind": "document",
+          "title": "Василий Пунин — рождение 28.12.1911 ст. ст. · снимок указателя, не оригинал",
+          "review": true
+        }
+      ],
+      "candidateFor": "slot_vlad_m",
+      "archivedCandidate": true,
+      "researchOnly": true
     }
   ],
   "edges": [
@@ -3978,29 +4408,22 @@ window.FAMILY_DATA = {
       "a": "olga",
       "b": "anna_makarovna",
       "kind": "hypothesis",
-      "note": "С Ольгой совпадает отчество, но девичья фамилия и родители не установлены. Родство возможно, не доказано.",
+      "note": "Совпадают отчество и адрес Ольги; родство не установлено.",
       "uncertain": true
     },
     {
       "a": "slot_adel_m_f",
       "b": "evdokia_il",
-      "kind": "hypothesis",
-      "note": "ДАМО ф.484, оп.1, д.1452, ч.I №13; карточка №7019. Связь документальной пары с семейной Пелагеей и Андреем ещё не подтверждена.",
-      "uncertain": true
+      "kind": "parent",
+      "note": "Отец и мать прямо названы в метрической записи рождения; Н35-2.",
+      "uncertain": false
     },
     {
       "a": "slot_adel_m_f",
       "b": "antonina_il",
-      "kind": "hypothesis",
-      "note": "ДАМО ф.484, оп.1, д.1637, кадр 79; адресная карточка №7027. Связь с семьёй требует подтверждения; дата по указателю, без пересчёта календаря.",
-      "uncertain": true
-    },
-    {
-      "a": "slot_adel_m_f",
-      "b": "alexander_il",
-      "kind": "hypothesis",
-      "note": "ДАМО Н-1016, карточки №7020 и №7021; могут относиться к одному человеку. Возможный брат Андрея; родители не доказаны. Не путать с Александром Петровичем.",
-      "uncertain": true
+      "kind": "parent",
+      "note": "Отец и мать прямо названы в метрической записи рождения; Н35-2.",
+      "uncertain": false
     },
     {
       "a": "andrei",
@@ -4230,7 +4653,7 @@ window.FAMILY_DATA = {
       "a": "olympiada_polinina_mother",
       "b": "slot_gala_f_f",
       "kind": "parent",
-      "note": "С27-1: возможная мать бабушки Поли; имя Олимпиада известно лишь как неуверенное воспоминание. Н33-2 устанавливает имя Пелагия Андреевна; происхождение Пелагии осталось открытым.",
+      "note": "С27-1: возможная мать бабушки Поли; имя Олимпиада по семейному свидетельству. Н37-2: Пелагия Адриановна, мать ещё не установлена.",
       "uncertain": true
     },
     {
@@ -4330,6 +4753,84 @@ window.FAMILY_DATA = {
       "kind": "hypothesis",
       "note": "Возможная сестра Анны Карповны. В метрической записи № 190 за 1914 год мать Валентина — Анна Карпова, восприемница — Александра Карпова Лукасевич. Совпадение отчества и участие в крещении дают рабочую гипотезу, но не подтверждают общих родителей. Девичья фамилия Анны неизвестна. (Н32-1)",
       "uncertain": true
+    },
+    {
+      "a": "slot_adel_m_m",
+      "b": "evdokia_il",
+      "kind": "parent",
+      "note": "Оба родителя прямо названы в метрике; Н35-2.",
+      "uncertain": false
+    },
+    {
+      "a": "slot_adel_m_m",
+      "b": "antonina_il",
+      "kind": "parent",
+      "note": "Оба родителя прямо названы в метрике; Н35-2.",
+      "uncertain": false
+    },
+    {
+      "a": "andrei",
+      "b": "alexey_gavrilovich_kleymenov",
+      "kind": "hypothesis",
+      "note": "Совместный адрес Садовая, 27; степень родства не установлена.",
+      "uncertain": true
+    },
+    {
+      "a": "slot_adel_m_m",
+      "b": "alexander_il",
+      "kind": "parent",
+      "note": "Оба родителя прямо указаны в метрике 1907, ДАМО 484-1-1217 №36 (Н36-1).",
+      "uncertain": false
+    },
+    {
+      "a": "slot_adel_m_f",
+      "b": "alexander_il",
+      "kind": "parent",
+      "note": "Оба родителя прямо указаны в метрике 1907, ДАМО 484-1-1217 №36 (Н36-1).",
+      "uncertain": false
+    },
+    {
+      "a": "slot_gala_f_f",
+      "b": "olga_adrianovna_gerasimenko",
+      "kind": "parent",
+      "note": "Н37-1–3: Пелагия Адрианова в браке 1911 и в метриках Зои и Ольги; связь с высокой уверенностью.",
+      "uncertain": false
+    },
+    {
+      "a": "slot_gala_f_m",
+      "b": "olga_adrianovna_gerasimenko",
+      "kind": "parent",
+      "note": "Н37-3: отец Ольги Адриан Викторов Герасименко; в метрике Зои Александр Викторов. Совпавшие приписка, жена и свидетели; сверить имя.",
+      "uncertain": true
+    },
+    {
+      "a": "slot_gala_f_m",
+      "b": "slot_gala_f_f",
+      "kind": "partner",
+      "note": "Н37-2: мать Зои названа законной женой отца; Н37-1: брачный акт №11 сопоставлен с высокой уверенностью, имя жениха расходится.",
+      "uncertain": false,
+      "marriage": 1
+    },
+    {
+      "a": "slot_vlad_f",
+      "b": "neonila_spiridonovna_tolchenova",
+      "kind": "hypothesis",
+      "note": "Н40: найдено совпадение в опубликованном указателе; личность и родство с Владимиром не установлены.",
+      "uncertain": true
+    },
+    {
+      "a": "slot_vlad_m",
+      "b": "vasiliy_punin_1910_met",
+      "kind": "hypothesis",
+      "note": "Н40: найдено совпадение в опубликованном указателе; личность и родство с Владимиром не установлены.",
+      "uncertain": true
+    },
+    {
+      "a": "slot_vlad_m",
+      "b": "vasiliy_punin_1911_met",
+      "kind": "hypothesis",
+      "note": "Н40: найдено совпадение в опубликованном указателе; личность и родство с Владимиром не установлены.",
+      "uncertain": true
     }
   ],
   "events": [],
@@ -4364,24 +4865,24 @@ window.FAMILY_DATA = {
       "note": "В николаевском указателе за 1939 год совпали девичья фамилия Клейменова, имя Адель, начало отчества и 17 апреля. Рядом стоит 2063. Родители в строке не названы. Степень родства Адель и Любы пока не установлена. По семейному рассказу от 30.12.2026 Григорий Карпович Бережок — муж одной из двоюродных или троюродных сестёр. Имя супруги и линия неизвестны; добавлена только связь-гипотеза."
     },
     "andrei": {
-      "status": "Вероятное совпадение",
-      "note": "У Андрея Ильича в адресной карточке указан 1910 год и тот же дом, что у Ольги Макаровны и Пелагеи Онуфриевны. Метрика с именами его родителей пока не найдена."
+      "status": "Адрес и год рождения; тождество высокой уверенности",
+      "note": "Н37-5. Проверены опубликованные алфавиты смертей Александро-Невской и Водопойской церквей по фамилиям Клейменов, Кайменов, Клеименов, Клейманов (А.-Невская) и Клейменов, Кайменов (Водопой): точных совпадений нет. Это не доказывает отсутствия человека в оригинальных книгах. Для Пелагеи Онуфриевны найден перечень метрик Михайло-Архангельской церкви с. Худяки, в том числе ДАЧкО ф.931 оп.1 д.3177 (11.1876–09.1883), 3232 (1878–1879), 3276 (1880), 3341 (1882–1883), а также 3351 (10.1883–10.1890). Сами листы не прочитаны; рождение Пелагеи и Андрея не подтверждены.\n\nИстория до v37 (сохранена; чтение отчества Андреевна в старых заметках исправлено в v37): Н36-1. В Александро-Невской церкви найден третий ребёнок той же пары: Александр (№36, ф.484, оп.1, д.1217, 1907). В алфавите он записан Кайменов; при дальнейшей проверке Андрея необходимо включать Кайменов, Клейманов, Клименов и поиск по имени/отчеству. Это усиливает совпадение семьи по адресу, но не заменяет собственную запись рождения Андрея.\n\nИстория до v36 (сохранена): Н35-1. №7026: Андрей Ильич Клейменов, 1910, Садовая 27. В том же доме Пелагея Онуфриевна, Антонина Ильинична и Ольга Макаровна. У Пелагеи и Антонины документы независимо подтверждают мать и дочь одной пары. Совокупность с семейными сведениями позволяет перенести год и адрес. Рождение Андрея с обоими родителями ещё не найдено; имеющаяся семейная родительская связь не объявляется прямым метрическим доказательством.\n\nИстория до v35 (сохранена): У Андрея Ильича в адресной карточке указан 1910 год и тот же дом, что у Ольги Макаровны и Пелагеи Онуфриевны. Метрика с именами его родителей пока не найдена."
     },
     "olga": {
-      "status": "Вероятное совпадение",
-      "note": "Карточка Ольги Макаровны даёт 1908 год и тот же адрес, что у Андрея Ильича. Девичья фамилия Ракуленко известна из семьи. По семейным сведениям, родственница Мелания Макаровна Ракуленко похоронена рядом с Ольгой. Степень родства пока неизвестна."
+      "status": "Адрес и год рождения; тождество высокой уверенности",
+      "note": "Н35-1. №7030: Ольга Макаровна Клейменова, 1908, Садовая 27, совпадает имя, отчество, фамилия после брака и дом Андрея Ильича. Девичья фамилия Ракуленко известна из семейных сведений. Адресная карточка не устанавливает точную дату пребывания и не доказывает или опровергает эвакуацию. У Анны Макаровны тот же адрес, но её родители и девичья фамилия неизвестны.\n\nИстория до v35 (сохранена): Карточка Ольги Макаровны даёт 1908 год и тот же адрес, что у Андрея Ильича. Девичья фамилия Ракуленко известна из семьи. По семейным сведениям, родственница Мелания Макаровна Ракуленко похоронена рядом с Ольгой. Степень родства пока неизвестна."
     },
     "as": {
       "status": "Сведения семьи",
       "note": "Людмила умерла в младенчестве по семейным сведениям. Связь болезни с поездкой в эвакуацию остаётся предположением."
     },
     "slot_adel_m_m": {
-      "status": "Вероятное совпадение",
-      "note": "В Водопойской церкви 16 февраля 1905 года вступили в брак Илья Васильевич Клейменов и Пелагея Онуфриевна. Связь пары с Андреем Ильичом пока не доказана. В записи о браке 1905 года Илья Васильевич Клейменов, из Троицкого Стегаловской волости Елецкого уезда. Возможный приход — село Крутое. Родство с Петром не доказано. Возраст жениха в акте 1905 года — 26 лет; указанное в карточке время рождения является расчётным, не метрической датой."
+      "status": "Брак и отцовство трёх детей документированы",
+      "note": "Н37-5. Проверены опубликованные алфавиты смертей Александро-Невской и Водопойской церквей по фамилиям Клейменов, Кайменов, Клеименов, Клейманов (А.-Невская) и Клейменов, Кайменов (Водопой): точных совпадений нет. Это не доказывает отсутствия человека в оригинальных книгах. Для Пелагеи Онуфриевны найден перечень метрик Михайло-Архангельской церкви с. Худяки, в том числе ДАЧкО ф.931 оп.1 д.3177 (11.1876–09.1883), 3232 (1878–1879), 3276 (1880), 3341 (1882–1883), а также 3351 (10.1883–10.1890). Сами листы не прочитаны; рождение Пелагеи и Андрея не подтверждены.\n\nИстория до v37 (сохранена; чтение отчества Андреевна в старых заметках исправлено в v37): Н36-1. Третий документированный ребёнок пары — Александр, рождённый 12.02.1907 ст. ст. (25.02.1907 н. ст.), метрическая книга Александро-Невской церкви, ДАМО ф.484, оп.1, д.1217, ч.I, №36, кадр 023. Оба родителя поимённо совпадают с браком 1905 года и метриками Евдокии и Антонины; Илья указан крестьянином Орловской губернии Елецкого уезда. В алфавите Александр обозначен как Кайменов (№4607). У Александра с Садовой 27 иное число рождения; тождество высокой уверенности, но дата расходится. Родство Андрея и Петра ищем отдельно.\n\nИстория до v36 (сохранена): Н35-2. 16.02.1905 ст. ст. (01.03.1905 н. ст.), запись №8, ДАМО ф. 484, оп. 1, д. 1452, ч. II, л. 29: Илья Васильевич Клейменов, 26 лет, крестьянин Орловской губ., Елецкого у., Стегаловской вол., деревни Троицкой; Пелагия Онуфриева Маглеванная, 24 года; оба православные, первым браком. Те же родители прямо названы в записях Евдокии (1905) и Антонины (1915). Пелагея и Антонина имеют один адрес с Андреем Ильичом; это сильная совокупность совпадений с семейной линией. Собственная адресная карточка Ильи и запись о рождении Андрея пока не найдены. Возраст Ильи расчётный; принадлежность Петра не установлена.\n\nИстория до v35 (сохранена): В Водопойской церкви 16 февраля 1905 года вступили в брак Илья Васильевич Клейменов и Пелагея Онуфриевна. Связь пары с Андреем Ильичом пока не доказана. В записи о браке 1905 года Илья Васильевич Клейменов, из Троицкого Стегаловской волости Елецкого уезда. Возможный приход — село Крутое. Родство с Петром не доказано. Возраст жениха в акте 1905 года — 26 лет; указанное в карточке время рождения является расчётным, не метрической датой."
     },
     "slot_adel_m_f": {
-      "status": "Вероятное совпадение",
-      "note": "По указателю к браку 1905 года невесту звали Пелагея Онуфриевна Моглеванная. У Пелагеи Клейменовой в карточке тот же дом, что у Андрея и Ольги. В записи 1905 года брак первый у обоих. Добрачная фамилия Моглеванная/Маглеванная, место Худяки. В ревизии 1850 года обнаружено 12 хозяйств с вариантами этой фамилии. Польское происхождение и предполагаемый первый брак с поляком не доказаны. Повторное чтение кадра: возраст невесты 24 года; для рождения приоритет ДАЧкО, ф. 931, оп. 1, д. 3276 (1880) и д. 3177 (11.1876–09.1883). Прочитаны отдельные кадры д. 3167 за 1875–1876, но записи об Онуфрии не установлены."
+      "status": "Брак, материнство трёх детей и адрес документированы",
+      "note": "Н37-5. Проверены опубликованные алфавиты смертей Александро-Невской и Водопойской церквей по фамилиям Клейменов, Кайменов, Клеименов, Клейманов (А.-Невская) и Клейменов, Кайменов (Водопой): точных совпадений нет. Это не доказывает отсутствия человека в оригинальных книгах. Для Пелагеи Онуфриевны найден перечень метрик Михайло-Архангельской церкви с. Худяки, в том числе ДАЧкО ф.931 оп.1 д.3177 (11.1876–09.1883), 3232 (1878–1879), 3276 (1880), 3341 (1882–1883), а также 3351 (10.1883–10.1890). Сами листы не прочитаны; рождение Пелагеи и Андрея не подтверждены.\n\nИстория до v37 (сохранена; чтение отчества Андреевна в старых заметках исправлено в v37): Н36-1. Третий документированный ребёнок пары — Александр, рождённый 12.02.1907 ст. ст. (25.02.1907 н. ст.), метрическая книга Александро-Невской церкви, ДАМО ф.484, оп.1, д.1217, ч.I, №36, кадр 023. Оба родителя поимённо совпадают с браком 1905 года и метриками Евдокии и Антонины; Илья указан крестьянином Орловской губернии Елецкого уезда. В алфавите Александр обозначен как Кайменов (№4607). У Александра с Садовой 27 иное число рождения; тождество высокой уверенности, но дата расходится. Родство Андрея и Петра ищем отдельно.\n\nИстория до v36 (сохранена): Н35-1, Н35-2. Карточка 7031: Пелагея Онуфриевна Клейменова, 1880, Садовая 27. Брак №8 (1905) и метрики Евдокии и Антонины называют её и Илью Васильевича супругами и родителями этих дочерей. Возраст 24 в феврале 1905 согласуется с 1880 из карточки. Место сословной приписки — Худяки, не доказанное место рождения. Девичья фамилия в рукописи читается Маг-леванная, вариант указателя Моглеванная сохранён. Первый брак у обоих; прежняя версия о первом браке с поляком документами не подтверждена. Пётр родился до брака; материнство не установлено. Ревизия Худяков 1850 полезна для дальнейшего поиска, но конкретное родство с дворами не доказано.\n\nИстория до v35 (сохранена): По указателю к браку 1905 года невесту звали Пелагея Онуфриевна Моглеванная. У Пелагеи Клейменовой в карточке тот же дом, что у Андрея и Ольги. В записи 1905 года брак первый у обоих. Добрачная фамилия Моглеванная/Маглеванная, место Худяки. В ревизии 1850 года обнаружено 12 хозяйств с вариантами этой фамилии. Польское происхождение и предполагаемый первый брак с поляком не доказаны. Повторное чтение кадра: возраст невесты 24 года; для рождения приоритет ДАЧкО, ф. 931, оп. 1, д. 3276 (1880) и д. 3177 (11.1876–09.1883). Прочитаны отдельные кадры д. 3167 за 1875–1876, но записи об Онуфрии не установлены."
     },
     "slot_adel_f_m": {
       "status": "Сведения семьи",
@@ -4400,8 +4901,8 @@ window.FAMILY_DATA = {
       "note": "Н33-1 · В алфавите браков Николаева 1926–1931, кадр 297/313, за 1930 год прочитана строка «Шнуров К. Х. — Герасименко З. А. — 1245 — 10 VIII». Инициалы мужа, девичья фамилия и инициалы жены документированы указателем. Это не полный акт брака. Сопоставление высокой уверенности: редкие фамилия и инициалы мужа совпадают с Константином Харитоновичем; инициалы невесты З. А. совпадают с полной записью Зои Александровны Герасименко, а имя и отчество её матери близки к семейному «бабушка Поля, Полина Андреевна». В 1932 году в том же городе зарегистрирован Георгий Шнуров с отчеством Конст. Полный брачный акт № 1245 и полный акт рождения Георгия пока не найдены; они должны подтвердить тождество людей и указать родителей. Не путать документированную Зою Герасименко с абсолютно доказанным тождеством Зое Шнуровой.\n\nН33-3 · Алфавит рождений Николаева 1930–1932, кадр 197/206: «Шнуров Георгий Конст. 18 VIII 32 г. 1930а». Современная форма — Георгий Константинович Шнуров. Дата 18.08.1932 приведена в указателе; номер записи читается 1930а. Точное различие между датой рождения и регистрации следует проверить в полном акте; в карточке указан год, а точная дата — как дата из алфавита. Имени матери и полного имени отца в строке нет. Редкое сочетание фамилии, отчества, места и времени убедительно согласуется с известным Георгием, сыном Константина и Зои.\n\nН33-4 · В соседнем кадре 196 алфавита рождений 1930–1932 найдено имя «Шнурова Надежда Харит. 25 V 32 г. 1316». Возможная родственница Константина, но ни мать, ни полное имя отца, ни связь с нашей семьёй не указаны. Не добавлять в дерево как дочь Харитона без полного акта. Автобиография Константина 1939 года не подтверждает такую сестру. Сначала запросить акт № 1316.\n\nН33-6 · На основе личного листка Константина (documents/k-029-02.jpg) уточнено направление за 1933–1937 годы: работал в Тургенском совхозе в Казахстане; в анкете есть связи с Алма-Атинским обкомом ВЛКСМ и Иссыкским районом. В каталоге Государственного архива Алматинской области, Енбекшиказахский филиал, указан фонд Р-75 «Тургенский» овцеводческий совхоз, 873 дела по личному составу за 1934–1996 гг. Именное дело Константина не найдено. После обнаружения брака 1930 и Георгия 1932 в Николаеве это направление прежде всего важно для проверки рождения Галины и проживания семьи в 1933–1937; место рождения Галины не установлено. Не считать Казахстан доказанным местом её рождения.\n\nИстория до v33 (сохранена): Три независимые записи Касперовской церкви называют одну и ту же законную супружескую пару: Харитон Еремеевич Шнуров-Шнуренок и Анна Карповна, оба православные. Родители Александра, Валентина и Тамары документально установлены. Сопоставление с Константином — сильное косвенное доказательство: в его автобиографии ровно два брата и сестра, редкие фамилия и отчество совпадают, семья проживает в Николаеве, Анна помнит брата Шуру, а профессиональные биографии кандидатов согласуются с указанными в автобиографии занятиями. Собственная метрика Константина (Одесса, 1910) ещё не найдена. Поэтому родительство именно Константина оставлено отмеченным как высоковероятное, без утверждения о прямом доказательстве. Полнородность трёх детей с метриками доказана. При сопоставлении с автобиографией Константина остаётся разночтение: он сообщает о переезде отца в Николаев в 1915, тогда как Валентин крещён в Николаеве уже в октябре 1914. Это может означать более раннее пребывание или неточную дату в автобиографии; не считать объяснение установленным. В анкете Константина бывшее сословие родителей указано как «мещан», в метриках отец назван крестьянином; это также требует сверки. В метриках отец назван крестьянином (1919 — гражданином) деревни Маслишки, Михайловской волости, Свенцянского уезда, Виленской губернии, то есть указана приписка, а не доказанное место рождения. Историческое название подтверждено географическим указателем ЛГИА: перепись 1897 года, ф. 768, оп. 1, д. 19, л. 49–82. Сами переписные листы не прочитаны. Н28-1: автобиография Константина от 21.12.1939, documents/k-030-01.jpg и k-030-02.jpg. С27-1: сообщение Анны Владимировны Пуниной от 31.12.2026.\n\nН31-5 · ДАОО: официальный каталог метрических книг, раздел «Православ’я», Сретенская церковь Одессы, ф. 37, оп. 13, д. 805 (1910, рождения, браки и смерти; печатная с. 41). Книга указана в перечне электронных дел, но файл не открылся. На официальной странице алфавитных указателей христиан, родившихся в Одессе, в открытом каталоге видны только 1898, 1899_1, 1900 и 1902; 1910 отсутствует в этом опубликованном наборе. Искать через картотеку и метрические книги всех подходящих приходов, а не только Сретенского. Личная метрика Константина не найдена. Подготовлен черновик запроса в ДАОО по обеим формам фамилии; не отправлен.\n\nН32-6 · Одесса: в дополнительной описи ДАОО ф. 37, оп. 1а, д. 897 — брачные обыски Михайловской церкви Одессы, 1910, 100 листов; на Вікіджерелах приведена ссылка FamilySearch 115507057. Это новый маршрут для возможного венчания Харитона и Анны, но не городская книга всех браков и не запись рождения Константина. Оригинал не прочитан; венчание в этом приходе не установлено.\n\nН32-5 · В описи ЛГИА ф. 605, оп. 18 (Свенцянское благочиние) найдена брачная книга 1897–1915, д. 38; в той же описи — метрические книги 1864–1913. Каталог FamilySearch 1002073: Петропавловская православная церковь Свенцян. Первоначальный приоритет — проверить приходскую принадлежность Маслишек, затем рождение Харитона (ориентировочно 1865–1890 как поисковый интервал, не дата жизни), венчание и перепись 1897. Оригинальные листы FamilySearch закрыты проверкой доступа; запись не прочитана. Именной поиск Шнуров в СВРТ — пять совпадений без привязки к Свенцянскому уезду; Шнуренок — запрос не открылся. Не исключает наличие семьи."
     },
     "slot_gala_f": {
-      "status": "Метрика и алфавит браков; тождество высокой уверенности",
-      "note": "Н33-1 · В алфавите браков Николаева 1926–1931, кадр 297/313, за 1930 год прочитана строка «Шнуров К. Х. — Герасименко З. А. — 1245 — 10 VIII». Инициалы мужа, девичья фамилия и инициалы жены документированы указателем. Это не полный акт брака. Сопоставление высокой уверенности: редкие фамилия и инициалы мужа совпадают с Константином Харитоновичем; инициалы невесты З. А. совпадают с полной записью Зои Александровны Герасименко, а имя и отчество её матери близки к семейному «бабушка Поля, Полина Андреевна». В 1932 году в том же городе зарегистрирован Георгий Шнуров с отчеством Конст. Полный брачный акт № 1245 и полный акт рождения Георгия пока не найдены; они должны подтвердить тождество людей и указать родителей. Не путать документированную Зою Герасименко с абсолютно доказанным тождеством Зое Шнуровой.\n\nН33-2 · Алфавит рождений Александро-Невской церкви Николаева, кадр 73, № указателя 2285: Герасименко Зоя Александровна, 18.12.1911, запись № 18, дело 1634, л. 6 об. Оригинал — ДАМО, ф. 484, оп. 1, д. 1634, кадр 8/174, первая часть метрической книги за 1912 год, женская запись № 18. Рождение 18 декабря 1911 и крещение 5 января 1912 (старый стиль), соответственно 31.12.1911 и 18.01.1912 по новому стилю. Родители: крестьянин Киевской губернии, Звенигородского уезда, Лысянской волости, села Бужанки Александр Викторов Герасименко и законная жена его Пелагия Андреева, православные. Современные формы отчеств — Викторович и Андреевна. Бужанка — место сословной приписки отца, не установленное место рождения родителей. Крещение в Николаеве; место рождения ребёнка отдельно не прописано. Лист в указателе и видимый номер листа могут различаться; надёжные ориентиры — дело 1634, кадр 8, запись № 18. Сопоставление высокой уверенности: редкие фамилия и инициалы мужа совпадают с Константином Харитоновичем; инициалы невесты З. А. совпадают с полной записью Зои Александровны Герасименко, а имя и отчество её матери близки к семейному «бабушка Поля, Полина Андреевна». В 1932 году в том же городе зарегистрирован Георгий Шнуров с отчеством Конст. Полный брачный акт № 1245 и полный акт рождения Георгия пока не найдены; они должны подтвердить тождество людей и указать родителей. Не путать документированную Зою Герасименко с абсолютно доказанным тождеством Зое Шнуровой.\n\nН33-5 · Бужанка (село, бывшая Лысянская волость Звенигородского уезда Киевской губернии; ныне Черкасская область Украины). В каталоге метрических книг Державного архіву Черкаської області найден фонд 931, оп. 2, Софиевская церковь: д. 127 (1901–1906, 1908–1910), д. 128 (1910–1912), д. 120 (1911); также д. 122 (1875–1880), 123 (1882–1889), 124 (1886–1897), 125 (1890–1899), 126 (1898–1905). Уточнить покрытие частей книг и точные листы. FamilySearch: каталог 1297292, микрофильм 2287790 item 1 (д. 127), item 2 (д. 128); 2287859 item 3 (д. 120). Каталог просмотрен, изображения самих записей пока не проверены: FamilySearch требует входа. Приоритет — брак Александра и Пелагии до конца 1911 года, затем рождения обоих. Отчества дают имена вероятных дедов Зои: Виктор по отцу и Андрей по матери. Полные имена, даты, фамилии и конкретные записи предков не установлены. Олимпиада остаётся гипотезой.\n\nИстория до v33 (сохранена): v28: Поисковые сочетания Зоя Шнурова/Полина Андреевна, Николаев не дали связанной именной записи. Н28-6: дальнейшая проверка актов брака и рождения.\n\nДо v28: v27: Анна Владимировна Пунина назвала матерью своей бабушки Зои Полину Андреевну. Фамилия и годы жизни не сообщены. Связь известна семье, архивная запись ещё не найдена. По неуверенному воспоминанию Анны («по моему»), матерью бабушки Поли (Полины Андреевны) была Олимпиада. Связь предположительная; фамилия, отчество и даты неизвестны. Не присваивать фамилию без документа. Анна Владимировна Пунина, сообщение Артёму от 31.12.2026 (С27-1).\n\nДо v27: Зоя Шнурова известна по рассказам семьи. В просмотренных материалах Константина нет прямой связи с Зоей."
+      "status": "Метрика; брак родителей и сестра сопоставлены с высокой уверенностью",
+      "note": "Н38-1. ЦГИАК Украины, ф.127, оп.1015, д.1321, исповедная ведомость Свято-Софийской церкви села Бужанки Звенигородского уезда Киевской епархии за 1912 год. Кадр 5 (л.3) — титул; кадр 6 (л.3 об.–4) — именные строки. В разделе «Военные» прямо записаны Захарий Викторов Герасименко, 32 года (ориентир 1879–1880), жена Мария Игнатьева, 25 лет, и их дочь Вера, 4 года. Именные номера 28 (муж.), 29–30 (жен.). Также читаются Моисей Петров Горасименко, 35 лет, и Григорий Андреев Герасименка, 35 лет; их связь с разыскиваемой семьёй не установлена. Сопоставление с брачной записью 1911 (Н37-1): Адриан Викторов Герасименко (Герман), 24 года, приписан к той же Бужанке; Захарий мог быть его старшим братом. Это гипотеза, НЕ доказанное родство: имя отца Виктор следует из отчеств, но тождество двух отцов не установлено. В дереве новые узлы и связи не создавались. Ведомость сохранила только короткий именной список духовных и военных, затем итоговую таблицу; не полный перечень населения. Адриана, Александра и Виктора среди именных строк не обнаружено; отсутствие записи не означает, что их там не было.\n\nН38-3. Для деревни Похвальной (Похвальное) Александровской волости Малоархангельского уезда найден приход: Михаило-Архангельская церковь с. Архангельское на Неручи (не Архангельское на Очке и не Александровское в Куракине). В опубликованном списке церковных приходов на 1904 год Похвальное перечислено среди селений этого прихода. Ссылка на приход совпадает с официальным межфондовым хронологическим указателем ГАОО. В нём ф.101 оп.1 д.1952а (1890–1893, 391 л.), д.1952 (часть рождений 1890, браки/смерти 1896), д.1953 (1897, без начала), д.1954 (1898), д.1955 (1899, без конца); ф.101 оп.2 д.3314–3321 (1906–1913), 3321а (1918), 3321б (браки 1914 и 1917), 3321в (рождения 1915). Рождения 1894–1895 в этом указателе не перечислены; это не доказательство утраты. Искать отца Адриана в книгах 1890–1893, 1896–1899 и 1906–1913 по актам предполагаемых братьев/сестёр, смерти или браку; Софийская церковь Бужанки — другая ветвь. Имя матери Пелагии, девичья фамилия и собственный акт рождения не подтверждены; приписка к деревне в 1911 не доказывает рождения там.\n\nИстория до v38 (см. уточнение Н38-2 о книгах 1900-х): Н37-1. Брачный алфавит Николаева 1910–1914, кадр 33, Семёновская церковь, 1911, №11, 11.02; оригинал ДАМО ф.484, оп.1, д.1554, ч.II, кадр 091, запись №11, Симеоно-Агрипинская церковь. 11.02.1911 ст. ст. (24.02.1911 н. ст.) венчаны православные, первым браком: крестьянин с. Бужанки Лысянской волости Звенигородского уезда Киевской губ. Адриан Викторов Герасименко (Герман), 24 года; крестьянка-девица деревни Похвальной Малоархангельского уезда Орловской губ. Пелагия Адрианова, 16 лет, фамилия читается предварительно Кентюкова (проверить Кентукова/Кенчукова по ещё одному источнику). Возраст предполагает 1886–1887 год рождения жениха и 1894–1895 год невесты, не точные даты. Поручитель по жениху — мещанин г. Алешек Таврической губернии Николай Михайлов Крючковский.\n\nН37-2. Перечитан оригинал рождения Зои №18, ДАМО 484-1-1634, кадр 008. Отец действительно назван Александр Викторов Герасименко, но отчество матери написано Адрианова, не Андреева: исправлено на Пелагия Адриановна. Крёстный Зои — тот же алешковский мещанин Николай Михайлов Крючковский, что поручитель жениха в браке №11. Крёстная — крестьянка Надежда Леонтиева Ермакова из деревни Похвальной Александровской волости Малоархангельского уезда Орловской губ., той же деревни, к которой приписана невеста. Совпали имя и отчество матери, фамилия и отчество отца, точная приписка отца, поручитель/крёстный и приписка невесты/крёстной; совокупность даёт высокую уверенность, что найден брак родителей Зои. Однако имя отца Александр в метрике Зои и Адриан в браке различается. Не считать это доказанной опиской или вторым именем. Основное имя отца в карточке оставлено по метрике Зои до дополнительной сверки. Девичья фамилия матери и годы рождения сохранены как результаты сопоставления в исследовании, точное написание девичьей фамилии требует проверки.\n\nН37-3. Ольга, женская запись №171, ДАМО ф.484, оп.1, д.1636, ч.I, л.65 об.–66, кадр 071. Рождена 11.07.1914 ст. ст. (24.07.1914 н. ст.), крещена 29.07.1914 ст. ст. (11.08.1914 н. ст.) в Александро-Невской церкви Николаева. Родители: тот же крестьянин Бужанки Адриан Викторов Герасименко (в скобках вариант фамилии, читается Герменко), законная жена Пелагия Адрианова. Полное совпадение с брачной парой 1911 по имени, отчеству, фамилии и приписке отца, а также имени и отчеству матери. Ольга — документированная дочь этой пары и с высокой уверенностью сестра Зои. Связь с отцом в дереве обозначена как требующая сверки имени Александр/Адриан; отдельного отца-дубля не создаём. Родство с матерью отражено на основе совокупности записей.\n\nН37-4. Нина Герман, 14.11.1918, жен. №228, А.-Невская церковь, ДАМО 484-1-1640, л.91 об.–92, кадр 093: отец Андрей Космин Герман из Витебской губернии, Городокского уезда; мать Мария Григорьева. Не дочь изучаемой супружеской пары. Сведения о ней в дерево не внесены.\n\nН37-6. Деревня Похвальная действительно перечислена по Александровской волости Малоархангельского уезда в указателе населённых мест на 1909 г. (издание 1912 г.). Это подтверждает исторический топоним, но не приход и не состав семьи. Следующее действие — установить приход деревни и проверить рождение Пелагии Адриановны около 1894–1895; установить ещё один акт семьи Герасименко / Герман с именем отца.\n\nИстория до v37 (сохранена; чтение отчества Андреевна в старых заметках исправлено в v37): Н36-2. Софийская церковь Бужанки, ДАЧкО ф.931 оп.2: метрические книги д.122 (1880), 123 (1882–1889), 124 (1886–1897), 125 (1890–1899), 128 (1910–1912), 120 (1911), 129 (1913–1914), 127 (1915–1917), 126 (1917–1919). Цифровые ссылки есть в OpenHeritage/FamilySearch, но просмотр оригиналов остановлен проверкой безопасности FamilySearch; содержимое не проверено. В каталоге нет метрик Бужанки за 1900–1909, что не доказывает их утраты. Исповедные ведомости ЦДІАК 127-1015-1321 (1912), Софийская церковь, л.3–4 по оглавлению; состав семей не прочитан. Клировые ведомости 127-1009-1054 (1900) не являются полными посемейными списками. Н36-3. Вторичная расшифровка списка рекрутов 1863 г. (ДАЧкО ф.703 оп.1 д.2, №108) называет Павла Трофимова Герасименко, также записанного как Герман, из Бужанки. Оригинальная запись не проверена, родства с Александром Викторовичем не установлено; вариант фамилии пригоден для поиска.\nН36-4. Сверены две метрические записи той же Александро-Невской церкви за 1910 год. Николай, рождён 26.12.1909 ст. ст., №3, ДАМО 484-1-1632, л.1 об.–2, кадр 003: николаевский мещанин Лукиан (Лука) Данилович Герасименко и Пелагия Семёновна. Анна, 08.09.1910 ст. ст., №152, л.68 об.–69, кадр 070: крестьянин Иосиф Леонтьевич Герасименко из с. Косары, Каменской волости Чигиринского уезда Киевской губ., и Параскева Яковлевна. Это две установленные отдельные супружеские пары, не родители Зои (Александр Викторович и Пелагия Андреевна). Родство с ними пока не подтверждено. В указателе той же церкви 14 записей Герасименко (строки 2281–2294), только Зоя Александровна. Из проверенных указателей брака/рождений других приходов точного совпадения пары не получено.\n\nИстория до v36 (сохранена): Н35-4. Проверены карточки ДАМО Н-1016 №2673 (лицо и оборот) и №2674: Наталья Александровна Герасименко, 1906, родилась в Николаеве, Кузнечная 158, кв. 1, документ от 08.05.1942. Две записи одного человека. Ни мать, ни отец, ни Бужанка не названы; общего адреса с Зоей не установлено. Имя занесено только в журнал проверки, не в древо. Полный акт брака Шнурова и Герасименко №1245 от 10.08.1930 и брак Александра Викторовича с Пелагией Андреевной до конца 1911 остаются приоритетом; метрики Бужанки в каталоге ДАЧкО, ф.931, оп.2, д.127, 128, 120, но новые именные записи оттуда в этом проходе не подтверждены.\n\nН33-1 · В алфавите браков Николаева 1926–1931, кадр 297/313, за 1930 год прочитана строка «Шнуров К. Х. — Герасименко З. А. — 1245 — 10 VIII». Инициалы мужа, девичья фамилия и инициалы жены документированы указателем. Это не полный акт брака. Сопоставление высокой уверенности: редкие фамилия и инициалы мужа совпадают с Константином Харитоновичем; инициалы невесты З. А. совпадают с полной записью Зои Александровны Герасименко, а имя и отчество её матери близки к семейному «бабушка Поля, Полина Андреевна». В 1932 году в том же городе зарегистрирован Георгий Шнуров с отчеством Конст. Полный брачный акт № 1245 и полный акт рождения Георгия пока не найдены; они должны подтвердить тождество людей и указать родителей. Не путать документированную Зою Герасименко с абсолютно доказанным тождеством Зое Шнуровой.\n\nН33-2 · Алфавит рождений Александро-Невской церкви Николаева, кадр 73, № указателя 2285: Герасименко Зоя Александровна, 18.12.1911, запись № 18, дело 1634, л. 6 об. Оригинал — ДАМО, ф. 484, оп. 1, д. 1634, кадр 8/174, первая часть метрической книги за 1912 год, женская запись № 18. Рождение 18 декабря 1911 и крещение 5 января 1912 (старый стиль), соответственно 31.12.1911 и 18.01.1912 по новому стилю. Родители: крестьянин Киевской губернии, Звенигородского уезда, Лысянской волости, села Бужанки Александр Викторов Герасименко и законная жена его Пелагия Андреева, православные. Современные формы отчеств — Викторович и Андреевна. Бужанка — место сословной приписки отца, не установленное место рождения родителей. Крещение в Николаеве; место рождения ребёнка отдельно не прописано. Лист в указателе и видимый номер листа могут различаться; надёжные ориентиры — дело 1634, кадр 8, запись № 18. Сопоставление высокой уверенности: редкие фамилия и инициалы мужа совпадают с Константином Харитоновичем; инициалы невесты З. А. совпадают с полной записью Зои Александровны Герасименко, а имя и отчество её матери близки к семейному «бабушка Поля, Полина Андреевна». В 1932 году в том же городе зарегистрирован Георгий Шнуров с отчеством Конст. Полный брачный акт № 1245 и полный акт рождения Георгия пока не найдены; они должны подтвердить тождество людей и указать родителей. Не путать документированную Зою Герасименко с абсолютно доказанным тождеством Зое Шнуровой.\n\nН33-5 · Бужанка (село, бывшая Лысянская волость Звенигородского уезда Киевской губернии; ныне Черкасская область Украины). В каталоге метрических книг Державного архіву Черкаської області найден фонд 931, оп. 2, Софиевская церковь: д. 127 (1901–1906, 1908–1910), д. 128 (1910–1912), д. 120 (1911); также д. 122 (1875–1880), 123 (1882–1889), 124 (1886–1897), 125 (1890–1899), 126 (1898–1905). Уточнить покрытие частей книг и точные листы. FamilySearch: каталог 1297292, микрофильм 2287790 item 1 (д. 127), item 2 (д. 128); 2287859 item 3 (д. 120). Каталог просмотрен, изображения самих записей пока не проверены: FamilySearch требует входа. Приоритет — брак Александра и Пелагии до конца 1911 года, затем рождения обоих. Отчества дают имена вероятных дедов Зои: Виктор по отцу и Андрей по матери. Полные имена, даты, фамилии и конкретные записи предков не установлены. Олимпиада остаётся гипотезой.\n\nИстория до v33 (сохранена): v28: Поисковые сочетания Зоя Шнурова/Полина Андреевна, Николаев не дали связанной именной записи. Н28-6: дальнейшая проверка актов брака и рождения.\n\nДо v28: v27: Анна Владимировна Пунина назвала матерью своей бабушки Зои Полину Андреевну. Фамилия и годы жизни не сообщены. Связь известна семье, архивная запись ещё не найдена. По неуверенному воспоминанию Анны («по моему»), матерью бабушки Поли (Полины Андреевны) была Олимпиада. Связь предположительная; фамилия, отчество и даты неизвестны. Не присваивать фамилию без документа. Анна Владимировна Пунина, сообщение Артёму от 31.12.2026 (С27-1).\n\nДо v27: Зоя Шнурова известна по рассказам семьи. В просмотренных материалах Константина нет прямой связи с Зоей."
     },
     "georgiy": {
       "status": "Алфавит рождений; именное совпадение высокой уверенности",
@@ -4429,11 +4930,11 @@ window.FAMILY_DATA = {
     },
     "vlad": {
       "status": "Сведения семьи",
-      "note": "v28: Н28-5: поиск по имени Нионила и возможным полным именам братьев и сестры в индексируемой выдаче не позволил установить состав семьи. Новых отождествлений нет.\n\nДо v28: v27: Анна Владимировна Пунина назвала Нионилу матерью своего отца Владимира. Фамилия при рождении, отчество, даты жизни и населённый пункт не сообщены. Нионила — написание со слов Анны. Связь известна семье, актовая запись ещё не найдена. По словам Анны, у её отца Владимира был брат Василий. Это другой человек, не их отец Василий Пунин. Фамилия, отчество, даты жизни и родители брата отдельно не названы; полнородность братьев не установлена. По словам Анны, у её отца Владимира была сестра Шура. «Шура» — семейное имя; вероятная полная форма Александра, но она не установлена. Фамилия, отчество, даты и полнородность не установлены. Анна Владимировна Пунина, сообщение Артёму от 31.12.2026 (С27-1). Поиск по Евдокии и Марии как матери прекращён; архивные записи сохранены.\n\nДо v27: Около 1933–2002. Место рождения открыто. В просмотренных частях николаевских алфавитов 1933–1934 и Водопоя 1932–1934 подходящая запись не установлена (Н21-1, Н21-2). Выявлено дело восстановленных рождений Р-5950, оп. 1, д. 341а, 1934–1936; сами акты не проверены. Уточнить отчество, место и дату рождения по семейным и поздним актовым документам. По словам Артёма (30.12.2026), Александр и его сестра Анна уже учились в школах Николаева, но в раннем детстве, предположительно, жили ещё в России. Семья приехала из России. Александр родился 20.02.1964; рабочий ориентир переезда Владимира с семьёй — вторая половина 1960-х или начало 1970-х, но год, конкретный населённый пункт, место рождения обоих детей и место рождения Владимира неизвестны. Брянщина остаётся семейным ориентиром, не установленным местом. Н22-1–Н22-3. 30.12.2026 Артём подтвердил: его отец Александр Владимирович Пунин (20.02.1964–01.03.2014) учился в николаевской школе № 34 (сейчас лицей № 34). Точные годы обучения неизвестны. Не подтверждено, что Анна училась в той же школе. В советской форме учёта выдачи школьных свидетельств есть место рождения ученика. Запрос в лицей может помочь установить регион прежнего проживания семьи (Н23-1–Н23-4). v24: Приоритет — домохозяйства Пуниных Щегловки и Тростянки, особенно 1940–1942 гг., когда Владимир мог быть ребёнком около 7–9 лет. Исследователь прямо назвал Навлинский архив; оригинал и шифр не получены. Открытая именная сверка результата не дала. Место рождения по-прежнему не установлено. Н24-1–Н24-7. v25: Проверены границы открытых электронных архивов и дополнительные именные источники. Возможное место работы исследовано только как неподтверждённый ориентир (Н25-5); кадровых документов нет. Место рождения и мать не установлены. Приоритет — посемейные книги и документы о рождении сына Александра. v26: По семейному уточнению переезд был добровольным, не эвакуация (Н26-8). Найдены две супруги Василиев из нужного района. Самая интересная — Евдокия Васильевна Пунина, жена Василия Афанасьевича (1916, Тростянка), которого можно сопоставить с форумной семьёй Климентия. При рождении Владимира около 1933 Василию было 16–17 лет, что требует проверки. Владимир в первичных документах не назван (Н26-1–Н26-3)."
+      "note": "С44-1. С44-1 · Уточнение Артёма от 02.01.2027: «Пунин Владимир с Брянщины. Учился в Ленинградском кораблестроительном институте. Вместе с семьей жил и работал в конструкторском бюро в Красноярске 26. (это до переезда в Николаев)». Приоритет — Владимир, его брат Василий и сестра Шура. «С Брянщины» — происхождение, а не установленный населённый пункт рождения. Не заполнять точный год окончания ЛКИ, факультет, специальность, название КБ, адрес проживания, годы работы, дату переезда и место рождения детей без источника. Прежняя гипотеза о радиотехнике не используется в карточке. ЛКИ не равен Николаевскому кораблестроительному институту (НКИ).\n\nН44-2. Установлен фонд Р-6622 бывшего ЛКИ (ныне СПбГМТУ). В каталоге перечислены описи 7-1 (1930–1960, 909 дел), 7-2 (1961–1965, 364 дела), 8 (1947–1955, 126 дел), 9 (1956–1960, 33 дела). Опись 6 (1950–1960) отмечена как выбывшая. Общее описание перечисляет личные дела окончивших и отчисленных студентов только за 1930–1945 гг.; нельзя заключить, что личное дело 1950-х передано в ЦГА. Самый важный адрес — архив самого СПбГМТУ: сайт сообщает о хранении документов вуза и возможности получения справки об учёбе. Контакт: office@smtu.ru, +7 (812) 494-09-02; уточнить процедуру для умершего выпускника без диплома. По приблизительному рождению около 1933 первоначально проверить 1950–1963 (только окно поиска, не даты биографии). Искомые материалы: алфавитный указатель, приказы о зачислении и выпуске, личное дело, автобиография, анкета, направление по распределению. Прямой каталог ЦГА не открылся в браузере (ошибка HTTP/2); метаданные фонда получены из индексируемой копии. Именное дело Владимира не установлено.\n\nН44-3. Красноярск-26 — прежнее открытое название Железногорска. В городе в 1959 году возникло конструкторское предприятие, позднее связанное с именем М. Ф. Решетнёва; это рабочий ориентир, а не установленное место работы Владимира. Существовали и другие проектные организации. Муниципальный архив работает с документами местных органов и муниципальных/ликвидированных организаций; следует узнать, сохранились ли карточки регистрации, жилищные документы или сведения, куда передавались кадровые архивы. Нельзя считать, что личные дела сотрудников конкретного КБ уже находятся здесь. По официальной странице: arhiv@atomlink.ru, (3919) 72-26-59, 72-18-63. Именной поиск в открытой выдаче по названиям городов, предприятию и фамилии Пунин не подтвердил его работодателя. Не приписывать ему участие в каких-либо конкретных проектах; искать только кадровую и семейную документацию.\n\nН44-4. С. П. Кучин, «Всё начинается с проекта», Железногорск (Красноярск-26), 1996. В открытой электронной книге об истории ВНИПИЭТ был выполнен именной полнотекстовый поиск «Пунин»: интерфейс сообщил, что ничего не найдено. Сохранён снимок обложки и поля запроса; исчезнувшее сообщение о результате в снимок не попало. Проверка ограничена распознанным текстом книги (OCR), не равна сплошному просмотру страниц. Книга не содержит найденной записи о Владимире, но отрицательный результат не исключает работу там или в другом бюро.\n\nН44-5. Поиск сочетаний «Пунин Василий Васильевич» и «Пунина Александра Васильевна» с Брянщиной, а Владимира с Брянщиной, ЛКИ, Красноярском-26 и Николаевом не выявил уверенного документального совпадения именно с данной семьёй. Васильевич и Васильевна — возможные отчества для поиска, если родители общие; «Александра» — возможная расшифровка Шуры. Не утверждать эти формы и не соединять с однофамильцами. Нет данных о том, что брат и сестра переезжали с Владимиром. Ключ — анкета или автобиография Владимира с семьёй либо установление места рождения, далее посемейные/похозяйственные книги и акты ЗАГС. Щегловка и Тростянка остаются ориентиром v43, не доказанным географическим адресом семьи. Если Василий был достаточно взрослым для службы, после установления даты рождения искать воинский учёт. Старые кандидаты отца Василия и Неонилы сохраняются в резерве, не объединять.\n\nИстория до v44: Н43-4. Сопоставлено шесть отдельных ориентиров по Василию: два метрики, три записи XX в. и один форумный человек без года. Главный рабочий кандидат: рождение 03.01.1910 ст. ст. в Щегловке (23 года при предполагаемом рождении Владимира в 1933; восприемница Анастасия Николаева Толченова). Связь с Неонилой не прямая; имя отца закрыто корешком, кандидат Иван Васильевич и Анна(?) Ивановна по д.62/0320 ещё не доказаны. Второй Василий 28.12.1911 ст. ст. (21 год) с матерью Евфросинией Петровой — подходящий по возрасту, но нет указанного отца и крёстных, нет контакта Толченовых в его записи. Василий Савельевич 1910 — уроженец Щегловки, в военном оригинале названа жена Мария Андреевна Костюченко (Смоленск); это серьёзное несовпадение с семейным именем матери Владимира, но более ранний брак не исключён. Не отождествлять его с Василием 03.01.1910: отчество отца в метрике Васильев, собственное имя отца должно быть Савелий только для Савельевича. Василий Афанасьевич 1916, Тростянка — известная жена Евдокия Васильевна, около 16–17 лет в 1933. Василий Иванович 1916/1917 — мать Екатерина Васильевна, семья спецпоселенцев (1931, Свердловская обл.), около 15–17 лет в 1933. Форумный брат Климентия Афанасьевича не имеет даты и отчества; возможное, но не установленное тождество с Василием Афанасьевичем. Не объединять и не исключать окончательно без первичного акта. Ни в одном из источников нет одновременно имени Неонилы и Владимира как жены/сына этого Василия. Поиск вариантов имени Неонилы и сочетаний с Василием/Владимиром по открытой индексируемой выдаче не выявил уникальной прямой записи.\n\nН43-5. Решение по отображению: оставить в публичном дереве и каталоге «Люди» единственную карточку отца Владимира — Василий Пунин (slot_vlad_m), и единственную карточку матери — Неонила (slot_vlad_f). Брата Владимира Василия сохранить, поскольку это отдельный человек. Шесть карточек-ориентиров по прадеду, кандидатка по Неониле и две уже ранее отведённые архивные супруги помечены как материалы только исследования, без удаления записей, документов и связей из исходных данных. Главный кандидат 1910 и Неонила Спиридоновна Толченова выделены в исследовательской таблице, а не механически слиты с семейными карточками. Даты, отчества, девичья фамилия и биография основных лиц не заполнены непроверенными сведениями. Перед дальнейшим отождествлением необходим акт брака или рождения Владимира и/или хозяйственная книга, где указаны родители и дети. Предложение поиска: имя Неонила, Нионила, Неанила или Неонилия; фамилии Пунина/Толченова/Толчанова, включая более старшее поколение по списку военнообязанных 1920. Запросы не отправлены.\n\nИстория до v43: Н42-8. Порядок получения доказательства: 1) оригиналы ф.249/1/62 и 64 (прочитать полные имена); 2) именная строка 1920 и сведения об Иване Васильевиче из дела 1923–24; 3) найти книгу браков ориентировочно 1926–1933, включая Брасовскую волость и Навлинский район, и акт рождения Владимира около 1933 (точные дата и место не подтверждены); 4) получить похозяйственную запись с Владимиром, Василием, Неонилой, Василием-младшим и Шурой; 5) отдельно сравнить семьи Афанасьевичей. Только документы с прямой связью позволяют убрать вопросительные знаки. Запросы не отправлялись, плата за доступ не вносилась.\n\nИстория до v42: Н41-1. Щегловка, Казанская церковь с. Девичье, ГАБО ф.249 оп.1 д.62. Кадр 0030: 14.07.1908 (крещение 15.07) Марина, дочь Феодора Дмитриева Пунина и Агриппины Евсеевой; восприемница Наталья Спиридонова Толченова. На том же кадре 14.07.1908 (крещение 17.07) Илья, сын Егора Сергеева Толченова и Анастасии Николаевой; восприемник Андрей Алексеев Пунин. Кадр 0121: 03.01.1910 (крещение в тот же день) Василий Пунин; восприемница Анастасия Николаева Толченова, в примечании исследователя отождествлена с женой Егора Сергеева (кадр 0030). Восприемник Иван Александров Морозов(?) — фамилию сверить. На этом кадре Наталья Спиридонова Толченова относится к другому младенцу от 02.01, не к Василию Пунину. Кадр 0231: 08.02.1911 Феодора, дочь Андрея Алексеева Пунина и Ольги Сергеевой Пуниной; восприемники Егор Сергеев Толченов и Наталья Спиридонова Толченова. Даты по старому стилю. Четыре записи доказывают по указателю повторяемую связь семей через восприемничество, не кровное родство. Важный аргумент в пользу совместной проверки Неонилы и Василия 1910, но их брак, дети и тождество родственникам Владимира не подтверждены.\n\nН41-2. ГАБО ф.249 оп.1 д.62 кадр 0121: Василий, 03.01.1910 ст. ст. (16.01 н. ст.), отец Пунин с отчеством Васильевич, мать с отчеством Ивановна и окончанием имени «…на». На кадре 0320 25.12.1912 ст. ст. (07.01.1913 н. ст.) Анастасия Пунина, отец Иван Васильев Пунин, мать Анна(?) Иванова Пунина (имя частично в сгибе). Совпадают село, отцовское и материнское отчества и возможное окончание имени. Иван Васильев и Анна(?) Иванова — конкретные кандидаты в родители Василия 1910, но имя отца в записи 0121 не прочитано, тождество не доказано. Иван Васильев также упомянут как отец умершей Елизаветы Ивановой (кадр 0100, 16.01.1909). Альтернатива: Константин Васильев Пунин, 19 лет, вступил в первый брак 02.06.1908 (кадр 0053); имя жены пока не установлено. Никита Васильев Пунин (кадр 0177, 05.11.1910 первый брак с Домникой Яковлевой) с известной датой первого брака и отчеством супруги не согласуется с записью рождения законного ребёнка в январе 1910. Отчество Василия не изменено и новые родители не внесены в древо. Василий Иванович 1916/1917 из прежнего поиска — отдельный кандидат, не объединять.\n\nН41-8. Приоритеты: (1) оригинал рождения Василия 1910 и контрольная запись Анастасии 1912 (0121 и 0320); (2) оригиналы обеих записей Неонилы (д.64/0021 и 0025) и сопоставление с Натальей по 0030, 0231, 0153, 0316; (3) брак Василия с Неонилой и именное хозяйство 1940–1942 либо акт рождения Владимира около 1933; (4) запись о браке Александры 28.01.1926 из пометы 0022 и сведения об Афанасьевичах; (5) акт рождения Павла Савельевича и семья Савелия. Прямой записи Владимира, его брата Василия или сестры Шуры в новом просмотре не обнаружено. Кандидат 1910 получает приоритет над другим Василием только по связи семей через крёстных; это не доказанное родство. Первичные изображения кадров не опубликованы на просмотренном указателе, архивные запросы не отправлялись.\n\nИстория до v41: Н40-1. В поимённом указателе жителей Щегловки (Казанская церковь с. Девичье) за 1908–1913 гг. дважды упоминается Неонила Спиридонова Толченова: ГАБО ф.249 оп.1 д.64 кадр 0021 — восприемница при крещении 02.02.1913 ст. ст. ребёнка, родившегося 01.02; фамилия прочитана неуверенно; кадр 0025 — восприемница, предположительно 1913 (дата и левая часть записи утрачены, фамилия в индексе без знака сомнения). Спиридонова — форма отчества Спиридоновна. Не дата её рождения. В том же приходе Наталия Спиридонова Толченова упоминается несколько раз в 1908–1912 гг. (например, д.62 кадры 0018, 0030, 0121, 0308); возможно родство или ошибка чтения, но их нельзя отождествлять. Возраст Неонилы не назван. Её фамилия при рождении и брак не установлены. Редкое имя и географический ориентир совпали, однако нет записи о супруге Василии или сыне Владимире; это отдельная кандидатка, а не подтверждённое полное имя прабабушки. Открытый поиск полного имени и вариантов написания фамилии не дал независимого документа.\n\nН40-7. В ревизских сказках встречаются разные семьи Пуниных и неопределённые чтения фамилии. В 1850 семье №1 записан Василий Васильев, 48 лет, и сын Владимир Васильев 16½ лет (примерно 1833–1834, не дед Владимир 1930-х годов; чтение Пунин/Кунин в 1858 требует оригинала); семья №3 в 1858 отмечена как переведённая в Брасово; отдельные семьи №2 и №61 требуют самостоятельной проверки, не объединять по фамилии. Поимённый указатель Первой мировой войны по строгому месту происхождения Щегловка также даёт Егора Михайловича, Ефима Козьмича и Петра Степановича Пуниных; проверить их военные карточки отдельно, связь с Владимиром не найдена. Прямых именных записей брата Василия и сестры Шуры в новых источниках не выявлено: метрики заканчиваются 1913 годом, это более раннее поколение. Основная цель остаётся: именная строка Владимира около 1933 г. р. с обоими родителями, братом и сестрой в книгах 1940–1942 и актах ЗАГС; сначала доказать географию.\n\nИстория до v40: v28: Н28-5: поиск по имени Нионила и возможным полным именам братьев и сестры в индексируемой выдаче не позволил установить состав семьи. Новых отождествлений нет.\n\nДо v28: v27: Анна Владимировна Пунина назвала Нионилу матерью своего отца Владимира. Фамилия при рождении, отчество, даты жизни и населённый пункт не сообщены. Нионила — написание со слов Анны. Связь известна семье, актовая запись ещё не найдена. По словам Анны, у её отца Владимира был брат Василий. Это другой человек, не их отец Василий Пунин. Фамилия, отчество, даты жизни и родители брата отдельно не названы; полнородность братьев не установлена. По словам Анны, у её отца Владимира была сестра Шура. «Шура» — семейное имя; вероятная полная форма Александра, но она не установлена. Фамилия, отчество, даты и полнородность не установлены. Анна Владимировна Пунина, сообщение Артёму от 31.12.2026 (С27-1). Поиск по Евдокии и Марии как матери прекращён; архивные записи сохранены.\n\nДо v27: Около 1933–2002. Место рождения открыто. В просмотренных частях николаевских алфавитов 1933–1934 и Водопоя 1932–1934 подходящая запись не установлена (Н21-1, Н21-2). Выявлено дело восстановленных рождений Р-5950, оп. 1, д. 341а, 1934–1936; сами акты не проверены. Уточнить отчество, место и дату рождения по семейным и поздним актовым документам. По словам Артёма (30.12.2026), Александр и его сестра Анна уже учились в школах Николаева, но в раннем детстве, предположительно, жили ещё в России. Семья приехала из России. Александр родился 20.02.1964; рабочий ориентир переезда Владимира с семьёй — вторая половина 1960-х или начало 1970-х, но год, конкретный населённый пункт, место рождения обоих детей и место рождения Владимира неизвестны. Брянщина остаётся семейным ориентиром, не установленным местом. Н22-1–Н22-3. 30.12.2026 Артём подтвердил: его отец Александр Владимирович Пунин (20.02.1964–01.03.2014) учился в николаевской школе № 34 (сейчас лицей № 34). Точные годы обучения неизвестны. Не подтверждено, что Анна училась в той же школе. В советской форме учёта выдачи школьных свидетельств есть место рождения ученика. Запрос в лицей может помочь установить регион прежнего проживания семьи (Н23-1–Н23-4). v24: Приоритет — домохозяйства Пуниных Щегловки и Тростянки, особенно 1940–1942 гг., когда Владимир мог быть ребёнком около 7–9 лет. Исследователь прямо назвал Навлинский архив; оригинал и шифр не получены. Открытая именная сверка результата не дала. Место рождения по-прежнему не установлено. Н24-1–Н24-7. v25: Проверены границы открытых электронных архивов и дополнительные именные источники. Возможное место работы исследовано только как неподтверждённый ориентир (Н25-5); кадровых документов нет. Место рождения и мать не установлены. Приоритет — посемейные книги и документы о рождении сына Александра. v26: По семейному уточнению переезд был добровольным, не эвакуация (Н26-8). Найдены две супруги Василиев из нужного района. Самая интересная — Евдокия Васильевна Пунина, жена Василия Афанасьевича (1916, Тростянка), которого можно сопоставить с форумной семьёй Климентия. При рождении Владимира около 1933 Василию было 16–17 лет, что требует проверки. Владимир в первичных документах не назван (Н26-1–Н26-3)."
     },
     "slot_vlad_m": {
       "status": "Сведения семьи",
-      "note": "v27: мать Владимира по Анне — Нионила; у Владимира брат Василий и сестра Шура. Родители его брата и сестры отдельно не назывались. Супруги двух архивных Василиев носят другие имена, поэтому прежние гипотезы о тождестве ослаблены. Анна Владимировна Пунина, сообщение Артёму от 31.12.2026 (С27-1).\n\nДо v27: Имя Василий и фамилия Пунин известны из семьи. Отчество и прежний населённый пункт пока неизвестны. Проверяются Тростянка и Щегловка; установлено несколько однофамильцев по форуму, но тождество не доказано. Василия, брата Климентия (по форуму), не следует смешивать с Василием Климентьевичем, сыном Климентия, и Василием Ивановичем 1917 г. р. из другого семейства. Первым по приоритету остаётся брат Климентия. Архив подтвердил существование книг рождений 1922 и 1923 годов: Р-3083, оп. 1, д. 197 и 377; вторая включает и Тростянку, и Щегловку. Образы на сайте не предоставлены. Отдельный исследователь сообщил о похозяйственных книгах Щегловки за 1940–1942 и назвал Иосифа Афанасьевича Пунина; возможная связь с Иосифом, братом Климентия и Василия, не доказана. Искать хозяйство Василия, супруги и ребёнка Владимира; шифр книг и доступ к ним пока не установлены (Н21-4, Н21-5). v24: Навлинский архив назван исследователем книг Щегловки 1940–1942. Приоритет — Василий, брат Климентия Афанасьевича (1907), если установится отдельная запись о его семье с ребёнком Владимиром. Афанасьевич — только вариант для поиска. Просмотреть обе деревни и соседние хозяйства; проверить графу родства с главой и выбытия. Н24-1–Н24-6. v25: Обнаружена доступность фонда церковных книг в платном ЭЧЗ ГАБО. Книга прихода Девичьего, ф. 249, оп. 1, д. 64, 1911–1913: ориентир для проверки старшей семьи, не запись о Василии или Владимире. Н25-1–Н25-3. Именные данные не получены. v26: Впервые найден первичный документ о Василии Афанасьевиче Пунине 1916 г. р., уроженце Тростянки, с женой Евдокией Васильевной. Совпадение с форумной гипотезой об отчестве и деревне существенно, но тождество семейному Василию и родство с Климентием не установлены; возраст требует сверки. Также найден Василий Савельевич (1910, Щегловка), жена Мария Андреевна Костюченко, жившая в Смоленске (Н26-1–Н26-4)."
+      "note": "Н43-2. Дореволюционное церковное правило по указам Синода 23.05.1836 и 27.08.1837: минимальный возраст восприемника 15 лет, восприемницы 13 лет (практическое руководство Хойнацкого 1873; Православная богословская энциклопедия, статья «Качества и обязанности восприемников»). Если чтение записи и исполнение правила верны, Неонила из записи 02.02.1913 ст. ст. появилась на свет не позднее начала 1900 г. Это косвенная возрастная оценка, не акт её рождения. В 1933 ей было бы не менее примерно 33 лет. Василий 03.01.1910 ст. ст. (16.01.1910 н. ст.) младше её минимум примерно на 10 лет; Василий 28.12.1911 ст. ст. (10.01.1912 н. ст.) минимум примерно на 12; у мужчин 1916–1917 разница минимум около 16–17 лет. Брак с более молодой по году рождения стороной и рождение детей в 1930-е возможны, но возраст не доказывает тождество; стоит проверить и более старшее поколение отдельно. Указатель 1908–1913 также содержит взрослого Василия Иванова Пунина — отца Иулиании (д.62/0270, 17.12.1911), мать …ия Егорова; это не Василий Иванович 1916/1917 и не родившиеся 1910/1911. Не добавлять нового кандидата без семейной связи. По выборке фамилии Пунин в данном указателе не найдено строки о смерти младенцев Василия 1910 и 1911; указатель неполон и отсутствие строки не доказывает выживание.\n\nН43-4. Сопоставлено шесть отдельных ориентиров по Василию: два метрики, три записи XX в. и один форумный человек без года. Главный рабочий кандидат: рождение 03.01.1910 ст. ст. в Щегловке (23 года при предполагаемом рождении Владимира в 1933; восприемница Анастасия Николаева Толченова). Связь с Неонилой не прямая; имя отца закрыто корешком, кандидат Иван Васильевич и Анна(?) Ивановна по д.62/0320 ещё не доказаны. Второй Василий 28.12.1911 ст. ст. (21 год) с матерью Евфросинией Петровой — подходящий по возрасту, но нет указанного отца и крёстных, нет контакта Толченовых в его записи. Василий Савельевич 1910 — уроженец Щегловки, в военном оригинале названа жена Мария Андреевна Костюченко (Смоленск); это серьёзное несовпадение с семейным именем матери Владимира, но более ранний брак не исключён. Не отождествлять его с Василием 03.01.1910: отчество отца в метрике Васильев, собственное имя отца должно быть Савелий только для Савельевича. Василий Афанасьевич 1916, Тростянка — известная жена Евдокия Васильевна, около 16–17 лет в 1933. Василий Иванович 1916/1917 — мать Екатерина Васильевна, семья спецпоселенцев (1931, Свердловская обл.), около 15–17 лет в 1933. Форумный брат Климентия Афанасьевича не имеет даты и отчества; возможное, но не установленное тождество с Василием Афанасьевичем. Не объединять и не исключать окончательно без первичного акта. Ни в одном из источников нет одновременно имени Неонилы и Владимира как жены/сына этого Василия. Поиск вариантов имени Неонилы и сочетаний с Василием/Владимиром по открытой индексируемой выдаче не выявил уникальной прямой записи.\n\nН43-5. Решение по отображению: оставить в публичном дереве и каталоге «Люди» единственную карточку отца Владимира — Василий Пунин (slot_vlad_m), и единственную карточку матери — Неонила (slot_vlad_f). Брата Владимира Василия сохранить, поскольку это отдельный человек. Шесть карточек-ориентиров по прадеду, кандидатка по Неониле и две уже ранее отведённые архивные супруги помечены как материалы только исследования, без удаления записей, документов и связей из исходных данных. Главный кандидат 1910 и Неонила Спиридоновна Толченова выделены в исследовательской таблице, а не механически слиты с семейными карточками. Даты, отчества, девичья фамилия и биография основных лиц не заполнены непроверенными сведениями. Перед дальнейшим отождествлением необходим акт брака или рождения Владимира и/или хозяйственная книга, где указаны родители и дети. Предложение поиска: имя Неонила, Нионила, Неанила или Неонилия; фамилии Пунина/Толченова/Толчанова, включая более старшее поколение по списку военнообязанных 1920. Запросы не отправлены.\n\nИстория до v43: Н42-1. В ГАБО найдено именное надзорное дело Севского уезда, Р-1617 оп.1 д.360, 1923–1924, 8 листов. В заголовке фигурирует Иван Васильевич Пунин. ФИО и уезд совпадают с кандидатом в отцы Василия 1910 года из v41 (метрика Анастасии 1912, д.62/0320). В каталоге нет возраста, места жительства и семейного состава. Связь с деревней Щегловка и тождество не доказаны, полный текст дела не просмотрен; заголовок надзорного производства не доказывает виновность. Никаких выводов о биографии кандидата и фактах обвинения на семейную карточку не переносить. Заказать в архиве генеалогическую выписку из дела: возраст, место жительства, профессия, имена членов семьи, если присутствуют. Другое однофамильное дело Р-1617/1/723 (Шешуевский сельсовет) без имени не идентифицировано и исключено из приоритетов.\n\nН42-2. Официальный каталог ГАБО: Р-54 оп.1 д.152 «Списки военнообязанных Литовенской волости», 1920, 120 листов; есть заказ копии, электронное чтение не предложено. Отдельно найдена публикация от 29.12.2026: 1224 мужчины, 1879–1903 годов рождения, населённые пункты включают Щегловку, Печки, Девичье. Полная таблица за платным доступом; совпадение публикации с конкретной архивной единицей хранения не проверено. Списки потенциально содержат Ивана Васильевича, Егора Сергеевича и других Пуниных, Толченовых/Толчановых, но ни одна именная строка пока не просмотрена. Василий 1910 не входит в объявленный возрастной интервал. Проверить поколение родителей, не выдавать существование списка за найденные имена.\n\nН42-3. В новом официальном каталоге подтверждены метрические дела ф.249 оп.1 д.62 (418 листов, крайние даты 1908–1913, заголовок более узкий) и д.64 (23 листа; описание включает начало 1913 года; крайние даты по каталогу шире, 1902–1913). Д.62: кнопка чтения ведёт к форме входа; в д.64 также есть кнопка чтения. Не получены изображения рукописных строк, не куплен доступ. Д.64 небольшой и приоритетный: сверить 0021 и 0025 с Натальей Спиридоновой, не отождествлять до проверки. Д.62: 0121 и 0320 (родители Василия и Анастасии), 0053 (брак Константина), 0030 и 0231 (крёстные), 0153 (Спиридон), 0272 (другой Василий), 0274 (Федина). Номера кадров из вторичного указателя, не гарантированно номера листов. Сохранены снимки каталожных карточек, не оригиналов метрических страниц.\n\nН42-8. Порядок получения доказательства: 1) оригиналы ф.249/1/62 и 64 (прочитать полные имена); 2) именная строка 1920 и сведения об Иване Васильевиче из дела 1923–24; 3) найти книгу браков ориентировочно 1926–1933, включая Брасовскую волость и Навлинский район, и акт рождения Владимира около 1933 (точные дата и место не подтверждены); 4) получить похозяйственную запись с Владимиром, Василием, Неонилой, Василием-младшим и Шурой; 5) отдельно сравнить семьи Афанасьевичей. Только документы с прямой связью позволяют убрать вопросительные знаки. Запросы не отправлялись, плата за доступ не вносилась.\n\nИстория до v42: Н41-1. Щегловка, Казанская церковь с. Девичье, ГАБО ф.249 оп.1 д.62. Кадр 0030: 14.07.1908 (крещение 15.07) Марина, дочь Феодора Дмитриева Пунина и Агриппины Евсеевой; восприемница Наталья Спиридонова Толченова. На том же кадре 14.07.1908 (крещение 17.07) Илья, сын Егора Сергеева Толченова и Анастасии Николаевой; восприемник Андрей Алексеев Пунин. Кадр 0121: 03.01.1910 (крещение в тот же день) Василий Пунин; восприемница Анастасия Николаева Толченова, в примечании исследователя отождествлена с женой Егора Сергеева (кадр 0030). Восприемник Иван Александров Морозов(?) — фамилию сверить. На этом кадре Наталья Спиридонова Толченова относится к другому младенцу от 02.01, не к Василию Пунину. Кадр 0231: 08.02.1911 Феодора, дочь Андрея Алексеева Пунина и Ольги Сергеевой Пуниной; восприемники Егор Сергеев Толченов и Наталья Спиридонова Толченова. Даты по старому стилю. Четыре записи доказывают по указателю повторяемую связь семей через восприемничество, не кровное родство. Важный аргумент в пользу совместной проверки Неонилы и Василия 1910, но их брак, дети и тождество родственникам Владимира не подтверждены.\n\nН41-2. ГАБО ф.249 оп.1 д.62 кадр 0121: Василий, 03.01.1910 ст. ст. (16.01 н. ст.), отец Пунин с отчеством Васильевич, мать с отчеством Ивановна и окончанием имени «…на». На кадре 0320 25.12.1912 ст. ст. (07.01.1913 н. ст.) Анастасия Пунина, отец Иван Васильев Пунин, мать Анна(?) Иванова Пунина (имя частично в сгибе). Совпадают село, отцовское и материнское отчества и возможное окончание имени. Иван Васильев и Анна(?) Иванова — конкретные кандидаты в родители Василия 1910, но имя отца в записи 0121 не прочитано, тождество не доказано. Иван Васильев также упомянут как отец умершей Елизаветы Ивановой (кадр 0100, 16.01.1909). Альтернатива: Константин Васильев Пунин, 19 лет, вступил в первый брак 02.06.1908 (кадр 0053); имя жены пока не установлено. Никита Васильев Пунин (кадр 0177, 05.11.1910 первый брак с Домникой Яковлевой) с известной датой первого брака и отчеством супруги не согласуется с записью рождения законного ребёнка в январе 1910. Отчество Василия не изменено и новые родители не внесены в древо. Василий Иванович 1916/1917 из прежнего поиска — отдельный кандидат, не объединять.\n\nН41-7. Музей «Дорога памяти» публикует карточку Павла Савельевича Пунина, 17.08.1920, уроженца Щегловки Навлинского района (также вариант Щеглевка). Старший лейтенант, указан призыв 1938, орден Красной Звезды и медаль «За боевые заслуги». Отдельная карточка музея — не прочитанный первичный акт; наградной лист в открытой индексируемой выдаче именно по этому имени не найден. Совпадение фамилии, отчества и деревни с известным Василием Савельевичем Пуниным делает разумной проверку, не братья ли они. Не установлено, что отец один и тот же. Павел Савельевич 1920 не равен Павлу Афанасьевичу 1923. Не связывать автоматически с Владимиром.\n\nН41-8. Приоритеты: (1) оригинал рождения Василия 1910 и контрольная запись Анастасии 1912 (0121 и 0320); (2) оригиналы обеих записей Неонилы (д.64/0021 и 0025) и сопоставление с Натальей по 0030, 0231, 0153, 0316; (3) брак Василия с Неонилой и именное хозяйство 1940–1942 либо акт рождения Владимира около 1933; (4) запись о браке Александры 28.01.1926 из пометы 0022 и сведения об Афанасьевичах; (5) акт рождения Павла Савельевича и семья Савелия. Прямой записи Владимира, его брата Василия или сестры Шуры в новом просмотре не обнаружено. Кандидат 1910 получает приоритет над другим Василием только по связи семей через крёстных; это не доказанное родство. Первичные изображения кадров не опубликованы на просмотренном указателе, архивные запросы не отправлялись.\n\nИстория до v41: Н40-2. Василий Пунин — родился и крещён 03.01.1910 ст. ст. (16.01.1910 н. ст.), Щегловка. ГАБО ф.249 оп.1 д.62 кадр 0121. Отец — Пунин, имя закрыто корешком, отчество Васильев (Васильевич); мать — законная жена, имя читается только окончанием «…на», отчество Иванова (Ивановна). Таким образом, имя отца и отчество ребёнка не прочитаны. Если предполагаемый год рождения Владимира 1933 верен, этому Василию было около 23 лет; возраст подходит для проверки, не доказывает тождество. Отчество отца не совпадает с предполагаемым именем отца Василия Савельевича; не объединять записи без проверки оригинала.\n\nН40-3. Василий Пунин — родился 28.12.1911, крещён 29.12.1911 ст. ст. (10 и 11.01.1912 н. ст.), Щегловка. ГАБО ф.249 оп.1 д.62 кадр 0272. Мать — Евфросиния Петрова Пунина (Евфросиния Петровна); имя отца в опубликованных строках отсутствует, причину прочтения требуется проверить по оригиналу. В д.62 кадре 0237 от 24.03.1911 Евфросиния Петрова Пунина также выступает восприемницей. Если Владимир родился в 1933 г., кандидату было 21 год. Не объединять с другими Василиями и не выводить отчество по косвенным признакам.\n\nН40-6. Возможный мост к XX веку: Афанасий Павлов Пунин(?) — поручитель невесты 10.11.1908, ГАБО ф.249 оп.1 д.62 кадр 0057 (фамилия оборвана «Пу- / …»). Если это Афанасий 1854 г. р., в 1908 ему было 54 года. Тит Афанасьев Пунин, 19 лет, венчался 12.11.1910 с Евдокией Ивановой Морозовой, оба первым браком (д.62 кадр 0181); Пётр Афанасьев Пунин — поручитель жениха. Пётр также поручитель при браке Дарьи(?) Афанасьевой Пуниной с Нестором Михайловым Морозовым 06.11.1909 (д.62 кадр 0097), а в 1912 имеется запись о смерти сына Петра (02.08, д.62 кадр 0344). Егор Афанасиев(?) упоминается как поручитель (д.62 кадр 0054); в д.62 кадре 0022 (23.04.1908) отец Александры — Афанасьев, фамилия Пунин/Лунин прочитана спорно, мать Ксения Михайлова. Совпадение отчеств и поручительство — хорошие ориентиры, но не доказательство, что все Афанасьевичи дети одного Афанасия. Связь Афанасия 1854 г. р. с Титом, Петром, Климентием (1907), Василием (1916), Иосифом, Павлом (1923) и другими не установлена; имя Ксении Михайловой не совпадает с Ксенией Иосифовной. Не соединять в дерево до акта, который прямо называет родителей.\n\nН40-8. Опубликованный каталог подтверждает покрытие Щегловки ревизиями 1811, 1816, 1834, 1850, 1858 и метрическими книгами 1850–1860, 1908–1913. За 1862 известен шифр ГАБО ф.249 оп.1 д.245, не просмотрено; 1863–1907 в данном исследовании в ГАБО не найдены — это не означает, что они наверняка утрачены. Официальная опись ГАБО подтверждает книгу актов рождения 1922 года Р-3083 оп.1 д.197 (Девичьенская волость, включая Щегловку); именные акты не просмотрены. Архивный маршрут: оригиналы конкретных кадров, затем похозяйственные книги 1940–1942, брак Василия и Неонилы, рождение Владимира, братьев и сестры. Запросы не отправлялись.\n\nИстория до v40: v27: мать Владимира по Анне — Нионила; у Владимира брат Василий и сестра Шура. Родители его брата и сестры отдельно не назывались. Супруги двух архивных Василиев носят другие имена, поэтому прежние гипотезы о тождестве ослаблены. Анна Владимировна Пунина, сообщение Артёму от 31.12.2026 (С27-1).\n\nДо v27: Имя Василий и фамилия Пунин известны из семьи. Отчество и прежний населённый пункт пока неизвестны. Проверяются Тростянка и Щегловка; установлено несколько однофамильцев по форуму, но тождество не доказано. Василия, брата Климентия (по форуму), не следует смешивать с Василием Климентьевичем, сыном Климентия, и Василием Ивановичем 1917 г. р. из другого семейства. Первым по приоритету остаётся брат Климентия. Архив подтвердил существование книг рождений 1922 и 1923 годов: Р-3083, оп. 1, д. 197 и 377; вторая включает и Тростянку, и Щегловку. Образы на сайте не предоставлены. Отдельный исследователь сообщил о похозяйственных книгах Щегловки за 1940–1942 и назвал Иосифа Афанасьевича Пунина; возможная связь с Иосифом, братом Климентия и Василия, не доказана. Искать хозяйство Василия, супруги и ребёнка Владимира; шифр книг и доступ к ним пока не установлены (Н21-4, Н21-5). v24: Навлинский архив назван исследователем книг Щегловки 1940–1942. Приоритет — Василий, брат Климентия Афанасьевича (1907), если установится отдельная запись о его семье с ребёнком Владимиром. Афанасьевич — только вариант для поиска. Просмотреть обе деревни и соседние хозяйства; проверить графу родства с главой и выбытия. Н24-1–Н24-6. v25: Обнаружена доступность фонда церковных книг в платном ЭЧЗ ГАБО. Книга прихода Девичьего, ф. 249, оп. 1, д. 64, 1911–1913: ориентир для проверки старшей семьи, не запись о Василии или Владимире. Н25-1–Н25-3. Именные данные не получены. v26: Впервые найден первичный документ о Василии Афанасьевиче Пунине 1916 г. р., уроженце Тростянки, с женой Евдокией Васильевной. Совпадение с форумной гипотезой об отчестве и деревне существенно, но тождество семейному Василию и родство с Климентием не установлены; возраст требует сверки. Также найден Василий Савельевич (1910, Щегловка), жена Мария Андреевна Костюченко, жившая в Смоленске (Н26-1–Н26-4)."
     },
     "slot_vlad_m_m": {
       "status": "Личность не установлена",
@@ -4445,7 +4946,7 @@ window.FAMILY_DATA = {
     },
     "slot_vlad_f": {
       "status": "Сведения семьи · Анна Пунина, 31.12.2026",
-      "note": "v28: По вариантам Нионила/Неонила/Ненила и украинским написаниям, по связке с Василием и Владимиром, по доступной индексируемой выдаче ОБД Мемориал, Памяти народа и другим открытым источникам подходящей именной записи не найдено. FamilySpace содержит сочетание «Пунина Неонила», но это общий список, без даты, места, отчества, документа или связи с Владимиром. Не добавляется отдельная кандидатка и не меняется семейное написание Нионила. Н28-5 · FamilySpace, общий список имён/фамилий; не именная архивная запись.\n\nДо v28: Анна Владимировна Пунина назвала Нионилу матерью своего отца Владимира. Фамилия при рождении, отчество, даты жизни и населённый пункт не сообщены. Нионила — написание со слов Анны. Связь известна семье, актовая запись ещё не найдена. Анна Владимировна Пунина, сообщение Артёму от 31.12.2026 (С27-1). Найти акт рождения Владимира, запись брака его родителей и посемейные/похозяйственные записи. Искать редкое имя Нионила и вариант Неонила (только для поиска), сочетая с Василием, Владимиром, братом Василием и сестрой Шурой. Брянщина — семейный ориентир, не доказанное место.\n\nИстория поиска до v27: Имя и добрачная фамилия матери Владимира не установлены. В просмотренных алфавитах Николаева 1933–1934 и Водопоя 1932–1934 подходящего рождения сына не найдено. Найдены новые направления: восстановленные записи рождений (ДАМО Р-5950, оп. 1, д. 341а, 1934–1936), похозяйственные книги Щегловки 1940–1942 (сообщение ВГД, оригинал не получен). Родство с другими Пуниными не доказано. Н21-1–Н21-6. По уточнению семьи приоритет смещён к установлению места жительства семьи Владимира в России до переезда; искать через документы о рождении детей и браке родителей (Н22-1–Н22-3). Установлена школа Александра № 34 в Николаеве; искать место его рождения через книги выдачи школьных свидетельств и аттестатов, затем вернуться к книгам рождения Владимира в конкретном регионе (Н23-1–Н23-4). v24: Имя остаётся неизвестным. Нужна именная строка ребёнка Владимира (около 1933 г. р.) в хозяйстве Василия в книгах Щегловки/Тростянки и сведения о матери. Книга может установить состав семьи, но супруга главы хозяйства не обязательно биологическая мать: подтвердить актом рождения сына и браком. Архивное местонахождение уточнено по сообщению исследователя, не по оригиналу. Н24-1–Н24-7. v25: Ни имя, ни добрачная фамилия матери не установлены. В ЭЧЗ ГАБО найдены опорные церковные книги старшего поколения, но не необходимые документы ЗАГС или похозяйственные записи 1930–1940-х. Н25-1–Н25-6. Не заменять недостающую запись предположением. v26: В оригинале донесения, ЦАМО ф. 58, оп. 18004, д. 377, с. 32, № 238, названа жена Василия Афанасьевича — Евдокия Васильевна Пунина, проживавшая в Тростянке. Она приоритетная кандидатка, но сын Владимир в документе не указан; материнство не подтверждено. Альтернативно жена Василия Савельевича — Мария Андреевна Костюченко (Смоленск). Обе добавлены отдельно с вопросительным знаком, пустая позиция матери сохранена (Н26-1–Н26-2)."
+      "note": "Н43-1. Повторно просмотрены строки опубликованного поимённого указателя: ф.249 оп.1 д.64/0021, 02.02.1913 ст. ст., Неонила Спиридонова Толченова(?) — восприемница Стефана Носова; фамилия прочитана с сомнением. Д.64/0025: Неонила Спиридонова Толченова, восприемница, предположительно 1913 г.; в этой же правой половине разворота следующей/предыдущей строкой указан восприемник Алексей Пунин, отчество утрачено. Это новая непосредственная зацепка между именем Неонилы и фамилией Пунин, но левая половина записей о рождении отсутствует. Нельзя установить, что они крестили одного ребёнка, невозможно приписать им родство или брак. В старой форме записи Спиридонова — отчество (современная форма Спиридоновна), Толченова — фамилия; «Толченовна» не соответствует чтению таблицы. Имя семейной матери Владимира известно как Нионила, имя в указателе — Неонила. В рабочей карточке орфография имени нормализована до Неонила; семейная форма сохранена здесь. Отчество, девичья или брачная фамилия и тождество двух женщин документально не установлены. Отчество и фамилию в основную карточку не внесены.\n\nН43-2. Дореволюционное церковное правило по указам Синода 23.05.1836 и 27.08.1837: минимальный возраст восприемника 15 лет, восприемницы 13 лет (практическое руководство Хойнацкого 1873; Православная богословская энциклопедия, статья «Качества и обязанности восприемников»). Если чтение записи и исполнение правила верны, Неонила из записи 02.02.1913 ст. ст. появилась на свет не позднее начала 1900 г. Это косвенная возрастная оценка, не акт её рождения. В 1933 ей было бы не менее примерно 33 лет. Василий 03.01.1910 ст. ст. (16.01.1910 н. ст.) младше её минимум примерно на 10 лет; Василий 28.12.1911 ст. ст. (10.01.1912 н. ст.) минимум примерно на 12; у мужчин 1916–1917 разница минимум около 16–17 лет. Брак с более молодой по году рождения стороной и рождение детей в 1930-е возможны, но возраст не доказывает тождество; стоит проверить и более старшее поколение отдельно. Указатель 1908–1913 также содержит взрослого Василия Иванова Пунина — отца Иулиании (д.62/0270, 17.12.1911), мать …ия Егорова; это не Василий Иванович 1916/1917 и не родившиеся 1910/1911. Не добавлять нового кандидата без семейной связи. По выборке фамилии Пунин в данном указателе не найдено строки о смерти младенцев Василия 1910 и 1911; указатель неполон и отсутствие строки не доказывает выживание.\n\nН43-5. Решение по отображению: оставить в публичном дереве и каталоге «Люди» единственную карточку отца Владимира — Василий Пунин (slot_vlad_m), и единственную карточку матери — Неонила (slot_vlad_f). Брата Владимира Василия сохранить, поскольку это отдельный человек. Шесть карточек-ориентиров по прадеду, кандидатка по Неониле и две уже ранее отведённые архивные супруги помечены как материалы только исследования, без удаления записей, документов и связей из исходных данных. Главный кандидат 1910 и Неонила Спиридоновна Толченова выделены в исследовательской таблице, а не механически слиты с семейными карточками. Даты, отчества, девичья фамилия и биография основных лиц не заполнены непроверенными сведениями. Перед дальнейшим отождествлением необходим акт брака или рождения Владимира и/или хозяйственная книга, где указаны родители и дети. Предложение поиска: имя Неонила, Нионила, Неанила или Неонилия; фамилии Пунина/Толченова/Толчанова, включая более старшее поколение по списку военнообязанных 1920. Запросы не отправлены.\n\nИстория до v43: Н42-3. В новом официальном каталоге подтверждены метрические дела ф.249 оп.1 д.62 (418 листов, крайние даты 1908–1913, заголовок более узкий) и д.64 (23 листа; описание включает начало 1913 года; крайние даты по каталогу шире, 1902–1913). Д.62: кнопка чтения ведёт к форме входа; в д.64 также есть кнопка чтения. Не получены изображения рукописных строк, не куплен доступ. Д.64 небольшой и приоритетный: сверить 0021 и 0025 с Натальей Спиридоновой, не отождествлять до проверки. Д.62: 0121 и 0320 (родители Василия и Анастасии), 0053 (брак Константина), 0030 и 0231 (крёстные), 0153 (Спиридон), 0272 (другой Василий), 0274 (Федина). Номера кадров из вторичного указателя, не гарантированно номера листов. Сохранены снимки каталожных карточек, не оригиналов метрических страниц.\n\nН42-7. ВГД, сообщение от 29.03.2024: исследовательница yana1987 одновременно называет предков Пуниных из Щегловки и прапрадеда Никона Павловича Толчанова с хутора Толчаново. Модератор указывает, что хутор находился примерно в 4 км от Щегловки, по документам известен с начала XX века. Тот же публичный автор искал семью Климентия Афанасьевича Пунина из Тростянки, но точная связь с Никоном по двум сообщениям не вытекает. Алфавитный индекс подготовительных материалов Книги памяти Брянской области (Открытый список) содержит Никона Павловича Толчанова 1873 года рождения; персональная карточка не открылась, тождество с человеком из форума не подтверждено. Никон и его предполагаемые родные не вносятся в семейное древо. Проверять варианты Толчанов, Толченов, Толченков и Толчёнов в оригиналах; совпадение фамилии не доказывает родства.\n\nН42-8. Порядок получения доказательства: 1) оригиналы ф.249/1/62 и 64 (прочитать полные имена); 2) именная строка 1920 и сведения об Иване Васильевиче из дела 1923–24; 3) найти книгу браков ориентировочно 1926–1933, включая Брасовскую волость и Навлинский район, и акт рождения Владимира около 1933 (точные дата и место не подтверждены); 4) получить похозяйственную запись с Владимиром, Василием, Неонилой, Василием-младшим и Шурой; 5) отдельно сравнить семьи Афанасьевичей. Только документы с прямой связью позволяют убрать вопросительные знаки. Запросы не отправлялись, плата за доступ не вносилась.\n\nИстория до v42: Н41-1. Щегловка, Казанская церковь с. Девичье, ГАБО ф.249 оп.1 д.62. Кадр 0030: 14.07.1908 (крещение 15.07) Марина, дочь Феодора Дмитриева Пунина и Агриппины Евсеевой; восприемница Наталья Спиридонова Толченова. На том же кадре 14.07.1908 (крещение 17.07) Илья, сын Егора Сергеева Толченова и Анастасии Николаевой; восприемник Андрей Алексеев Пунин. Кадр 0121: 03.01.1910 (крещение в тот же день) Василий Пунин; восприемница Анастасия Николаева Толченова, в примечании исследователя отождествлена с женой Егора Сергеева (кадр 0030). Восприемник Иван Александров Морозов(?) — фамилию сверить. На этом кадре Наталья Спиридонова Толченова относится к другому младенцу от 02.01, не к Василию Пунину. Кадр 0231: 08.02.1911 Феодора, дочь Андрея Алексеева Пунина и Ольги Сергеевой Пуниной; восприемники Егор Сергеев Толченов и Наталья Спиридонова Толченова. Даты по старому стилю. Четыре записи доказывают по указателю повторяемую связь семей через восприемничество, не кровное родство. Важный аргумент в пользу совместной проверки Неонилы и Василия 1910, но их брак, дети и тождество родственникам Владимира не подтверждены.\n\nН41-3. Наталья Спиридонова Толченова многократно записана восприемницей в 1908–1912 (в том числе д.62 кадры 0030, 0231, 0316 — имя в последнем прочитано предварительно). Д.62 кадр 0153, 26.10.1910: при рождении Анастасии Носовой — отец Феодор Агеев Носов, мать Феодосия Егорова, восприемница Наталья Спиридонова Толченова и восприемник Спиридон Егоров (фамилия спорная, не установлен как Толченов). Д.64 кадр 0021, февраль 1913: Неонила Спиридонова Толченова (фамилия с сомнением) — восприемница Стефана, отец Стефан(?) Агеев Носов, мать Феодосия Егорова. Совпадает мать и отчество записанного отца, но различаются имена отца и восприемницы; это не основание объявлять Неонилу с Натальей сёстрами или одним лицом. Вторая запись Неонилы (д.64/0025) также требует сверки. Отца Спиридона Толченова надёжно выявить не удалось. В строке 0036 за 1908 г. и 0316 за 1912 г. имеются неоднозначно прочитанные имена родителей детей Пуниных — их не отождествлять с Андреем Алексеевичем и Ольгой Сергеевной до сверки.\n\nН41-4. В соседних Печках, в указателе того же прихода, д.62 кадр 0274: Татьяна Шишкина, 13.01.1912 (кр. 14.01), отец Илья Шишкин, мать с нечитаемым именем; восприемница Неонила(?) Петрова Федина. В том же селе Наталья Петрова Федина — восприемница 19.06.1908 (д.62/0026) и мать ребёнка 13.03.1911 (д.62/0235, фамилия прочитана спорно). Это независимый пример сходного сочетания имени и отчества двух женщин; нужно проверить, не возникло ли редкое имя из-за чтения рукописи. Не отождествлять Неонилу Петровну Федину и Неонилу Спиридоновну Толченову. Федина не внесена в древо: связи с Пуниными и Владимиром на этих строках нет. Другой ребёнок Пунин в кадре 0274 не является тем же событием.\n\nН41-8. Приоритеты: (1) оригинал рождения Василия 1910 и контрольная запись Анастасии 1912 (0121 и 0320); (2) оригиналы обеих записей Неонилы (д.64/0021 и 0025) и сопоставление с Натальей по 0030, 0231, 0153, 0316; (3) брак Василия с Неонилой и именное хозяйство 1940–1942 либо акт рождения Владимира около 1933; (4) запись о браке Александры 28.01.1926 из пометы 0022 и сведения об Афанасьевичах; (5) акт рождения Павла Савельевича и семья Савелия. Прямой записи Владимира, его брата Василия или сестры Шуры в новом просмотре не обнаружено. Кандидат 1910 получает приоритет над другим Василием только по связи семей через крёстных; это не доказанное родство. Первичные изображения кадров не опубликованы на просмотренном указателе, архивные запросы не отправлялись.\n\nИстория до v41: Н40-1. В поимённом указателе жителей Щегловки (Казанская церковь с. Девичье) за 1908–1913 гг. дважды упоминается Неонила Спиридонова Толченова: ГАБО ф.249 оп.1 д.64 кадр 0021 — восприемница при крещении 02.02.1913 ст. ст. ребёнка, родившегося 01.02; фамилия прочитана неуверенно; кадр 0025 — восприемница, предположительно 1913 (дата и левая часть записи утрачены, фамилия в индексе без знака сомнения). Спиридонова — форма отчества Спиридоновна. Не дата её рождения. В том же приходе Наталия Спиридонова Толченова упоминается несколько раз в 1908–1912 гг. (например, д.62 кадры 0018, 0030, 0121, 0308); возможно родство или ошибка чтения, но их нельзя отождествлять. Возраст Неонилы не назван. Её фамилия при рождении и брак не установлены. Редкое имя и географический ориентир совпали, однако нет записи о супруге Василии или сыне Владимире; это отдельная кандидатка, а не подтверждённое полное имя прабабушки. Открытый поиск полного имени и вариантов написания фамилии не дал независимого документа.\n\nИстория до v40: v28: По вариантам Нионила/Неонила/Ненила и украинским написаниям, по связке с Василием и Владимиром, по доступной индексируемой выдаче ОБД Мемориал, Памяти народа и другим открытым источникам подходящей именной записи не найдено. FamilySpace содержит сочетание «Пунина Неонила», но это общий список, без даты, места, отчества, документа или связи с Владимиром. Не добавляется отдельная кандидатка и не меняется семейное написание Нионила. Н28-5 · FamilySpace, общий список имён/фамилий; не именная архивная запись.\n\nДо v28: Анна Владимировна Пунина назвала Нионилу матерью своего отца Владимира. Фамилия при рождении, отчество, даты жизни и населённый пункт не сообщены. Нионила — написание со слов Анны. Связь известна семье, актовая запись ещё не найдена. Анна Владимировна Пунина, сообщение Артёму от 31.12.2026 (С27-1). Найти акт рождения Владимира, запись брака его родителей и посемейные/похозяйственные записи. Искать редкое имя Нионила и вариант Неонила (только для поиска), сочетая с Василием, Владимиром, братом Василием и сестрой Шурой. Брянщина — семейный ориентир, не доказанное место.\n\nИстория поиска до v27: Имя и добрачная фамилия матери Владимира не установлены. В просмотренных алфавитах Николаева 1933–1934 и Водопоя 1932–1934 подходящего рождения сына не найдено. Найдены новые направления: восстановленные записи рождений (ДАМО Р-5950, оп. 1, д. 341а, 1934–1936), похозяйственные книги Щегловки 1940–1942 (сообщение ВГД, оригинал не получен). Родство с другими Пуниными не доказано. Н21-1–Н21-6. По уточнению семьи приоритет смещён к установлению места жительства семьи Владимира в России до переезда; искать через документы о рождении детей и браке родителей (Н22-1–Н22-3). Установлена школа Александра № 34 в Николаеве; искать место его рождения через книги выдачи школьных свидетельств и аттестатов, затем вернуться к книгам рождения Владимира в конкретном регионе (Н23-1–Н23-4). v24: Имя остаётся неизвестным. Нужна именная строка ребёнка Владимира (около 1933 г. р.) в хозяйстве Василия в книгах Щегловки/Тростянки и сведения о матери. Книга может установить состав семьи, но супруга главы хозяйства не обязательно биологическая мать: подтвердить актом рождения сына и браком. Архивное местонахождение уточнено по сообщению исследователя, не по оригиналу. Н24-1–Н24-7. v25: Ни имя, ни добрачная фамилия матери не установлены. В ЭЧЗ ГАБО найдены опорные церковные книги старшего поколения, но не необходимые документы ЗАГС или похозяйственные записи 1930–1940-х. Н25-1–Н25-6. Не заменять недостающую запись предположением. v26: В оригинале донесения, ЦАМО ф. 58, оп. 18004, д. 377, с. 32, № 238, названа жена Василия Афанасьевича — Евдокия Васильевна Пунина, проживавшая в Тростянке. Она приоритетная кандидатка, но сын Владимир в документе не указан; материнство не подтверждено. Альтернативно жена Василия Савельевича — Мария Андреевна Костюченко (Смоленск). Обе добавлены отдельно с вопросительным знаком, пустая позиция матери сохранена (Н26-1–Н26-2)."
     },
     "slot_vlad_f_m": {
       "status": "Личность не установлена",
@@ -4464,12 +4965,12 @@ window.FAMILY_DATA = {
       "note": "Три независимые записи Касперовской церкви называют одну и ту же законную супружескую пару: Харитон Еремеевич Шнуров-Шнуренок и Анна Карповна, оба православные. Родители Александра, Валентина и Тамары документально установлены. В документах «Анна Карпова» — отчество в дореволюционной форме. Девичья фамилия не указана, не следует считать Карпову фамилией. В 1919 в отчестве есть исправление.\n\nСопоставление с Константином — сильное косвенное доказательство: в его автобиографии ровно два брата и сестра, редкие фамилия и отчество совпадают, семья проживает в Николаеве, Анна помнит брата Шуру, а профессиональные биографии кандидатов согласуются с указанными в автобиографии занятиями. Собственная метрика Константина (Одесса, 1910) ещё не найдена. Поэтому родительство именно Константина оставлено отмеченным как высоковероятное, без утверждения о прямом доказательстве. Полнородность трёх детей с метриками доказана.\n\nН32-1 · Повторное чтение оригинала ДАМО, ф. 484, оп. 1, д. 1581, л. 78 (номер листа справа), запись № 190: восприемники — кременчугский мещанин Николай Арсентиев Поспеев (современное отчество Арсентьевич; вариант Арсентиевич) и крестьянка Люблинской губернии, Грубешовского уезда Александра Карпова Лукасевич. Отчество Александры совпадает с отчеством матери ребёнка, Анны Карповны. Это основание для проверки возможного сестринства, но не для установления девичьей фамилии Анны или её места рождения. 1916 и 1919 подтверждают того же крёстного отца.\n\nН32-3 · Archiwum Państwowe w Zamościu, 88/673/0/-/11, православный Николаевский приход Грубешова, 1885, стр. 39, запись № 76 (кадр 43; алфавитный указатель, стр. 65, строка 66, кадр 69). Семён Лукасевич, рождён 5 сентября 1885 года (как записано), акт 9 сентября. Отец — Иван Михайлович Лукасевич, крестьянин-земледелец, житель села Бородица (Bohorodyca); мать — Анна Осиповна, её девичья фамилия предварительно читается Демчук. Никакого указания на Карпа и Александру Карповну в этой записи нет. Это документальное присутствие фамилии Лукасевич в конкретном приходе и селе того же уезда; Семён и его родители не внесены в дерево как родственники. Далее проверять семью по Бородице и братьев/сестёр Ивана, браки и рождения детей с отцом Карпом.\n\nН32-4 · Проверены алфавитные разделы о рождениях на букву Л Николаевского прихода (88/673/0): 1883, ед. 9, кадр 92; 1884, ед. 10a, кадр 52; 1885, ед. 11, кадр 69 — акт № 76; 1886, ед. 12, кадр 63; 1887, ед. 13, кадры 86–87; 1889, ед. 15, кадры 80–81; 1890, ед. 16, кадры 128–129. Имена Анна или Александра Лукасевич в просмотренных разделах не установлены. 1888, ед. 14: страницы алфавита обрезаны/утрачены, после К начинается М, поэтому отрицательный результат по букве Л невозможен; требуется просмотр записей, или оригинал многолетней книги 88/673/0/-/7. Успенский приход 88/674/0: ед. 5, кадры 5, 30 — индексы 1886, 1887; ед. 6, кадр 11 — 1888. В названных индексах нужной фамилии нет. Каталожные годы ед. 5–6 не совпадают с отображёнными годами на листах; проверены именно заголовки рукописи. В Geneteka поиск Łukasiewicz/Łukasewicz, Aleksandra и Karp (Люблинское, рождения 1860–1900), а также Sznur (Литва, рождения/браки 1860–1913) прямых совпадений не дал; охват индексов неполный.\n\nН32-7 · Независимая научная статья о генеалогии семьи Ziń в Грубешове (Teka 2023, с. 545–546) приводит Мокрину Łukasiewicz (1833, Bohorodyca), указывает родителей Maciej Łukasiewicz и Helena Demczuk, а также акт венчания Мокрины 1852 № 4. Это отдельный местный носитель фамилии и дополнительный указатель на архивные записи Бородицы; не доказано родство ни с Иваном Михайловичем, ни с Анной или Александрой Карповной. Польское написание Łukasiewicz является поисковым вариантом для этой ветки."
     },
     "slot_gala_f_m": {
-      "status": "Имя и приписка в первичной метрике; идентификация высокой уверенности",
-      "note": "Н33-2 · Алфавит рождений Александро-Невской церкви Николаева, кадр 73, № указателя 2285: Герасименко Зоя Александровна, 18.12.1911, запись № 18, дело 1634, л. 6 об. Оригинал — ДАМО, ф. 484, оп. 1, д. 1634, кадр 8/174, первая часть метрической книги за 1912 год, женская запись № 18. Рождение 18 декабря 1911 и крещение 5 января 1912 (старый стиль), соответственно 31.12.1911 и 18.01.1912 по новому стилю. Родители: крестьянин Киевской губернии, Звенигородского уезда, Лысянской волости, села Бужанки Александр Викторов Герасименко и законная жена его Пелагия Андреева, православные. Современные формы отчеств — Викторович и Андреевна. Бужанка — место сословной приписки отца, не установленное место рождения родителей. Крещение в Николаеве; место рождения ребёнка отдельно не прописано. Лист в указателе и видимый номер листа могут различаться; надёжные ориентиры — дело 1634, кадр 8, запись № 18. Сопоставление высокой уверенности: редкие фамилия и инициалы мужа совпадают с Константином Харитоновичем; инициалы невесты З. А. совпадают с полной записью Зои Александровны Герасименко, а имя и отчество её матери близки к семейному «бабушка Поля, Полина Андреевна». В 1932 году в том же городе зарегистрирован Георгий Шнуров с отчеством Конст. Полный брачный акт № 1245 и полный акт рождения Георгия пока не найдены; они должны подтвердить тождество людей и указать родителей. Не путать документированную Зою Герасименко с абсолютно доказанным тождеством Зое Шнуровой.\n\nН33-5 · Бужанка (село, бывшая Лысянская волость Звенигородского уезда Киевской губернии; ныне Черкасская область Украины). В каталоге метрических книг Державного архіву Черкаської області найден фонд 931, оп. 2, Софиевская церковь: д. 127 (1901–1906, 1908–1910), д. 128 (1910–1912), д. 120 (1911); также д. 122 (1875–1880), 123 (1882–1889), 124 (1886–1897), 125 (1890–1899), 126 (1898–1905). Уточнить покрытие частей книг и точные листы. FamilySearch: каталог 1297292, микрофильм 2287790 item 1 (д. 127), item 2 (д. 128); 2287859 item 3 (д. 120). Каталог просмотрен, изображения самих записей пока не проверены: FamilySearch требует входа. Приоритет — брак Александра и Пелагии до конца 1911 года, затем рождения обоих. Отчества дают имена вероятных дедов Зои: Виктор по отцу и Андрей по матери. Полные имена, даты, фамилии и конкретные записи предков не установлены. Олимпиада остаётся гипотезой.\n\nИстория до v33 (сохранена): Отчество и девичья фамилия Зои неизвестны. Фамилии партнёров не дают сведений об отце."
+      "status": "Метрика Зои; разночтение имени Александр / Адриан",
+      "note": "Н38-1. ЦГИАК Украины, ф.127, оп.1015, д.1321, исповедная ведомость Свято-Софийской церкви села Бужанки Звенигородского уезда Киевской епархии за 1912 год. Кадр 5 (л.3) — титул; кадр 6 (л.3 об.–4) — именные строки. В разделе «Военные» прямо записаны Захарий Викторов Герасименко, 32 года (ориентир 1879–1880), жена Мария Игнатьева, 25 лет, и их дочь Вера, 4 года. Именные номера 28 (муж.), 29–30 (жен.). Также читаются Моисей Петров Горасименко, 35 лет, и Григорий Андреев Герасименка, 35 лет; их связь с разыскиваемой семьёй не установлена. Сопоставление с брачной записью 1911 (Н37-1): Адриан Викторов Герасименко (Герман), 24 года, приписан к той же Бужанке; Захарий мог быть его старшим братом. Это гипотеза, НЕ доказанное родство: имя отца Виктор следует из отчеств, но тождество двух отцов не установлено. В дереве новые узлы и связи не создавались. Ведомость сохранила только короткий именной список духовных и военных, затем итоговую таблицу; не полный перечень населения. Адриана, Александра и Виктора среди именных строк не обнаружено; отсутствие записи не означает, что их там не было.\n\nН38-2. Повторно проверен официальный сводный каталог метрических книг ДАЧкО, стр.206: Бужанка, Софийская церковь, ф.931 оп.2. Рождение Захария около 1879–1880: д.122 (1875–1879 и 03–12.1880); рождение Адриана около 1886–1887: д.123 (1882–1889) и д.124 (1886–1897). Браки 1882–1889: д.123; 1890–1899: д.125; 1901–1906 и 1908–1910: д.127. Для дочери Веры около 1907–1908 — д.126 (03–12.1908) и д.127 (1908–1910), если рождение в этом приходе. ВАЖНО: вывод v36 об отсутствии книг за 1900–1909 неверен: рождения 1898–1905 д.126, 1901–1906 д.127, 03–12.1908 д.126 и 1908–1910 д.127; 1907 в этих позициях не указан. Смерти и браки 1901–1906, 1908–1910 д.127. Это проверенные шифры, не прочитанные метрические акты. Оригиналы рождения и брака Захария и рождения Адриана пока не получены.\n\nН38-5. Более ранние источники Бужанки: ДАКО ф.280 оп.2 д.972 (1850) — Бужанка начинается с л.1, следующее селение Жабянка с л.66 по оглавлению. ДАКО ф.280 оп.2 д.1392 (1858) — ревизия помещичьих крестьян Потоцкой Звенигородского уезда; раздел Бужанки и имена пока не сверены. В обоих случаях найдены цифровые копии на Commons, объём около 1,5 ГБ каждая; PDF не скачивались. Именной поиск после установления родителей по метрикам. Открытый поиск Захария и Адриана по полным именам и вариантам Герасименко/Герман не дал независимого акта, подтверждающего родство.\n\nИстория до v38 (см. уточнение Н38-2 о книгах 1900-х): Н37-1. Брачный алфавит Николаева 1910–1914, кадр 33, Семёновская церковь, 1911, №11, 11.02; оригинал ДАМО ф.484, оп.1, д.1554, ч.II, кадр 091, запись №11, Симеоно-Агрипинская церковь. 11.02.1911 ст. ст. (24.02.1911 н. ст.) венчаны православные, первым браком: крестьянин с. Бужанки Лысянской волости Звенигородского уезда Киевской губ. Адриан Викторов Герасименко (Герман), 24 года; крестьянка-девица деревни Похвальной Малоархангельского уезда Орловской губ. Пелагия Адрианова, 16 лет, фамилия читается предварительно Кентюкова (проверить Кентукова/Кенчукова по ещё одному источнику). Возраст предполагает 1886–1887 год рождения жениха и 1894–1895 год невесты, не точные даты. Поручитель по жениху — мещанин г. Алешек Таврической губернии Николай Михайлов Крючковский.\n\nН37-2. Перечитан оригинал рождения Зои №18, ДАМО 484-1-1634, кадр 008. Отец действительно назван Александр Викторов Герасименко, но отчество матери написано Адрианова, не Андреева: исправлено на Пелагия Адриановна. Крёстный Зои — тот же алешковский мещанин Николай Михайлов Крючковский, что поручитель жениха в браке №11. Крёстная — крестьянка Надежда Леонтиева Ермакова из деревни Похвальной Александровской волости Малоархангельского уезда Орловской губ., той же деревни, к которой приписана невеста. Совпали имя и отчество матери, фамилия и отчество отца, точная приписка отца, поручитель/крёстный и приписка невесты/крёстной; совокупность даёт высокую уверенность, что найден брак родителей Зои. Однако имя отца Александр в метрике Зои и Адриан в браке различается. Не считать это доказанной опиской или вторым именем. Основное имя отца в карточке оставлено по метрике Зои до дополнительной сверки. Девичья фамилия матери и годы рождения сохранены как результаты сопоставления в исследовании, точное написание девичьей фамилии требует проверки.\n\nН37-3. Ольга, женская запись №171, ДАМО ф.484, оп.1, д.1636, ч.I, л.65 об.–66, кадр 071. Рождена 11.07.1914 ст. ст. (24.07.1914 н. ст.), крещена 29.07.1914 ст. ст. (11.08.1914 н. ст.) в Александро-Невской церкви Николаева. Родители: тот же крестьянин Бужанки Адриан Викторов Герасименко (в скобках вариант фамилии, читается Герменко), законная жена Пелагия Адрианова. Полное совпадение с брачной парой 1911 по имени, отчеству, фамилии и приписке отца, а также имени и отчеству матери. Ольга — документированная дочь этой пары и с высокой уверенностью сестра Зои. Связь с отцом в дереве обозначена как требующая сверки имени Александр/Адриан; отдельного отца-дубля не создаём. Родство с матерью отражено на основе совокупности записей.\n\nН37-4. Нина Герман, 14.11.1918, жен. №228, А.-Невская церковь, ДАМО 484-1-1640, л.91 об.–92, кадр 093: отец Андрей Космин Герман из Витебской губернии, Городокского уезда; мать Мария Григорьева. Не дочь изучаемой супружеской пары. Сведения о ней в дерево не внесены.\n\nН37-6. Деревня Похвальная действительно перечислена по Александровской волости Малоархангельского уезда в указателе населённых мест на 1909 г. (издание 1912 г.). Это подтверждает исторический топоним, но не приход и не состав семьи. Следующее действие — установить приход деревни и проверить рождение Пелагии Адриановны около 1894–1895; установить ещё один акт семьи Герасименко / Герман с именем отца.\n\nИстория до v37 (сохранена; чтение отчества Андреевна в старых заметках исправлено в v37): Н36-2. Софийская церковь Бужанки, ДАЧкО ф.931 оп.2: метрические книги д.122 (1880), 123 (1882–1889), 124 (1886–1897), 125 (1890–1899), 128 (1910–1912), 120 (1911), 129 (1913–1914), 127 (1915–1917), 126 (1917–1919). Цифровые ссылки есть в OpenHeritage/FamilySearch, но просмотр оригиналов остановлен проверкой безопасности FamilySearch; содержимое не проверено. В каталоге нет метрик Бужанки за 1900–1909, что не доказывает их утраты. Исповедные ведомости ЦДІАК 127-1015-1321 (1912), Софийская церковь, л.3–4 по оглавлению; состав семей не прочитан. Клировые ведомости 127-1009-1054 (1900) не являются полными посемейными списками. Н36-3. Вторичная расшифровка списка рекрутов 1863 г. (ДАЧкО ф.703 оп.1 д.2, №108) называет Павла Трофимова Герасименко, также записанного как Герман, из Бужанки. Оригинальная запись не проверена, родства с Александром Викторовичем не установлено; вариант фамилии пригоден для поиска.\nН36-4. Сверены две метрические записи той же Александро-Невской церкви за 1910 год. Николай, рождён 26.12.1909 ст. ст., №3, ДАМО 484-1-1632, л.1 об.–2, кадр 003: николаевский мещанин Лукиан (Лука) Данилович Герасименко и Пелагия Семёновна. Анна, 08.09.1910 ст. ст., №152, л.68 об.–69, кадр 070: крестьянин Иосиф Леонтьевич Герасименко из с. Косары, Каменской волости Чигиринского уезда Киевской губ., и Параскева Яковлевна. Это две установленные отдельные супружеские пары, не родители Зои (Александр Викторович и Пелагия Андреевна). Родство с ними пока не подтверждено. В указателе той же церкви 14 записей Герасименко (строки 2281–2294), только Зоя Александровна. Из проверенных указателей брака/рождений других приходов точного совпадения пары не получено.\n\nИстория до v36 (сохранена): Н33-2 · Алфавит рождений Александро-Невской церкви Николаева, кадр 73, № указателя 2285: Герасименко Зоя Александровна, 18.12.1911, запись № 18, дело 1634, л. 6 об. Оригинал — ДАМО, ф. 484, оп. 1, д. 1634, кадр 8/174, первая часть метрической книги за 1912 год, женская запись № 18. Рождение 18 декабря 1911 и крещение 5 января 1912 (старый стиль), соответственно 31.12.1911 и 18.01.1912 по новому стилю. Родители: крестьянин Киевской губернии, Звенигородского уезда, Лысянской волости, села Бужанки Александр Викторов Герасименко и законная жена его Пелагия Андреева, православные. Современные формы отчеств — Викторович и Андреевна. Бужанка — место сословной приписки отца, не установленное место рождения родителей. Крещение в Николаеве; место рождения ребёнка отдельно не прописано. Лист в указателе и видимый номер листа могут различаться; надёжные ориентиры — дело 1634, кадр 8, запись № 18. Сопоставление высокой уверенности: редкие фамилия и инициалы мужа совпадают с Константином Харитоновичем; инициалы невесты З. А. совпадают с полной записью Зои Александровны Герасименко, а имя и отчество её матери близки к семейному «бабушка Поля, Полина Андреевна». В 1932 году в том же городе зарегистрирован Георгий Шнуров с отчеством Конст. Полный брачный акт № 1245 и полный акт рождения Георгия пока не найдены; они должны подтвердить тождество людей и указать родителей. Не путать документированную Зою Герасименко с абсолютно доказанным тождеством Зое Шнуровой.\n\nН33-5 · Бужанка (село, бывшая Лысянская волость Звенигородского уезда Киевской губернии; ныне Черкасская область Украины). В каталоге метрических книг Державного архіву Черкаської області найден фонд 931, оп. 2, Софиевская церковь: д. 127 (1901–1906, 1908–1910), д. 128 (1910–1912), д. 120 (1911); также д. 122 (1875–1880), 123 (1882–1889), 124 (1886–1897), 125 (1890–1899), 126 (1898–1905). Уточнить покрытие частей книг и точные листы. FamilySearch: каталог 1297292, микрофильм 2287790 item 1 (д. 127), item 2 (д. 128); 2287859 item 3 (д. 120). Каталог просмотрен, изображения самих записей пока не проверены: FamilySearch требует входа. Приоритет — брак Александра и Пелагии до конца 1911 года, затем рождения обоих. Отчества дают имена вероятных дедов Зои: Виктор по отцу и Андрей по матери. Полные имена, даты, фамилии и конкретные записи предков не установлены. Олимпиада остаётся гипотезой.\n\nИстория до v33 (сохранена): Отчество и девичья фамилия Зои неизвестны. Фамилии партнёров не дают сведений об отце."
     },
     "slot_gala_f_f": {
-      "status": "Имя и отчество в первичной метрике; идентификация высокой уверенности",
-      "note": "Н33-2 · Алфавит рождений Александро-Невской церкви Николаева, кадр 73, № указателя 2285: Герасименко Зоя Александровна, 18.12.1911, запись № 18, дело 1634, л. 6 об. Оригинал — ДАМО, ф. 484, оп. 1, д. 1634, кадр 8/174, первая часть метрической книги за 1912 год, женская запись № 18. Рождение 18 декабря 1911 и крещение 5 января 1912 (старый стиль), соответственно 31.12.1911 и 18.01.1912 по новому стилю. Родители: крестьянин Киевской губернии, Звенигородского уезда, Лысянской волости, села Бужанки Александр Викторов Герасименко и законная жена его Пелагия Андреева, православные. Современные формы отчеств — Викторович и Андреевна. Бужанка — место сословной приписки отца, не установленное место рождения родителей. Крещение в Николаеве; место рождения ребёнка отдельно не прописано. Лист в указателе и видимый номер листа могут различаться; надёжные ориентиры — дело 1634, кадр 8, запись № 18. Сопоставление высокой уверенности: редкие фамилия и инициалы мужа совпадают с Константином Харитоновичем; инициалы невесты З. А. совпадают с полной записью Зои Александровны Герасименко, а имя и отчество её матери близки к семейному «бабушка Поля, Полина Андреевна». В 1932 году в том же городе зарегистрирован Георгий Шнуров с отчеством Конст. Полный брачный акт № 1245 и полный акт рождения Георгия пока не найдены; они должны подтвердить тождество людей и указать родителей. Не путать документированную Зою Герасименко с абсолютно доказанным тождеством Зое Шнуровой.\n\nН33-5 · Бужанка (село, бывшая Лысянская волость Звенигородского уезда Киевской губернии; ныне Черкасская область Украины). В каталоге метрических книг Державного архіву Черкаської області найден фонд 931, оп. 2, Софиевская церковь: д. 127 (1901–1906, 1908–1910), д. 128 (1910–1912), д. 120 (1911); также д. 122 (1875–1880), 123 (1882–1889), 124 (1886–1897), 125 (1890–1899), 126 (1898–1905). Уточнить покрытие частей книг и точные листы. FamilySearch: каталог 1297292, микрофильм 2287790 item 1 (д. 127), item 2 (д. 128); 2287859 item 3 (д. 120). Каталог просмотрен, изображения самих записей пока не проверены: FamilySearch требует входа. Приоритет — брак Александра и Пелагии до конца 1911 года, затем рождения обоих. Отчества дают имена вероятных дедов Зои: Виктор по отцу и Андрей по матери. Полные имена, даты, фамилии и конкретные записи предков не установлены. Олимпиада остаётся гипотезой.\n\nПелагия (Пелагея) Андреевна — имя в первичном документе; «Поля» — семейная форма, вариант «Полина» из предыдущих рассказов сохраняется только здесь. Герасименко — её фамилия по мужу, девичья фамилия неизвестна.\n\nИстория до v33 (сохранена): Анна Владимировна Пунина назвала матерью своей бабушки Зои Полину Андреевну. Фамилия и годы жизни не сообщены. Связь известна семье, архивная запись ещё не найдена. Анна Владимировна Пунина, сообщение Артёму от 31.12.2026 (С27-1). Искать запись рождения Зои и её брак с Константином; установить полное имя Полины по актам рождения Зои и браку Полины.\n\nИстория поиска до v27: Материнская линия Зои не прослеживается без её добрачной фамилии."
+      "status": "Отчество документировано; брак и происхождение сопоставлены",
+      "note": "Н38-3. Для деревни Похвальной (Похвальное) Александровской волости Малоархангельского уезда найден приход: Михаило-Архангельская церковь с. Архангельское на Неручи (не Архангельское на Очке и не Александровское в Куракине). В опубликованном списке церковных приходов на 1904 год Похвальное перечислено среди селений этого прихода. Ссылка на приход совпадает с официальным межфондовым хронологическим указателем ГАОО. В нём ф.101 оп.1 д.1952а (1890–1893, 391 л.), д.1952 (часть рождений 1890, браки/смерти 1896), д.1953 (1897, без начала), д.1954 (1898), д.1955 (1899, без конца); ф.101 оп.2 д.3314–3321 (1906–1913), 3321а (1918), 3321б (браки 1914 и 1917), 3321в (рождения 1915). Рождения 1894–1895 в этом указателе не перечислены; это не доказательство утраты. Искать отца Адриана в книгах 1890–1893, 1896–1899 и 1906–1913 по актам предполагаемых братьев/сестёр, смерти или браку; Софийская церковь Бужанки — другая ветвь. Имя матери Пелагии, девичья фамилия и собственный акт рождения не подтверждены; приписка к деревне в 1911 не доказывает рождения там.\n\nН38-4. Найдена более ранняя ревизия деревни Похвальное за 1858: ГАОО ф.760 оп.1 д.438 (официальный указатель: 475 л., внутренний реестр). По опубликованному разбору А. Полынкина в этой ревизии сельцо Похвальное значится за малолетними князем Александром и княжной Марией Борисовичами Солнцевыми-Засекиными; 23 крестьянских двора. Оригинальные именные листы не прочитаны. Это ограниченный по объёму маршрут к предкам семьи, если удастся подтвердить фамилию. Дополнительно РГИА ф.592 оп.21 д.1958 (1899) — 1-е Краснослободское товарищество, покупка земли у Марии Борисовны Барановой; в описи названы несколько деревень, включая Похвальную, но искомая фамилия не найдена в опубликованной строке. Не считать эти сведения родством.\n\nИстория до v38 (см. уточнение Н38-2 о книгах 1900-х): Н37-1. Брачный алфавит Николаева 1910–1914, кадр 33, Семёновская церковь, 1911, №11, 11.02; оригинал ДАМО ф.484, оп.1, д.1554, ч.II, кадр 091, запись №11, Симеоно-Агрипинская церковь. 11.02.1911 ст. ст. (24.02.1911 н. ст.) венчаны православные, первым браком: крестьянин с. Бужанки Лысянской волости Звенигородского уезда Киевской губ. Адриан Викторов Герасименко (Герман), 24 года; крестьянка-девица деревни Похвальной Малоархангельского уезда Орловской губ. Пелагия Адрианова, 16 лет, фамилия читается предварительно Кентюкова (проверить Кентукова/Кенчукова по ещё одному источнику). Возраст предполагает 1886–1887 год рождения жениха и 1894–1895 год невесты, не точные даты. Поручитель по жениху — мещанин г. Алешек Таврической губернии Николай Михайлов Крючковский.\n\nН37-2. Перечитан оригинал рождения Зои №18, ДАМО 484-1-1634, кадр 008. Отец действительно назван Александр Викторов Герасименко, но отчество матери написано Адрианова, не Андреева: исправлено на Пелагия Адриановна. Крёстный Зои — тот же алешковский мещанин Николай Михайлов Крючковский, что поручитель жениха в браке №11. Крёстная — крестьянка Надежда Леонтиева Ермакова из деревни Похвальной Александровской волости Малоархангельского уезда Орловской губ., той же деревни, к которой приписана невеста. Совпали имя и отчество матери, фамилия и отчество отца, точная приписка отца, поручитель/крёстный и приписка невесты/крёстной; совокупность даёт высокую уверенность, что найден брак родителей Зои. Однако имя отца Александр в метрике Зои и Адриан в браке различается. Не считать это доказанной опиской или вторым именем. Основное имя отца в карточке оставлено по метрике Зои до дополнительной сверки. Девичья фамилия матери и годы рождения сохранены как результаты сопоставления в исследовании, точное написание девичьей фамилии требует проверки.\n\nН37-3. Ольга, женская запись №171, ДАМО ф.484, оп.1, д.1636, ч.I, л.65 об.–66, кадр 071. Рождена 11.07.1914 ст. ст. (24.07.1914 н. ст.), крещена 29.07.1914 ст. ст. (11.08.1914 н. ст.) в Александро-Невской церкви Николаева. Родители: тот же крестьянин Бужанки Адриан Викторов Герасименко (в скобках вариант фамилии, читается Герменко), законная жена Пелагия Адрианова. Полное совпадение с брачной парой 1911 по имени, отчеству, фамилии и приписке отца, а также имени и отчеству матери. Ольга — документированная дочь этой пары и с высокой уверенностью сестра Зои. Связь с отцом в дереве обозначена как требующая сверки имени Александр/Адриан; отдельного отца-дубля не создаём. Родство с матерью отражено на основе совокупности записей.\n\nН37-4. Нина Герман, 14.11.1918, жен. №228, А.-Невская церковь, ДАМО 484-1-1640, л.91 об.–92, кадр 093: отец Андрей Космин Герман из Витебской губернии, Городокского уезда; мать Мария Григорьева. Не дочь изучаемой супружеской пары. Сведения о ней в дерево не внесены.\n\nН37-6. Деревня Похвальная действительно перечислена по Александровской волости Малоархангельского уезда в указателе населённых мест на 1909 г. (издание 1912 г.). Это подтверждает исторический топоним, но не приход и не состав семьи. Следующее действие — установить приход деревни и проверить рождение Пелагии Адриановны около 1894–1895; установить ещё один акт семьи Герасименко / Герман с именем отца.\n\nИстория до v37 (сохранена; чтение отчества Андреевна в старых заметках исправлено в v37): Н36-2. Софийская церковь Бужанки, ДАЧкО ф.931 оп.2: метрические книги д.122 (1880), 123 (1882–1889), 124 (1886–1897), 125 (1890–1899), 128 (1910–1912), 120 (1911), 129 (1913–1914), 127 (1915–1917), 126 (1917–1919). Цифровые ссылки есть в OpenHeritage/FamilySearch, но просмотр оригиналов остановлен проверкой безопасности FamilySearch; содержимое не проверено. В каталоге нет метрик Бужанки за 1900–1909, что не доказывает их утраты. Исповедные ведомости ЦДІАК 127-1015-1321 (1912), Софийская церковь, л.3–4 по оглавлению; состав семей не прочитан. Клировые ведомости 127-1009-1054 (1900) не являются полными посемейными списками. Н36-3. Вторичная расшифровка списка рекрутов 1863 г. (ДАЧкО ф.703 оп.1 д.2, №108) называет Павла Трофимова Герасименко, также записанного как Герман, из Бужанки. Оригинальная запись не проверена, родства с Александром Викторовичем не установлено; вариант фамилии пригоден для поиска.\nН36-4. Сверены две метрические записи той же Александро-Невской церкви за 1910 год. Николай, рождён 26.12.1909 ст. ст., №3, ДАМО 484-1-1632, л.1 об.–2, кадр 003: николаевский мещанин Лукиан (Лука) Данилович Герасименко и Пелагия Семёновна. Анна, 08.09.1910 ст. ст., №152, л.68 об.–69, кадр 070: крестьянин Иосиф Леонтьевич Герасименко из с. Косары, Каменской волости Чигиринского уезда Киевской губ., и Параскева Яковлевна. Это две установленные отдельные супружеские пары, не родители Зои (Александр Викторович и Пелагия Андреевна). Родство с ними пока не подтверждено. В указателе той же церкви 14 записей Герасименко (строки 2281–2294), только Зоя Александровна. Из проверенных указателей брака/рождений других приходов точного совпадения пары не получено.\n\nИстория до v36 (сохранена): Н33-2 · Алфавит рождений Александро-Невской церкви Николаева, кадр 73, № указателя 2285: Герасименко Зоя Александровна, 18.12.1911, запись № 18, дело 1634, л. 6 об. Оригинал — ДАМО, ф. 484, оп. 1, д. 1634, кадр 8/174, первая часть метрической книги за 1912 год, женская запись № 18. Рождение 18 декабря 1911 и крещение 5 января 1912 (старый стиль), соответственно 31.12.1911 и 18.01.1912 по новому стилю. Родители: крестьянин Киевской губернии, Звенигородского уезда, Лысянской волости, села Бужанки Александр Викторов Герасименко и законная жена его Пелагия Андреева, православные. Современные формы отчеств — Викторович и Андреевна. Бужанка — место сословной приписки отца, не установленное место рождения родителей. Крещение в Николаеве; место рождения ребёнка отдельно не прописано. Лист в указателе и видимый номер листа могут различаться; надёжные ориентиры — дело 1634, кадр 8, запись № 18. Сопоставление высокой уверенности: редкие фамилия и инициалы мужа совпадают с Константином Харитоновичем; инициалы невесты З. А. совпадают с полной записью Зои Александровны Герасименко, а имя и отчество её матери близки к семейному «бабушка Поля, Полина Андреевна». В 1932 году в том же городе зарегистрирован Георгий Шнуров с отчеством Конст. Полный брачный акт № 1245 и полный акт рождения Георгия пока не найдены; они должны подтвердить тождество людей и указать родителей. Не путать документированную Зою Герасименко с абсолютно доказанным тождеством Зое Шнуровой.\n\nН33-5 · Бужанка (село, бывшая Лысянская волость Звенигородского уезда Киевской губернии; ныне Черкасская область Украины). В каталоге метрических книг Державного архіву Черкаської області найден фонд 931, оп. 2, Софиевская церковь: д. 127 (1901–1906, 1908–1910), д. 128 (1910–1912), д. 120 (1911); также д. 122 (1875–1880), 123 (1882–1889), 124 (1886–1897), 125 (1890–1899), 126 (1898–1905). Уточнить покрытие частей книг и точные листы. FamilySearch: каталог 1297292, микрофильм 2287790 item 1 (д. 127), item 2 (д. 128); 2287859 item 3 (д. 120). Каталог просмотрен, изображения самих записей пока не проверены: FamilySearch требует входа. Приоритет — брак Александра и Пелагии до конца 1911 года, затем рождения обоих. Отчества дают имена вероятных дедов Зои: Виктор по отцу и Андрей по матери. Полные имена, даты, фамилии и конкретные записи предков не установлены. Олимпиада остаётся гипотезой.\n\nПелагия (Пелагея) Андреевна — имя в первичном документе; «Поля» — семейная форма, вариант «Полина» из предыдущих рассказов сохраняется только здесь. Герасименко — её фамилия по мужу, девичья фамилия неизвестна.\n\nИстория до v33 (сохранена): Анна Владимировна Пунина назвала матерью своей бабушки Зои Полину Андреевну. Фамилия и годы жизни не сообщены. Связь известна семье, архивная запись ещё не найдена. Анна Владимировна Пунина, сообщение Артёму от 31.12.2026 (С27-1). Искать запись рождения Зои и её брак с Константином; установить полное имя Полины по актам рождения Зои и браку Полины.\n\nИстория поиска до v27: Материнская линия Зои не прослеживается без её добрачной фамилии."
     },
     "slot_victor_m_m": {
       "status": "Личность не установлена",
@@ -4488,8 +4989,8 @@ window.FAMILY_DATA = {
       "note": "Точная цепочка родства с Еленой, внучкой Петра, пока не восстановлена."
     },
     "petr_kleymenov": {
-      "status": "Сведения семьи; личность по документу для сверки",
-      "note": "Адресная карточка №7032: Пётр Ильич Клейменов, 1900 г. р., до первого брака Ильи и Пелагеи в 1905 году. Это возможное совпадение, год и отчество пока не перенесены как установленные. Материнская связь с Пелагеей предполагается из семейного рассказа."
+      "status": "Архивный тёзка; совпадение высокой уверенности, родство открыто",
+      "note": "Н35-1. Карточка №7032: Пётр Ильич Клейменов, 1900, Садовая 27. Совпадение имени и семейного адреса делает тождество с известным Петром весьма вероятным, но независимый акт связи с Александром Петровичем или Пелагеей отсутствует. 1900 год предшествует первому браку супругов 1905. Это не доказывает ни биологического отца, ни материнство. Год, отчество и адрес тёзки остаются в исследовании до проверки полного акта.\n\nИстория до v35 (сохранена): Адресная карточка №7032: Пётр Ильич Клейменов, 1900 г. р., до первого брака Ильи и Пелагеи в 1905 году. Это возможное совпадение, год и отчество пока не перенесены как установленные. Материнская связь с Пелагеей предполагается из семейного рассказа."
     },
     "alexander_petrovich": {
       "status": "Семейное свидетельство",
@@ -4516,24 +5017,24 @@ window.FAMILY_DATA = {
       "note": "ДАМО Н-1016, буква Р, PDF с.26, строки №743–744: февраль 1908 (19.02.1908 в одной строке). Возможная родственница Ольги и Мелании; родители в указателе не названы."
     },
     "anna_makarovna": {
-      "status": "Возможное совпадение",
-      "note": "С Ольгой совпадает отчество, но девичья фамилия и родители не установлены. Родство возможно, не доказано."
+      "status": "Адрес документирован; родство не определено",
+      "note": "Н35-1. №7024: Анна Макаровна Клейменова, 1913, Садовая 27. С Ольгой совпадают отчество, фамилия и дом, но ребёнком Макара Ракуленко её считать пока нельзя: не известны девичья фамилия и родители.\n\nИстория до v35 (сохранена): С Ольгой совпадает отчество, но девичья фамилия и родители не установлены. Родство возможно, не доказано."
     },
     "evdokia_il": {
-      "status": "Возможное совпадение",
-      "note": "ДАМО ф.484, оп.1, д.1452, ч.I №13; карточка №7019. Связь документальной пары с семейной Пелагеей и Андреем ещё не подтверждена."
+      "status": "Родители прямо названы в метрике; адрес вероятен",
+      "note": "Н35-2. ДАМО ф.484, оп.1, д.1452, ч. I, женская запись №13, л. 5, кадр 6: рождение Евдокии 01.03.1905 ст. ст. = 14.03.1905 н. ст. Отец Илья Васильев Клейменов, мать законная жена его Пелагия Онуфриева. Их брак в том же деле, №8. Сестра Антонина прямо документирована метрикой 1915. Карточка №7019 (Клейманова Евдокия Ильинична, 1905) вероятно та же женщина; улица Садовая, последняя цифра номера дома исправлена. Точное тождество с карточкой и №27 требуют сверки; это не отменяет установленное родство на основании метрики.\n\nИстория до v35 (сохранена): ДАМО ф.484, оп.1, д.1452, ч.I №13; карточка №7019. Связь документальной пары с семейной Пелагеей и Андреем ещё не подтверждена."
     },
     "antonina_il": {
-      "status": "Возможное совпадение",
-      "note": "ДАМО ф.484, оп.1, д.1637, кадр 79; адресная карточка №7027. Связь с семьёй требует подтверждения; дата по указателю, без пересчёта календаря."
+      "status": "Родители и адрес документированы",
+      "note": "Н35-2. ДАМО ф.484, оп.1, д.1637, ч. I, женская запись №163, л. 77, кадр 79: рождение 12.06.1915 ст. ст. = 25.06.1915 н. ст.; крещение 05.07.1915 ст. ст. = 18.07.1915 н. ст. Родители: Илья Васильев Клейменов и законная жена Пелагия Онуфриева. Сестра Евдокия документирована в 1905. Карточка №7027: Антонина Ильинична, 1915, Садовая 27; точное совпадение ФИО и года с метрикой, адрес тот же, что у матери.\n\nИстория до v35 (сохранена): ДАМО ф.484, оп.1, д.1637, кадр 79; адресная карточка №7027. Связь с семьёй требует подтверждения; дата по указателю, без пересчёта календаря."
     },
     "alexander_il": {
-      "status": "Возможное совпадение",
-      "note": "ДАМО Н-1016, карточки №7020 и №7021; могут относиться к одному человеку. Возможный брат Андрея; родители не доказаны. Не путать с Александром Петровичем."
+      "status": "Родители документированы; тождество с карточками высокой уверенности",
+      "note": "Н36-1. ДАМО ф.484, оп.1, д.1217, ч.I, мужская запись №36, л.21 об.–22, кадр 023. Александр родился 12.02.1907 ст. ст. (25.02.1907 н. ст.), крещён 24.02.1907 ст. ст. (09.03.1907 н. ст.) в Александро-Невской церкви Николаева. Родители прямо названы: крестьянин Орловской губ., Елецкого уезда Илья Васильевич и законная жена Пелагия Онуфриевна, православные. В алфавите рождений №4607 (страница 146) фамилия передана Кайменов. Это объясняет отсутствие результата при поиске точной современной фамилии. В карточках Н-1016 №7020/7021 Александр Ильич Клейменов, Николаев, 13.02.1907; дата расходится с метрикой на один день при сравнении со старым стилем, а не совпадает при пересчёте. Сходство ФИО, года, города, отчества и адреса матери/Антонины позволяет сопоставить с высокой уверенностью. За основной день рождения принята первичная метрика; разночтение сохранено. Родство с обоими родителями установлено непосредственно в метрике; Андрей и Пётр пока не имеют метрических подтверждений родства.\n\nИстория до v36 (сохранена): Н35-1. №7020 и №7021 относятся к одному Александру Ильичу Клейменову: 13.02.1907, Николаев, Садовая 27. В №7021 уточнена кв. 5 и дата 05.05.1942. Указана профессия жестянщика. Вероятный брат Андрея и дочерей Ильи/Пелагеи; метрика пока не найдена. Не путать с Александром Петровичем.\n\nИстория до v35 (сохранена): ДАМО Н-1016, карточки №7020 и №7021; могут относиться к одному человеку. Возможный брат Андрея; родители не доказаны. Не путать с Александром Петровичем."
     },
     "maria_leont": {
-      "status": "Слабая гипотеза",
-      "note": "Совпадение фамилии и адресный контекст; родственная связь не подтверждена."
+      "status": "Адрес документирован; родство не определено",
+      "note": "Н35-1. №7029: Мария Леонтьевна Клейменова, 1900, Садовая 27. Не доказано, что она супруга Петра, Александра или другого родственника; отчество и год сами по себе не устанавливают родство.\n\nИстория до v35 (сохранена): Совпадение фамилии и адресный контекст; родственная связь не подтверждена."
     },
     "valentin_shnurov": {
       "status": "Рождение и родители подтверждены метрикой",
@@ -4545,19 +5046,19 @@ window.FAMILY_DATA = {
     },
     "klimentiy_punin": {
       "status": "Сведения стороннего исследователя; гипотеза",
-      "note": "Форум: Климентий Афанасьевич, его братья Иосиф и Василий, сестра Мотя. Оригиналы не проверены, отчества остальных не установлены; Василий может оказаться тем же человеком, что семейный прадед, но тождество не доказано. Другая публикация того же исследователя называет сыном Климентия (1907) Василия Климентьевича из Щегловки. Это не тот Василий, которого автор назвал братом Климентия; даты и документы отсутствуют."
+      "note": "Н43-3. После поиска Никона Павлова Толченова по всем строкам указателя (8 уверенных упоминаний 1908–1910), найдены новые конкретные контакты. Ф.249 оп.1 д.62/0047: 30.01.1908 первым браком венчался Евсей Космин Пунин (18), невеста Новикова … Васильева, Никон Павлов Толченов — поручитель жениха. Д.62/0095: 26.06.1909 Тимофей Герасимов Артюхов(?) и Пелагея(?) Яковлева Толченова(?), поручители невесты Косма Петров Пунин и Никон Павлов Толченов. Д.62/0130: Дарья Новикова, род.18.03.1910, крещ.19.03; отец Иван Никифоров Новиков, мать Анна с неясным отчеством, восприемники Никон Павлов Толченов и Наталья Сергеева Пунина. Даты старого стиля. Это в дополнение к контактам Н41-1. Имя и отчество Никона совпадают с форумной ветвью Никона Павловича Толчанова из хутора Толчаново недалеко от Щегловки; тождество требует оригинала. В 1908–1913 не найдена бесспорная родительская запись, где Спиридон указан с фамилией Толченов; варианты Лукьянчиков/Толченов у Евфимия Спиридонова (д.64/0005) не доказывают отцовство. Сохранять варианты фамилии Толченов/Толчанов/Толченков для сверки, не выдавать связь за кровное родство.\n\nН43-4. Сопоставлено шесть отдельных ориентиров по Василию: два метрики, три записи XX в. и один форумный человек без года. Главный рабочий кандидат: рождение 03.01.1910 ст. ст. в Щегловке (23 года при предполагаемом рождении Владимира в 1933; восприемница Анастасия Николаева Толченова). Связь с Неонилой не прямая; имя отца закрыто корешком, кандидат Иван Васильевич и Анна(?) Ивановна по д.62/0320 ещё не доказаны. Второй Василий 28.12.1911 ст. ст. (21 год) с матерью Евфросинией Петровой — подходящий по возрасту, но нет указанного отца и крёстных, нет контакта Толченовых в его записи. Василий Савельевич 1910 — уроженец Щегловки, в военном оригинале названа жена Мария Андреевна Костюченко (Смоленск); это серьёзное несовпадение с семейным именем матери Владимира, но более ранний брак не исключён. Не отождествлять его с Василием 03.01.1910: отчество отца в метрике Васильев, собственное имя отца должно быть Савелий только для Савельевича. Василий Афанасьевич 1916, Тростянка — известная жена Евдокия Васильевна, около 16–17 лет в 1933. Василий Иванович 1916/1917 — мать Екатерина Васильевна, семья спецпоселенцев (1931, Свердловская обл.), около 15–17 лет в 1933. Форумный брат Климентия Афанасьевича не имеет даты и отчества; возможное, но не установленное тождество с Василием Афанасьевичем. Не объединять и не исключать окончательно без первичного акта. Ни в одном из источников нет одновременно имени Неонилы и Владимира как жены/сына этого Василия. Поиск вариантов имени Неонилы и сочетаний с Василием/Владимиром по открытой индексируемой выдаче не выявил уникальной прямой записи.\n\nИстория до v43: Н42-5. Р-3083/1/377 (1923, 51 лист) — рождения в Щегловке и Тростянке: шифр уже был обнаружен в v16, подтверждён по новой описи. Проверить рождение Павла Афанасьевича (1923), уточнить родителей, а также Петра (1923) из отдельной семьи Ивана Александровича. Р-3083/1/95 (1920–1921, 72 листа) и д.96 (браки 1920–1921, 96 листов) — Литовенская волость; проверить охват Щегловки по самим книгам. Д.95 может проверить Павла Савельевича 17.08.1920. Д.96 касается других браков старшего поколения, не предполагаемого брака Василия 1910 рождения с Неонилой. По заданному браку и рождению Владимира прямой записи не найдено. По изменению административной подчинённости в 1920-х искать книги не только Девичьенской/Литовенской, но и Брасовской волости, затем Навлинского района; принадлежность актов конкретным учреждениям проверять по справочнику.\n\nН42-7. ВГД, сообщение от 29.03.2024: исследовательница yana1987 одновременно называет предков Пуниных из Щегловки и прапрадеда Никона Павловича Толчанова с хутора Толчаново. Модератор указывает, что хутор находился примерно в 4 км от Щегловки, по документам известен с начала XX века. Тот же публичный автор искал семью Климентия Афанасьевича Пунина из Тростянки, но точная связь с Никоном по двум сообщениям не вытекает. Алфавитный индекс подготовительных материалов Книги памяти Брянской области (Открытый список) содержит Никона Павловича Толчанова 1873 года рождения; персональная карточка не открылась, тождество с человеком из форума не подтверждено. Никон и его предполагаемые родные не вносятся в семейное древо. Проверять варианты Толчанов, Толченов, Толченков и Толчёнов в оригиналах; совпадение фамилии не доказывает родства.\n\nИстория до v42: Н41-6. Д.62/0018, 28.03.1908, Стефан, отец Даниил Иванов Пунин, мать К… Иосифова (сгиб). Возможно, это Ксения Иосифова, восприемница д.62/0147 09.09.1910, и отдельный ориентир для Аксиньи Иосифовны из похозяйственной книги 1940–1942. Имя матери в 1908 не прочитано полностью, не доказано, что это Аксинья или что у неё был второй брак. Не смешивать с Ксенией Михайловой. Д.62/0022, 23.04.1908: Александра, отец Афанасьев, фамилия Пунин/Лунин спорная, мать Ксения Михайлова; в указателе есть помета о браке 28.01.1926. Это конкретный ориентир для получения брачной записи, но не сестра Владимира по установленной личности. Д.62/0270, 17.12.1911: Ульяна (Иулиания), отец Василий Иванов, мать с отчеством Егорова — не присваивать Ульяне Афанасьевне. Д.62/0131, 03.04.1910: Иосиф, отец Алексей(?) Петров — не присваивать Иосифу Афанасьевичу. Поиск актовой описи браков Щегловки именно 1926 года в индексируемой выдаче не дал точного дела. Сверить брачную помету 0022 и запросить книгу 1926 года по сельсовету.\n\nИстория до v41: Н40-6. Возможный мост к XX веку: Афанасий Павлов Пунин(?) — поручитель невесты 10.11.1908, ГАБО ф.249 оп.1 д.62 кадр 0057 (фамилия оборвана «Пу- / …»). Если это Афанасий 1854 г. р., в 1908 ему было 54 года. Тит Афанасьев Пунин, 19 лет, венчался 12.11.1910 с Евдокией Ивановой Морозовой, оба первым браком (д.62 кадр 0181); Пётр Афанасьев Пунин — поручитель жениха. Пётр также поручитель при браке Дарьи(?) Афанасьевой Пуниной с Нестором Михайловым Морозовым 06.11.1909 (д.62 кадр 0097), а в 1912 имеется запись о смерти сына Петра (02.08, д.62 кадр 0344). Егор Афанасиев(?) упоминается как поручитель (д.62 кадр 0054); в д.62 кадре 0022 (23.04.1908) отец Александры — Афанасьев, фамилия Пунин/Лунин прочитана спорно, мать Ксения Михайлова. Совпадение отчеств и поручительство — хорошие ориентиры, но не доказательство, что все Афанасьевичи дети одного Афанасия. Связь Афанасия 1854 г. р. с Титом, Петром, Климентием (1907), Василием (1916), Иосифом, Павлом (1923) и другими не установлена; имя Ксении Михайловой не совпадает с Ксенией Иосифовной. Не соединять в дерево до акта, который прямо называет родителей.\n\nИстория до v40: Форум: Климентий Афанасьевич, его братья Иосиф и Василий, сестра Мотя. Оригиналы не проверены, отчества остальных не установлены; Василий может оказаться тем же человеком, что семейный прадед, но тождество не доказано. Другая публикация того же исследователя называет сыном Климентия (1907) Василия Климентьевича из Щегловки. Это не тот Василий, которого автор назвал братом Климентия; даты и документы отсутствуют."
     },
     "iosif_punin": {
       "status": "Сведения стороннего исследователя; гипотеза",
-      "note": "Форум: Климентий Афанасьевич, его братья Иосиф и Василий, сестра Мотя. Оригиналы не проверены, отчества остальных не установлены; Василий может оказаться тем же человеком, что семейный прадед, но тождество не доказано. Другая публикация того же исследователя называет сыном Климентия (1907) Василия Климентьевича из Щегловки. Это не тот Василий, которого автор назвал братом Климентия; даты и документы отсутствуют."
+      "note": "Н41-6. Д.62/0018, 28.03.1908, Стефан, отец Даниил Иванов Пунин, мать К… Иосифова (сгиб). Возможно, это Ксения Иосифова, восприемница д.62/0147 09.09.1910, и отдельный ориентир для Аксиньи Иосифовны из похозяйственной книги 1940–1942. Имя матери в 1908 не прочитано полностью, не доказано, что это Аксинья или что у неё был второй брак. Не смешивать с Ксенией Михайловой. Д.62/0022, 23.04.1908: Александра, отец Афанасьев, фамилия Пунин/Лунин спорная, мать Ксения Михайлова; в указателе есть помета о браке 28.01.1926. Это конкретный ориентир для получения брачной записи, но не сестра Владимира по установленной личности. Д.62/0270, 17.12.1911: Ульяна (Иулиания), отец Василий Иванов, мать с отчеством Егорова — не присваивать Ульяне Афанасьевне. Д.62/0131, 03.04.1910: Иосиф, отец Алексей(?) Петров — не присваивать Иосифу Афанасьевичу. Поиск актовой описи браков Щегловки именно 1926 года в индексируемой выдаче не дал точного дела. Сверить брачную помету 0022 и запросить книгу 1926 года по сельсовету.\n\nИстория до v41: Н40-6. Возможный мост к XX веку: Афанасий Павлов Пунин(?) — поручитель невесты 10.11.1908, ГАБО ф.249 оп.1 д.62 кадр 0057 (фамилия оборвана «Пу- / …»). Если это Афанасий 1854 г. р., в 1908 ему было 54 года. Тит Афанасьев Пунин, 19 лет, венчался 12.11.1910 с Евдокией Ивановой Морозовой, оба первым браком (д.62 кадр 0181); Пётр Афанасьев Пунин — поручитель жениха. Пётр также поручитель при браке Дарьи(?) Афанасьевой Пуниной с Нестором Михайловым Морозовым 06.11.1909 (д.62 кадр 0097), а в 1912 имеется запись о смерти сына Петра (02.08, д.62 кадр 0344). Егор Афанасиев(?) упоминается как поручитель (д.62 кадр 0054); в д.62 кадре 0022 (23.04.1908) отец Александры — Афанасьев, фамилия Пунин/Лунин прочитана спорно, мать Ксения Михайлова. Совпадение отчеств и поручительство — хорошие ориентиры, но не доказательство, что все Афанасьевичи дети одного Афанасия. Связь Афанасия 1854 г. р. с Титом, Петром, Климентием (1907), Василием (1916), Иосифом, Павлом (1923) и другими не установлена; имя Ксении Михайловой не совпадает с Ксенией Иосифовной. Не соединять в дерево до акта, который прямо называет родителей.\n\nИстория до v40: Форум: Климентий Афанасьевич, его братья Иосиф и Василий, сестра Мотя. Оригиналы не проверены, отчества остальных не установлены; Василий может оказаться тем же человеком, что семейный прадед, но тождество не доказано. Другая публикация того же исследователя называет сыном Климентия (1907) Василия Климентьевича из Щегловки. Это не тот Василий, которого автор назвал братом Климентия; даты и документы отсутствуют."
     },
     "vasiliy_candidate": {
       "status": "Сведения стороннего исследователя; гипотеза",
-      "note": "Форум: Климентий Афанасьевич, его братья Иосиф и Василий, сестра Мотя. Оригиналы не проверены, отчества остальных не установлены; Василий может оказаться тем же человеком, что семейный прадед, но тождество не доказано. Другая публикация того же исследователя называет сыном Климентия (1907) Василия Климентьевича из Щегловки. Это не тот Василий, которого автор назвал братом Климентия; даты и документы отсутствуют. v24: Приоритет сохраняется, но найденной документальной идентификации нет. Афанасьевич — лишь предположительный поисковый вариант, не заполненное отчество. Н24-1, Н24-2. v25: Книга прихода Девичьего 1911–1913, ф. 249, оп. 1, д. 64 (23 л.), доступна по перечню платного ЭЧЗ; может помочь установить состав старшей семьи, но не доказывает тождество Василия. Н25-1. v26: Нашлось первичное донесение Василия Афанасьевича Пунина (1916, Тростянка; жена Евдокия Васильевна). Это сильное совпадение с форумной фамилией, именем, предполагаемым отчеством и местом. Однако не установлено ни братство с Климентием, ни тождество нашему Василию. Архивный Василий добавлен отдельной карточкой (Н26-1)."
+      "note": "Н43-4. Сопоставлено шесть отдельных ориентиров по Василию: два метрики, три записи XX в. и один форумный человек без года. Главный рабочий кандидат: рождение 03.01.1910 ст. ст. в Щегловке (23 года при предполагаемом рождении Владимира в 1933; восприемница Анастасия Николаева Толченова). Связь с Неонилой не прямая; имя отца закрыто корешком, кандидат Иван Васильевич и Анна(?) Ивановна по д.62/0320 ещё не доказаны. Второй Василий 28.12.1911 ст. ст. (21 год) с матерью Евфросинией Петровой — подходящий по возрасту, но нет указанного отца и крёстных, нет контакта Толченовых в его записи. Василий Савельевич 1910 — уроженец Щегловки, в военном оригинале названа жена Мария Андреевна Костюченко (Смоленск); это серьёзное несовпадение с семейным именем матери Владимира, но более ранний брак не исключён. Не отождествлять его с Василием 03.01.1910: отчество отца в метрике Васильев, собственное имя отца должно быть Савелий только для Савельевича. Василий Афанасьевич 1916, Тростянка — известная жена Евдокия Васильевна, около 16–17 лет в 1933. Василий Иванович 1916/1917 — мать Екатерина Васильевна, семья спецпоселенцев (1931, Свердловская обл.), около 15–17 лет в 1933. Форумный брат Климентия Афанасьевича не имеет даты и отчества; возможное, но не установленное тождество с Василием Афанасьевичем. Не объединять и не исключать окончательно без первичного акта. Ни в одном из источников нет одновременно имени Неонилы и Владимира как жены/сына этого Василия. Поиск вариантов имени Неонилы и сочетаний с Василием/Владимиром по открытой индексируемой выдаче не выявил уникальной прямой записи.\n\nН43-5. Решение по отображению: оставить в публичном дереве и каталоге «Люди» единственную карточку отца Владимира — Василий Пунин (slot_vlad_m), и единственную карточку матери — Неонила (slot_vlad_f). Брата Владимира Василия сохранить, поскольку это отдельный человек. Шесть карточек-ориентиров по прадеду, кандидатка по Неониле и две уже ранее отведённые архивные супруги помечены как материалы только исследования, без удаления записей, документов и связей из исходных данных. Главный кандидат 1910 и Неонила Спиридоновна Толченова выделены в исследовательской таблице, а не механически слиты с семейными карточками. Даты, отчества, девичья фамилия и биография основных лиц не заполнены непроверенными сведениями. Перед дальнейшим отождествлением необходим акт брака или рождения Владимира и/или хозяйственная книга, где указаны родители и дети. Предложение поиска: имя Неонила, Нионила, Неанила или Неонилия; фамилии Пунина/Толченова/Толчанова, включая более старшее поколение по списку военнообязанных 1920. Запросы не отправлены.\n\nИстория до v43: Н41-6. Д.62/0018, 28.03.1908, Стефан, отец Даниил Иванов Пунин, мать К… Иосифова (сгиб). Возможно, это Ксения Иосифова, восприемница д.62/0147 09.09.1910, и отдельный ориентир для Аксиньи Иосифовны из похозяйственной книги 1940–1942. Имя матери в 1908 не прочитано полностью, не доказано, что это Аксинья или что у неё был второй брак. Не смешивать с Ксенией Михайловой. Д.62/0022, 23.04.1908: Александра, отец Афанасьев, фамилия Пунин/Лунин спорная, мать Ксения Михайлова; в указателе есть помета о браке 28.01.1926. Это конкретный ориентир для получения брачной записи, но не сестра Владимира по установленной личности. Д.62/0270, 17.12.1911: Ульяна (Иулиания), отец Василий Иванов, мать с отчеством Егорова — не присваивать Ульяне Афанасьевне. Д.62/0131, 03.04.1910: Иосиф, отец Алексей(?) Петров — не присваивать Иосифу Афанасьевичу. Поиск актовой описи браков Щегловки именно 1926 года в индексируемой выдаче не дал точного дела. Сверить брачную помету 0022 и запросить книгу 1926 года по сельсовету.\n\nИстория до v41: Н40-6. Возможный мост к XX веку: Афанасий Павлов Пунин(?) — поручитель невесты 10.11.1908, ГАБО ф.249 оп.1 д.62 кадр 0057 (фамилия оборвана «Пу- / …»). Если это Афанасий 1854 г. р., в 1908 ему было 54 года. Тит Афанасьев Пунин, 19 лет, венчался 12.11.1910 с Евдокией Ивановой Морозовой, оба первым браком (д.62 кадр 0181); Пётр Афанасьев Пунин — поручитель жениха. Пётр также поручитель при браке Дарьи(?) Афанасьевой Пуниной с Нестором Михайловым Морозовым 06.11.1909 (д.62 кадр 0097), а в 1912 имеется запись о смерти сына Петра (02.08, д.62 кадр 0344). Егор Афанасиев(?) упоминается как поручитель (д.62 кадр 0054); в д.62 кадре 0022 (23.04.1908) отец Александры — Афанасьев, фамилия Пунин/Лунин прочитана спорно, мать Ксения Михайлова. Совпадение отчеств и поручительство — хорошие ориентиры, но не доказательство, что все Афанасьевичи дети одного Афанасия. Связь Афанасия 1854 г. р. с Титом, Петром, Климентием (1907), Василием (1916), Иосифом, Павлом (1923) и другими не установлена; имя Ксении Михайловой не совпадает с Ксенией Иосифовной. Не соединять в дерево до акта, который прямо называет родителей.\n\nИстория до v40: Форум: Климентий Афанасьевич, его братья Иосиф и Василий, сестра Мотя. Оригиналы не проверены, отчества остальных не установлены; Василий может оказаться тем же человеком, что семейный прадед, но тождество не доказано. Другая публикация того же исследователя называет сыном Климентия (1907) Василия Климентьевича из Щегловки. Это не тот Василий, которого автор назвал братом Климентия; даты и документы отсутствуют. v24: Приоритет сохраняется, но найденной документальной идентификации нет. Афанасьевич — лишь предположительный поисковый вариант, не заполненное отчество. Н24-1, Н24-2. v25: Книга прихода Девичьего 1911–1913, ф. 249, оп. 1, д. 64 (23 л.), доступна по перечню платного ЭЧЗ; может помочь установить состав старшей семьи, но не доказывает тождество Василия. Н25-1. v26: Нашлось первичное донесение Василия Афанасьевича Пунина (1916, Тростянка; жена Евдокия Васильевна). Это сильное совпадение с форумной фамилией, именем, предполагаемым отчеством и местом. Однако не установлено ни братство с Климентием, ни тождество нашему Василию. Архивный Василий добавлен отдельной карточкой (Н26-1)."
     },
     "motya_punin": {
       "status": "Сведения стороннего исследователя; гипотеза",
-      "note": "Форум: Климентий Афанасьевич, его братья Иосиф и Василий, сестра Мотя. Оригиналы не проверены, отчества остальных не установлены; Василий может оказаться тем же человеком, что семейный прадед, но тождество не доказано. Другая публикация того же исследователя называет сыном Климентия (1907) Василия Климентьевича из Щегловки. Это не тот Василий, которого автор назвал братом Климентия; даты и документы отсутствуют. v26: В краеведении названа Мотя, младшая сестра Дарьи Петровны Пуниной (1920, Щегловка). Это возможно другая Мотя: отчества Дарьи и Климентия различаются, полного имени Моти и родства с названными мужчинами нет. Н26-5."
+      "note": "Н41-6. Д.62/0018, 28.03.1908, Стефан, отец Даниил Иванов Пунин, мать К… Иосифова (сгиб). Возможно, это Ксения Иосифова, восприемница д.62/0147 09.09.1910, и отдельный ориентир для Аксиньи Иосифовны из похозяйственной книги 1940–1942. Имя матери в 1908 не прочитано полностью, не доказано, что это Аксинья или что у неё был второй брак. Не смешивать с Ксенией Михайловой. Д.62/0022, 23.04.1908: Александра, отец Афанасьев, фамилия Пунин/Лунин спорная, мать Ксения Михайлова; в указателе есть помета о браке 28.01.1926. Это конкретный ориентир для получения брачной записи, но не сестра Владимира по установленной личности. Д.62/0270, 17.12.1911: Ульяна (Иулиания), отец Василий Иванов, мать с отчеством Егорова — не присваивать Ульяне Афанасьевне. Д.62/0131, 03.04.1910: Иосиф, отец Алексей(?) Петров — не присваивать Иосифу Афанасьевичу. Поиск актовой описи браков Щегловки именно 1926 года в индексируемой выдаче не дал точного дела. Сверить брачную помету 0022 и запросить книгу 1926 года по сельсовету.\n\nИстория до v41: Н40-6. Возможный мост к XX веку: Афанасий Павлов Пунин(?) — поручитель невесты 10.11.1908, ГАБО ф.249 оп.1 д.62 кадр 0057 (фамилия оборвана «Пу- / …»). Если это Афанасий 1854 г. р., в 1908 ему было 54 года. Тит Афанасьев Пунин, 19 лет, венчался 12.11.1910 с Евдокией Ивановой Морозовой, оба первым браком (д.62 кадр 0181); Пётр Афанасьев Пунин — поручитель жениха. Пётр также поручитель при браке Дарьи(?) Афанасьевой Пуниной с Нестором Михайловым Морозовым 06.11.1909 (д.62 кадр 0097), а в 1912 имеется запись о смерти сына Петра (02.08, д.62 кадр 0344). Егор Афанасиев(?) упоминается как поручитель (д.62 кадр 0054); в д.62 кадре 0022 (23.04.1908) отец Александры — Афанасьев, фамилия Пунин/Лунин прочитана спорно, мать Ксения Михайлова. Совпадение отчеств и поручительство — хорошие ориентиры, но не доказательство, что все Афанасьевичи дети одного Афанасия. Связь Афанасия 1854 г. р. с Титом, Петром, Климентием (1907), Василием (1916), Иосифом, Павлом (1923) и другими не установлена; имя Ксении Михайловой не совпадает с Ксенией Иосифовной. Не соединять в дерево до акта, который прямо называет родителей.\n\nИстория до v40: Форум: Климентий Афанасьевич, его братья Иосиф и Василий, сестра Мотя. Оригиналы не проверены, отчества остальных не установлены; Василий может оказаться тем же человеком, что семейный прадед, но тождество не доказано. Другая публикация того же исследователя называет сыном Климентия (1907) Василия Климентьевича из Щегловки. Это не тот Василий, которого автор назвал братом Климентия; даты и документы отсутствуют. v26: В краеведении названа Мотя, младшая сестра Дарьи Петровны Пуниной (1920, Щегловка). Это возможно другая Мотя: отчества Дарьи и Климентия различаются, полного имени Моти и родства с названными мужчинами нет. Н26-5."
     },
     "mag_60": {
       "status": "Архивная запись; родство не доказано",
@@ -4609,7 +5110,7 @@ window.FAMILY_DATA = {
     },
     "vasiliy_ivanovich_punin": {
       "status": "Кандидат для сверки · родство не доказано",
-      "note": "Сведения из вторичного источника. Никакая родственная связь с Василием Пуниным из нашей семьи не установлена. Требуется первичная запись. v24: Вторичный справочник указывает спецпоселение семьи с 1931 г. в Свердловской области; предполагаемый возраст при рождении Владимира около 16 лет. Совпадение слабое, не исключено. Н24-2. v25: Свердловская картотека спецпереселенцев содержит архивные реквизиты и иногда состав семей; результаты по фамилии получить не удалось. Н25-4. v26: В оригинале госпитальной записи 9765718 найден Василий Иванович 1916 г. р. (в справочнике 1917), Щегловка; мать Екатерина Васильевна Пунина. Сильное совпадение имени матери, года и места, но тождество не доказано; жена и сын не названы (Н26-3)."
+      "note": "Н43-4. Сопоставлено шесть отдельных ориентиров по Василию: два метрики, три записи XX в. и один форумный человек без года. Главный рабочий кандидат: рождение 03.01.1910 ст. ст. в Щегловке (23 года при предполагаемом рождении Владимира в 1933; восприемница Анастасия Николаева Толченова). Связь с Неонилой не прямая; имя отца закрыто корешком, кандидат Иван Васильевич и Анна(?) Ивановна по д.62/0320 ещё не доказаны. Второй Василий 28.12.1911 ст. ст. (21 год) с матерью Евфросинией Петровой — подходящий по возрасту, но нет указанного отца и крёстных, нет контакта Толченовых в его записи. Василий Савельевич 1910 — уроженец Щегловки, в военном оригинале названа жена Мария Андреевна Костюченко (Смоленск); это серьёзное несовпадение с семейным именем матери Владимира, но более ранний брак не исключён. Не отождествлять его с Василием 03.01.1910: отчество отца в метрике Васильев, собственное имя отца должно быть Савелий только для Савельевича. Василий Афанасьевич 1916, Тростянка — известная жена Евдокия Васильевна, около 16–17 лет в 1933. Василий Иванович 1916/1917 — мать Екатерина Васильевна, семья спецпоселенцев (1931, Свердловская обл.), около 15–17 лет в 1933. Форумный брат Климентия Афанасьевича не имеет даты и отчества; возможное, но не установленное тождество с Василием Афанасьевичем. Не объединять и не исключать окончательно без первичного акта. Ни в одном из источников нет одновременно имени Неонилы и Владимира как жены/сына этого Василия. Поиск вариантов имени Неонилы и сочетаний с Василием/Владимиром по открытой индексируемой выдаче не выявил уникальной прямой записи.\n\nН43-5. Решение по отображению: оставить в публичном дереве и каталоге «Люди» единственную карточку отца Владимира — Василий Пунин (slot_vlad_m), и единственную карточку матери — Неонила (slot_vlad_f). Брата Владимира Василия сохранить, поскольку это отдельный человек. Шесть карточек-ориентиров по прадеду, кандидатка по Неониле и две уже ранее отведённые архивные супруги помечены как материалы только исследования, без удаления записей, документов и связей из исходных данных. Главный кандидат 1910 и Неонила Спиридоновна Толченова выделены в исследовательской таблице, а не механически слиты с семейными карточками. Даты, отчества, девичья фамилия и биография основных лиц не заполнены непроверенными сведениями. Перед дальнейшим отождествлением необходим акт брака или рождения Владимира и/или хозяйственная книга, где указаны родители и дети. Предложение поиска: имя Неонила, Нионила, Неанила или Неонилия; фамилии Пунина/Толченова/Толчанова, включая более старшее поколение по списку военнообязанных 1920. Запросы не отправлены.\n\nИстория до v43: Н40: два новых кандидата обнаружены в метриках 1910 и 1911 гг.; не объединять разные записи. Отличать от двух новонайденных записей по годам и именам родителей.\n\nИстория до v40: Сведения из вторичного источника. Никакая родственная связь с Василием Пуниным из нашей семьи не установлена. Требуется первичная запись. v24: Вторичный справочник указывает спецпоселение семьи с 1931 г. в Свердловской области; предполагаемый возраст при рождении Владимира около 16 лет. Совпадение слабое, не исключено. Н24-2. v25: Свердловская картотека спецпереселенцев содержит архивные реквизиты и иногда состав семей; результаты по фамилии получить не удалось. Н25-4. v26: В оригинале госпитальной записи 9765718 найден Василий Иванович 1916 г. р. (в справочнике 1917), Щегловка; мать Екатерина Васильевна Пунина. Сильное совпадение имени матери, года и места, но тождество не доказано; жена и сын не названы (Н26-3)."
     },
     "ivan_alex_punin": {
       "status": "Кандидат для сверки · родство не доказано",
@@ -4621,11 +5122,11 @@ window.FAMILY_DATA = {
     },
     "aksinya_punina": {
       "status": "Кандидат для сверки · родство не доказано",
-      "note": "Сведения из вторичного источника. Никакая родственная связь с Василием Пуниным из нашей семьи не установлена. Требуется первичная запись. v24: Повторное чтение отдельного сообщения уточняет архивный маршрут: автор назвал Навлинский архив. Указанная Аксинья — не установленная мать Владимира, и её сын Павел не установленный брат Василия. Н24-1."
+      "note": "Н42-5. Р-3083/1/377 (1923, 51 лист) — рождения в Щегловке и Тростянке: шифр уже был обнаружен в v16, подтверждён по новой описи. Проверить рождение Павла Афанасьевича (1923), уточнить родителей, а также Петра (1923) из отдельной семьи Ивана Александровича. Р-3083/1/95 (1920–1921, 72 листа) и д.96 (браки 1920–1921, 96 листов) — Литовенская волость; проверить охват Щегловки по самим книгам. Д.95 может проверить Павла Савельевича 17.08.1920. Д.96 касается других браков старшего поколения, не предполагаемого брака Василия 1910 рождения с Неонилой. По заданному браку и рождению Владимира прямой записи не найдено. По изменению административной подчинённости в 1920-х искать книги не только Девичьенской/Литовенской, но и Брасовской волости, затем Навлинского района; принадлежность актов конкретным учреждениям проверять по справочнику.\n\nИстория до v42: Н41-6. Д.62/0018, 28.03.1908, Стефан, отец Даниил Иванов Пунин, мать К… Иосифова (сгиб). Возможно, это Ксения Иосифова, восприемница д.62/0147 09.09.1910, и отдельный ориентир для Аксиньи Иосифовны из похозяйственной книги 1940–1942. Имя матери в 1908 не прочитано полностью, не доказано, что это Аксинья или что у неё был второй брак. Не смешивать с Ксенией Михайловой. Д.62/0022, 23.04.1908: Александра, отец Афанасьев, фамилия Пунин/Лунин спорная, мать Ксения Михайлова; в указателе есть помета о браке 28.01.1926. Это конкретный ориентир для получения брачной записи, но не сестра Владимира по установленной личности. Д.62/0270, 17.12.1911: Ульяна (Иулиания), отец Василий Иванов, мать с отчеством Егорова — не присваивать Ульяне Афанасьевне. Д.62/0131, 03.04.1910: Иосиф, отец Алексей(?) Петров — не присваивать Иосифу Афанасьевичу. Поиск актовой описи браков Щегловки именно 1926 года в индексируемой выдаче не дал точного дела. Сверить брачную помету 0022 и запросить книгу 1926 года по сельсовету.\n\nИстория до v41: Н40-4. В ГАБО ф.249 оп.1 д.62 кадре 0147 (09.09.1910 ст. ст.) в указателе названа Ксения Иосифова Пунина, восприемница, Щегловка. Аксинья — народная форма имени Ксения (словарь Н. А. Петровского). Это существенное совпадение имени, отчества, фамилии и местности с Аксиньей Иосифовной Пуниной, ранее известной только из форумной публикации о похозяйственных книгах 1940–1942. Тождество и её семейные связи ещё не подтверждены: возраст, муж и дети не приведены; новую запись нельзя автоматически присвоить Аксинье как факт.\n\nИстория до v40: Сведения из вторичного источника. Никакая родственная связь с Василием Пуниным из нашей семьи не установлена. Требуется первичная запись. v24: Повторное чтение отдельного сообщения уточняет архивный маршрут: автор назвал Навлинский архив. Указанная Аксинья — не установленная мать Владимира, и её сын Павел не установленный брат Василия. Н24-1."
     },
     "pavel_afan_punin": {
       "status": "Кандидат для сверки · родство не доказано",
-      "note": "Сведения из вторичного источника. Никакая родственная связь с Василием Пуниным из нашей семьи не установлена. Требуется первичная запись. v24: Пересказ архивной записи связывает Павла с Аксиньей, но не с Владимиром/Василием. Требуется оригинал. Н24-1."
+      "note": "Н42-5. Р-3083/1/377 (1923, 51 лист) — рождения в Щегловке и Тростянке: шифр уже был обнаружен в v16, подтверждён по новой описи. Проверить рождение Павла Афанасьевича (1923), уточнить родителей, а также Петра (1923) из отдельной семьи Ивана Александровича. Р-3083/1/95 (1920–1921, 72 листа) и д.96 (браки 1920–1921, 96 листов) — Литовенская волость; проверить охват Щегловки по самим книгам. Д.95 может проверить Павла Савельевича 17.08.1920. Д.96 касается других браков старшего поколения, не предполагаемого брака Василия 1910 рождения с Неонилой. По заданному браку и рождению Владимира прямой записи не найдено. По изменению административной подчинённости в 1920-х искать книги не только Девичьенской/Литовенской, но и Брасовской волости, затем Навлинского района; принадлежность актов конкретным учреждениям проверять по справочнику.\n\nИстория до v42: Н41-6. Д.62/0018, 28.03.1908, Стефан, отец Даниил Иванов Пунин, мать К… Иосифова (сгиб). Возможно, это Ксения Иосифова, восприемница д.62/0147 09.09.1910, и отдельный ориентир для Аксиньи Иосифовны из похозяйственной книги 1940–1942. Имя матери в 1908 не прочитано полностью, не доказано, что это Аксинья или что у неё был второй брак. Не смешивать с Ксенией Михайловой. Д.62/0022, 23.04.1908: Александра, отец Афанасьев, фамилия Пунин/Лунин спорная, мать Ксения Михайлова; в указателе есть помета о браке 28.01.1926. Это конкретный ориентир для получения брачной записи, но не сестра Владимира по установленной личности. Д.62/0270, 17.12.1911: Ульяна (Иулиания), отец Василий Иванов, мать с отчеством Егорова — не присваивать Ульяне Афанасьевне. Д.62/0131, 03.04.1910: Иосиф, отец Алексей(?) Петров — не присваивать Иосифу Афанасьевичу. Поиск актовой описи браков Щегловки именно 1926 года в индексируемой выдаче не дал точного дела. Сверить брачную помету 0022 и запросить книгу 1926 года по сельсовету.\n\nН41-7. Музей «Дорога памяти» публикует карточку Павла Савельевича Пунина, 17.08.1920, уроженца Щегловки Навлинского района (также вариант Щеглевка). Старший лейтенант, указан призыв 1938, орден Красной Звезды и медаль «За боевые заслуги». Отдельная карточка музея — не прочитанный первичный акт; наградной лист в открытой индексируемой выдаче именно по этому имени не найден. Совпадение фамилии, отчества и деревни с известным Василием Савельевичем Пуниным делает разумной проверку, не братья ли они. Не установлено, что отец один и тот же. Павел Савельевич 1920 не равен Павлу Афанасьевичу 1923. Не связывать автоматически с Владимиром.\n\nИстория до v41: Н40-6. Возможный мост к XX веку: Афанасий Павлов Пунин(?) — поручитель невесты 10.11.1908, ГАБО ф.249 оп.1 д.62 кадр 0057 (фамилия оборвана «Пу- / …»). Если это Афанасий 1854 г. р., в 1908 ему было 54 года. Тит Афанасьев Пунин, 19 лет, венчался 12.11.1910 с Евдокией Ивановой Морозовой, оба первым браком (д.62 кадр 0181); Пётр Афанасьев Пунин — поручитель жениха. Пётр также поручитель при браке Дарьи(?) Афанасьевой Пуниной с Нестором Михайловым Морозовым 06.11.1909 (д.62 кадр 0097), а в 1912 имеется запись о смерти сына Петра (02.08, д.62 кадр 0344). Егор Афанасиев(?) упоминается как поручитель (д.62 кадр 0054); в д.62 кадре 0022 (23.04.1908) отец Александры — Афанасьев, фамилия Пунин/Лунин прочитана спорно, мать Ксения Михайлова. Совпадение отчеств и поручительство — хорошие ориентиры, но не доказательство, что все Афанасьевичи дети одного Афанасия. Связь Афанасия 1854 г. р. с Титом, Петром, Климентием (1907), Василием (1916), Иосифом, Павлом (1923) и другими не установлена; имя Ксении Михайловой не совпадает с Ксенией Иосифовной. Не соединять в дерево до акта, который прямо называет родителей.\n\nИстория до v40: Сведения из вторичного источника. Никакая родственная связь с Василием Пуниным из нашей семьи не установлена. Требуется первичная запись. v24: Пересказ архивной записи связывает Павла с Аксиньей, но не с Владимиром/Василием. Требуется оригинал. Н24-1."
     },
     "fedor_vasil_fedchun": {
       "status": "Найден первичный акт о семье; тождество вероятно; родство с Гнатом не доказано",
@@ -4653,31 +5154,31 @@ window.FAMILY_DATA = {
     },
     "vasiliy_afanasyevich_archive": {
       "status": "Архивная запись · родство не доказано",
-      "note": "v27: имя известной по архиву супруги не совпадает с именем матери Владимира (Нионила). Тождество семейному Василию стало менее вероятным; иной брак нельзя исключить, но он не установлен.\n\nДо v27: Донесение подтверждает имя, отчество, год и место рождения, супругу Евдокию Васильевну. Возможно, Василий из семейного поиска и брат Климентия, но тождество не подтверждено; Владимир в документе не указан. Н26-1."
+      "note": "Н43-4. Сопоставлено шесть отдельных ориентиров по Василию: два метрики, три записи XX в. и один форумный человек без года. Главный рабочий кандидат: рождение 03.01.1910 ст. ст. в Щегловке (23 года при предполагаемом рождении Владимира в 1933; восприемница Анастасия Николаева Толченова). Связь с Неонилой не прямая; имя отца закрыто корешком, кандидат Иван Васильевич и Анна(?) Ивановна по д.62/0320 ещё не доказаны. Второй Василий 28.12.1911 ст. ст. (21 год) с матерью Евфросинией Петровой — подходящий по возрасту, но нет указанного отца и крёстных, нет контакта Толченовых в его записи. Василий Савельевич 1910 — уроженец Щегловки, в военном оригинале названа жена Мария Андреевна Костюченко (Смоленск); это серьёзное несовпадение с семейным именем матери Владимира, но более ранний брак не исключён. Не отождествлять его с Василием 03.01.1910: отчество отца в метрике Васильев, собственное имя отца должно быть Савелий только для Савельевича. Василий Афанасьевич 1916, Тростянка — известная жена Евдокия Васильевна, около 16–17 лет в 1933. Василий Иванович 1916/1917 — мать Екатерина Васильевна, семья спецпоселенцев (1931, Свердловская обл.), около 15–17 лет в 1933. Форумный брат Климентия Афанасьевича не имеет даты и отчества; возможное, но не установленное тождество с Василием Афанасьевичем. Не объединять и не исключать окончательно без первичного акта. Ни в одном из источников нет одновременно имени Неонилы и Владимира как жены/сына этого Василия. Поиск вариантов имени Неонилы и сочетаний с Василием/Владимиром по открытой индексируемой выдаче не выявил уникальной прямой записи.\n\nН43-5. Решение по отображению: оставить в публичном дереве и каталоге «Люди» единственную карточку отца Владимира — Василий Пунин (slot_vlad_m), и единственную карточку матери — Неонила (slot_vlad_f). Брата Владимира Василия сохранить, поскольку это отдельный человек. Шесть карточек-ориентиров по прадеду, кандидатка по Неониле и две уже ранее отведённые архивные супруги помечены как материалы только исследования, без удаления записей, документов и связей из исходных данных. Главный кандидат 1910 и Неонила Спиридоновна Толченова выделены в исследовательской таблице, а не механически слиты с семейными карточками. Даты, отчества, девичья фамилия и биография основных лиц не заполнены непроверенными сведениями. Перед дальнейшим отождествлением необходим акт брака или рождения Владимира и/или хозяйственная книга, где указаны родители и дети. Предложение поиска: имя Неонила, Нионила, Неанила или Неонилия; фамилии Пунина/Толченова/Толчанова, включая более старшее поколение по списку военнообязанных 1920. Запросы не отправлены.\n\nИстория до v43: Н40: два новых кандидата обнаружены в метриках 1910 и 1911 гг.; не объединять разные записи. Проверить оригинальные акты и состав семьи, супруга Евдокия не совпадает с Нионилой.\n\nИстория до v40: v27: имя известной по архиву супруги не совпадает с именем матери Владимира (Нионила). Тождество семейному Василию стало менее вероятным; иной брак нельзя исключить, но он не установлен.\n\nДо v27: Донесение подтверждает имя, отчество, год и место рождения, супругу Евдокию Васильевну. Возможно, Василий из семейного поиска и брат Климентия, но тождество не подтверждено; Владимир в документе не указан. Н26-1."
     },
     "evdokia_vasilevna_punina": {
       "status": "Архивная запись · гипотеза материнства снята",
-      "note": "v27: семейное свидетельство называет матерью Владимира Нионилу, а не Евдокию. Как кандидатка на материнство снята; архивная запись сохраняется как исторический след. Связь с семьёй Артёма не доказана.\n\nДо v27: В документе о Василии Афанасьевиче Пунине названа его супругой, проживающей по месту рождения мужа. Приоритетная кандидатка на мать Владимира, но запись о сыне не найдена. Девичья фамилия, годы жизни и родство с семьёй Артёма неизвестны. Н26-1."
+      "note": "Н43-4. Сопоставлено шесть отдельных ориентиров по Василию: два метрики, три записи XX в. и один форумный человек без года. Главный рабочий кандидат: рождение 03.01.1910 ст. ст. в Щегловке (23 года при предполагаемом рождении Владимира в 1933; восприемница Анастасия Николаева Толченова). Связь с Неонилой не прямая; имя отца закрыто корешком, кандидат Иван Васильевич и Анна(?) Ивановна по д.62/0320 ещё не доказаны. Второй Василий 28.12.1911 ст. ст. (21 год) с матерью Евфросинией Петровой — подходящий по возрасту, но нет указанного отца и крёстных, нет контакта Толченовых в его записи. Василий Савельевич 1910 — уроженец Щегловки, в военном оригинале названа жена Мария Андреевна Костюченко (Смоленск); это серьёзное несовпадение с семейным именем матери Владимира, но более ранний брак не исключён. Не отождествлять его с Василием 03.01.1910: отчество отца в метрике Васильев, собственное имя отца должно быть Савелий только для Савельевича. Василий Афанасьевич 1916, Тростянка — известная жена Евдокия Васильевна, около 16–17 лет в 1933. Василий Иванович 1916/1917 — мать Екатерина Васильевна, семья спецпоселенцев (1931, Свердловская обл.), около 15–17 лет в 1933. Форумный брат Климентия Афанасьевича не имеет даты и отчества; возможное, но не установленное тождество с Василием Афанасьевичем. Не объединять и не исключать окончательно без первичного акта. Ни в одном из источников нет одновременно имени Неонилы и Владимира как жены/сына этого Василия. Поиск вариантов имени Неонилы и сочетаний с Василием/Владимиром по открытой индексируемой выдаче не выявил уникальной прямой записи.\n\nН43-5. Решение по отображению: оставить в публичном дереве и каталоге «Люди» единственную карточку отца Владимира — Василий Пунин (slot_vlad_m), и единственную карточку матери — Неонила (slot_vlad_f). Брата Владимира Василия сохранить, поскольку это отдельный человек. Шесть карточек-ориентиров по прадеду, кандидатка по Неониле и две уже ранее отведённые архивные супруги помечены как материалы только исследования, без удаления записей, документов и связей из исходных данных. Главный кандидат 1910 и Неонила Спиридоновна Толченова выделены в исследовательской таблице, а не механически слиты с семейными карточками. Даты, отчества, девичья фамилия и биография основных лиц не заполнены непроверенными сведениями. Перед дальнейшим отождествлением необходим акт брака или рождения Владимира и/или хозяйственная книга, где указаны родители и дети. Предложение поиска: имя Неонила, Нионила, Неанила или Неонилия; фамилии Пунина/Толченова/Толчанова, включая более старшее поколение по списку военнообязанных 1920. Запросы не отправлены.\n\nИстория до v43: v27: семейное свидетельство называет матерью Владимира Нионилу, а не Евдокию. Как кандидатка на материнство снята; архивная запись сохраняется как исторический след. Связь с семьёй Артёма не доказана.\n\nДо v27: В документе о Василии Афанасьевиче Пунине названа его супругой, проживающей по месту рождения мужа. Приоритетная кандидатка на мать Владимира, но запись о сыне не найдена. Девичья фамилия, годы жизни и родство с семьёй Артёма неизвестны. Н26-1."
     },
     "vasiliy_savelyevich_archive": {
       "status": "Архивная запись · родство не доказано",
-      "note": "v27: имя известной по архиву супруги не совпадает с именем матери Владимира (Нионила). Тождество семейному Василию стало менее вероятным; иной брак нельзя исключить, но он не установлен.\n\nДо v27: В приказе назван уроженцем Щегловки, супруга Мария Андреевна Костюченко. Альтернативный кандидат, родство с Владимиром не доказано. Н26-2."
+      "note": "Н43-4. Сопоставлено шесть отдельных ориентиров по Василию: два метрики, три записи XX в. и один форумный человек без года. Главный рабочий кандидат: рождение 03.01.1910 ст. ст. в Щегловке (23 года при предполагаемом рождении Владимира в 1933; восприемница Анастасия Николаева Толченова). Связь с Неонилой не прямая; имя отца закрыто корешком, кандидат Иван Васильевич и Анна(?) Ивановна по д.62/0320 ещё не доказаны. Второй Василий 28.12.1911 ст. ст. (21 год) с матерью Евфросинией Петровой — подходящий по возрасту, но нет указанного отца и крёстных, нет контакта Толченовых в его записи. Василий Савельевич 1910 — уроженец Щегловки, в военном оригинале названа жена Мария Андреевна Костюченко (Смоленск); это серьёзное несовпадение с семейным именем матери Владимира, но более ранний брак не исключён. Не отождествлять его с Василием 03.01.1910: отчество отца в метрике Васильев, собственное имя отца должно быть Савелий только для Савельевича. Василий Афанасьевич 1916, Тростянка — известная жена Евдокия Васильевна, около 16–17 лет в 1933. Василий Иванович 1916/1917 — мать Екатерина Васильевна, семья спецпоселенцев (1931, Свердловская обл.), около 15–17 лет в 1933. Форумный брат Климентия Афанасьевича не имеет даты и отчества; возможное, но не установленное тождество с Василием Афанасьевичем. Не объединять и не исключать окончательно без первичного акта. Ни в одном из источников нет одновременно имени Неонилы и Владимира как жены/сына этого Василия. Поиск вариантов имени Неонилы и сочетаний с Василием/Владимиром по открытой индексируемой выдаче не выявил уникальной прямой записи.\n\nН43-5. Решение по отображению: оставить в публичном дереве и каталоге «Люди» единственную карточку отца Владимира — Василий Пунин (slot_vlad_m), и единственную карточку матери — Неонила (slot_vlad_f). Брата Владимира Василия сохранить, поскольку это отдельный человек. Шесть карточек-ориентиров по прадеду, кандидатка по Неониле и две уже ранее отведённые архивные супруги помечены как материалы только исследования, без удаления записей, документов и связей из исходных данных. Главный кандидат 1910 и Неонила Спиридоновна Толченова выделены в исследовательской таблице, а не механически слиты с семейными карточками. Даты, отчества, девичья фамилия и биография основных лиц не заполнены непроверенными сведениями. Перед дальнейшим отождествлением необходим акт брака или рождения Владимира и/или хозяйственная книга, где указаны родители и дети. Предложение поиска: имя Неонила, Нионила, Неанила или Неонилия; фамилии Пунина/Толченова/Толчанова, включая более старшее поколение по списку военнообязанных 1920. Запросы не отправлены.\n\nИстория до v43: Н42-5. Р-3083/1/377 (1923, 51 лист) — рождения в Щегловке и Тростянке: шифр уже был обнаружен в v16, подтверждён по новой описи. Проверить рождение Павла Афанасьевича (1923), уточнить родителей, а также Петра (1923) из отдельной семьи Ивана Александровича. Р-3083/1/95 (1920–1921, 72 листа) и д.96 (браки 1920–1921, 96 листов) — Литовенская волость; проверить охват Щегловки по самим книгам. Д.95 может проверить Павла Савельевича 17.08.1920. Д.96 касается других браков старшего поколения, не предполагаемого брака Василия 1910 рождения с Неонилой. По заданному браку и рождению Владимира прямой записи не найдено. По изменению административной подчинённости в 1920-х искать книги не только Девичьенской/Литовенской, но и Брасовской волости, затем Навлинского района; принадлежность актов конкретным учреждениям проверять по справочнику.\n\nИстория до v42: Н41-7. Музей «Дорога памяти» публикует карточку Павла Савельевича Пунина, 17.08.1920, уроженца Щегловки Навлинского района (также вариант Щеглевка). Старший лейтенант, указан призыв 1938, орден Красной Звезды и медаль «За боевые заслуги». Отдельная карточка музея — не прочитанный первичный акт; наградной лист в открытой индексируемой выдаче именно по этому имени не найден. Совпадение фамилии, отчества и деревни с известным Василием Савельевичем Пуниным делает разумной проверку, не братья ли они. Не установлено, что отец один и тот же. Павел Савельевич 1920 не равен Павлу Афанасьевичу 1923. Не связывать автоматически с Владимиром.\n\nИстория до v41: Н40: два новых кандидата обнаружены в метриках 1910 и 1911 гг.; не объединять разные записи. Отличать от Василия 03.01.1910 ст. ст., отец которого имеет отчество Васильевич; сверить собственный акт рождения.\n\nИстория до v40: v27: имя известной по архиву супруги не совпадает с именем матери Владимира (Нионила). Тождество семейному Василию стало менее вероятным; иной брак нельзя исключить, но он не установлен.\n\nДо v27: В приказе назван уроженцем Щегловки, супруга Мария Андреевна Костюченко. Альтернативный кандидат, родство с Владимиром не доказано. Н26-2."
     },
     "maria_andreevna_kostuchenko": {
       "status": "Архивная запись · гипотеза материнства снята",
-      "note": "v27: семейное свидетельство называет матерью Владимира Нионилу, а не Марию. Как кандидатка на материнство снята; архивная запись сохраняется как исторический след. Связь с семьёй Артёма не доказана.\n\nДо v27: Приказ называет её женой Василия Савельевича Пунина. Фамилия дана так, как в документе; неизвестно, добрачная ли она. Альтернативная кандидатка на мать Владимира, связь не установлена. Н26-2."
+      "note": "Н43-4. Сопоставлено шесть отдельных ориентиров по Василию: два метрики, три записи XX в. и один форумный человек без года. Главный рабочий кандидат: рождение 03.01.1910 ст. ст. в Щегловке (23 года при предполагаемом рождении Владимира в 1933; восприемница Анастасия Николаева Толченова). Связь с Неонилой не прямая; имя отца закрыто корешком, кандидат Иван Васильевич и Анна(?) Ивановна по д.62/0320 ещё не доказаны. Второй Василий 28.12.1911 ст. ст. (21 год) с матерью Евфросинией Петровой — подходящий по возрасту, но нет указанного отца и крёстных, нет контакта Толченовых в его записи. Василий Савельевич 1910 — уроженец Щегловки, в военном оригинале названа жена Мария Андреевна Костюченко (Смоленск); это серьёзное несовпадение с семейным именем матери Владимира, но более ранний брак не исключён. Не отождествлять его с Василием 03.01.1910: отчество отца в метрике Васильев, собственное имя отца должно быть Савелий только для Савельевича. Василий Афанасьевич 1916, Тростянка — известная жена Евдокия Васильевна, около 16–17 лет в 1933. Василий Иванович 1916/1917 — мать Екатерина Васильевна, семья спецпоселенцев (1931, Свердловская обл.), около 15–17 лет в 1933. Форумный брат Климентия Афанасьевича не имеет даты и отчества; возможное, но не установленное тождество с Василием Афанасьевичем. Не объединять и не исключать окончательно без первичного акта. Ни в одном из источников нет одновременно имени Неонилы и Владимира как жены/сына этого Василия. Поиск вариантов имени Неонилы и сочетаний с Василием/Владимиром по открытой индексируемой выдаче не выявил уникальной прямой записи.\n\nН43-5. Решение по отображению: оставить в публичном дереве и каталоге «Люди» единственную карточку отца Владимира — Василий Пунин (slot_vlad_m), и единственную карточку матери — Неонила (slot_vlad_f). Брата Владимира Василия сохранить, поскольку это отдельный человек. Шесть карточек-ориентиров по прадеду, кандидатка по Неониле и две уже ранее отведённые архивные супруги помечены как материалы только исследования, без удаления записей, документов и связей из исходных данных. Главный кандидат 1910 и Неонила Спиридоновна Толченова выделены в исследовательской таблице, а не механически слиты с семейными карточками. Даты, отчества, девичья фамилия и биография основных лиц не заполнены непроверенными сведениями. Перед дальнейшим отождествлением необходим акт брака или рождения Владимира и/или хозяйственная книга, где указаны родители и дети. Предложение поиска: имя Неонила, Нионила, Неанила или Неонилия; фамилии Пунина/Толченова/Толчанова, включая более старшее поколение по списку военнообязанных 1920. Запросы не отправлены.\n\nИстория до v43: v27: семейное свидетельство называет матерью Владимира Нионилу, а не Марию. Как кандидатка на материнство снята; архивная запись сохраняется как исторический след. Связь с семьёй Артёма не доказана.\n\nДо v27: Приказ называет её женой Василия Савельевича Пунина. Фамилия дана так, как в документе; неизвестно, добрачная ли она. Альтернативная кандидатка на мать Владимира, связь не установлена. Н26-2."
     },
     "olympiada_polinina_mother": {
       "status": "Семейное предположение · не подтверждено",
-      "note": "Н33-5 · Бужанка (село, бывшая Лысянская волость Звенигородского уезда Киевской губернии; ныне Черкасская область Украины). В каталоге метрических книг Державного архіву Черкаської області найден фонд 931, оп. 2, Софиевская церковь: д. 127 (1901–1906, 1908–1910), д. 128 (1910–1912), д. 120 (1911); также д. 122 (1875–1880), 123 (1882–1889), 124 (1886–1897), 125 (1890–1899), 126 (1898–1905). Уточнить покрытие частей книг и точные листы. FamilySearch: каталог 1297292, микрофильм 2287790 item 1 (д. 127), item 2 (д. 128); 2287859 item 3 (д. 120). Каталог просмотрен, изображения самих записей пока не проверены: FamilySearch требует входа. Приоритет — брак Александра и Пелагии до конца 1911 года, затем рождения обоих. Отчества дают имена вероятных дедов Зои: Виктор по отцу и Андрей по матери. Полные имена, даты, фамилии и конкретные записи предков не установлены. Олимпиада остаётся гипотезой.\n\nИмя Олимпиада и её связь с Пелагией Андреевной остаются непроверенными; старое имя «Полина» — семейное воспоминание, а не написание в метрике.\n\nИстория до v33 (сохранена): По неуверенному воспоминанию Анны («по моему»), матерью бабушки Поли (Полины Андреевны) была Олимпиада. Связь предположительная; фамилия, отчество и даты неизвестны. Не присваивать фамилию без документа. Анна Владимировна Пунина, сообщение Артёму от 31.12.2026 (С27-1). Уточнить у Анны, откуда ей известно имя. Проверить акт рождения Полины Андреевны и документы её родителей."
+      "note": "Н38-3. Для деревни Похвальной (Похвальное) Александровской волости Малоархангельского уезда найден приход: Михаило-Архангельская церковь с. Архангельское на Неручи (не Архангельское на Очке и не Александровское в Куракине). В опубликованном списке церковных приходов на 1904 год Похвальное перечислено среди селений этого прихода. Ссылка на приход совпадает с официальным межфондовым хронологическим указателем ГАОО. В нём ф.101 оп.1 д.1952а (1890–1893, 391 л.), д.1952 (часть рождений 1890, браки/смерти 1896), д.1953 (1897, без начала), д.1954 (1898), д.1955 (1899, без конца); ф.101 оп.2 д.3314–3321 (1906–1913), 3321а (1918), 3321б (браки 1914 и 1917), 3321в (рождения 1915). Рождения 1894–1895 в этом указателе не перечислены; это не доказательство утраты. Искать отца Адриана в книгах 1890–1893, 1896–1899 и 1906–1913 по актам предполагаемых братьев/сестёр, смерти или браку; Софийская церковь Бужанки — другая ветвь. Имя матери Пелагии, девичья фамилия и собственный акт рождения не подтверждены; приписка к деревне в 1911 не доказывает рождения там.\n\nИстория до v38 (см. уточнение Н38-2 о книгах 1900-х): Н37-2. Отчество Пелагии исправлено на Адриановна. Имя Олимпиада из семейного свидетельства всё ещё не подтверждено; новое направление — деревня Похвальная, Малоархангельский уезд, поиск рождения около 1894–1895.\n\nИстория до v37 (сохранена; чтение отчества Андреевна в старых заметках исправлено в v37): Н33-5 · Бужанка (село, бывшая Лысянская волость Звенигородского уезда Киевской губернии; ныне Черкасская область Украины). В каталоге метрических книг Державного архіву Черкаської області найден фонд 931, оп. 2, Софиевская церковь: д. 127 (1901–1906, 1908–1910), д. 128 (1910–1912), д. 120 (1911); также д. 122 (1875–1880), 123 (1882–1889), 124 (1886–1897), 125 (1890–1899), 126 (1898–1905). Уточнить покрытие частей книг и точные листы. FamilySearch: каталог 1297292, микрофильм 2287790 item 1 (д. 127), item 2 (д. 128); 2287859 item 3 (д. 120). Каталог просмотрен, изображения самих записей пока не проверены: FamilySearch требует входа. Приоритет — брак Александра и Пелагии до конца 1911 года, затем рождения обоих. Отчества дают имена вероятных дедов Зои: Виктор по отцу и Андрей по матери. Полные имена, даты, фамилии и конкретные записи предков не установлены. Олимпиада остаётся гипотезой.\n\nИмя Олимпиада и её связь с Пелагией Андреевной остаются непроверенными; старое имя «Полина» — семейное воспоминание, а не написание в метрике.\n\nИстория до v33 (сохранена): По неуверенному воспоминанию Анны («по моему»), матерью бабушки Поли (Полины Андреевны) была Олимпиада. Связь предположительная; фамилия, отчество и даты неизвестны. Не присваивать фамилию без документа. Анна Владимировна Пунина, сообщение Артёму от 31.12.2026 (С27-1). Уточнить у Анны, откуда ей известно имя. Проверить акт рождения Полины Андреевны и документы её родителей."
     },
     "vasiliy_vlad_brother": {
       "status": "Сведения семьи · Анна Пунина, 31.12.2026",
-      "note": "v28: Н28-5: поиск по имени Нионила и возможным полным именам братьев и сестры в индексируемой выдаче не позволил установить состав семьи. Новых отождествлений нет.\n\nДо v28: По словам Анны, у её отца Владимира был брат Василий. Это другой человек, не их отец Василий Пунин. Фамилия, отчество, даты жизни и родители брата отдельно не названы; полнородность братьев не установлена. Анна Владимировна Пунина, сообщение Артёму от 31.12.2026 (С27-1). Уточнить полное имя, годы, место жизни; найти семью в похозяйственных книгах, записи о рождении братьев и сестры."
+      "note": "С44-1. С44-1 · Уточнение Артёма от 02.01.2027: «Пунин Владимир с Брянщины. Учился в Ленинградском кораблестроительном институте. Вместе с семьей жил и работал в конструкторском бюро в Красноярске 26. (это до переезда в Николаев)». Приоритет — Владимир, его брат Василий и сестра Шура. «С Брянщины» — происхождение, а не установленный населённый пункт рождения. Не заполнять точный год окончания ЛКИ, факультет, специальность, название КБ, адрес проживания, годы работы, дату переезда и место рождения детей без источника. Прежняя гипотеза о радиотехнике не используется в карточке. ЛКИ не равен Николаевскому кораблестроительному институту (НКИ).\n\nН44-5. Поиск сочетаний «Пунин Василий Васильевич» и «Пунина Александра Васильевна» с Брянщиной, а Владимира с Брянщиной, ЛКИ, Красноярском-26 и Николаевом не выявил уверенного документального совпадения именно с данной семьёй. Васильевич и Васильевна — возможные отчества для поиска, если родители общие; «Александра» — возможная расшифровка Шуры. Не утверждать эти формы и не соединять с однофамильцами. Нет данных о том, что брат и сестра переезжали с Владимиром. Ключ — анкета или автобиография Владимира с семьёй либо установление места рождения, далее посемейные/похозяйственные книги и акты ЗАГС. Щегловка и Тростянка остаются ориентиром v43, не доказанным географическим адресом семьи. Если Василий был достаточно взрослым для службы, после установления даты рождения искать воинский учёт. Старые кандидаты отца Василия и Неонилы сохраняются в резерве, не объединять.\n\nИстория до v44: Н42-8. Порядок получения доказательства: 1) оригиналы ф.249/1/62 и 64 (прочитать полные имена); 2) именная строка 1920 и сведения об Иване Васильевиче из дела 1923–24; 3) найти книгу браков ориентировочно 1926–1933, включая Брасовскую волость и Навлинский район, и акт рождения Владимира около 1933 (точные дата и место не подтверждены); 4) получить похозяйственную запись с Владимиром, Василием, Неонилой, Василием-младшим и Шурой; 5) отдельно сравнить семьи Афанасьевичей. Только документы с прямой связью позволяют убрать вопросительные знаки. Запросы не отправлялись, плата за доступ не вносилась.\n\nИстория до v42: Н41-8. Приоритеты: (1) оригинал рождения Василия 1910 и контрольная запись Анастасии 1912 (0121 и 0320); (2) оригиналы обеих записей Неонилы (д.64/0021 и 0025) и сопоставление с Натальей по 0030, 0231, 0153, 0316; (3) брак Василия с Неонилой и именное хозяйство 1940–1942 либо акт рождения Владимира около 1933; (4) запись о браке Александры 28.01.1926 из пометы 0022 и сведения об Афанасьевичах; (5) акт рождения Павла Савельевича и семья Савелия. Прямой записи Владимира, его брата Василия или сестры Шуры в новом просмотре не обнаружено. Кандидат 1910 получает приоритет над другим Василием только по связи семей через крёстных; это не доказанное родство. Первичные изображения кадров не опубликованы на просмотренном указателе, архивные запросы не отправлялись.\n\nИстория до v41: Н40-7. В ревизских сказках встречаются разные семьи Пуниных и неопределённые чтения фамилии. В 1850 семье №1 записан Василий Васильев, 48 лет, и сын Владимир Васильев 16½ лет (примерно 1833–1834, не дед Владимир 1930-х годов; чтение Пунин/Кунин в 1858 требует оригинала); семья №3 в 1858 отмечена как переведённая в Брасово; отдельные семьи №2 и №61 требуют самостоятельной проверки, не объединять по фамилии. Поимённый указатель Первой мировой войны по строгому месту происхождения Щегловка также даёт Егора Михайловича, Ефима Козьмича и Петра Степановича Пуниных; проверить их военные карточки отдельно, связь с Владимиром не найдена. Прямых именных записей брата Василия и сестры Шуры в новых источниках не выявлено: метрики заканчиваются 1913 годом, это более раннее поколение. Основная цель остаётся: именная строка Владимира около 1933 г. р. с обоими родителями, братом и сестрой в книгах 1940–1942 и актах ЗАГС; сначала доказать географию.\n\nИстория до v40: v28: Н28-5: поиск по имени Нионила и возможным полным именам братьев и сестры в индексируемой выдаче не позволил установить состав семьи. Новых отождествлений нет.\n\nДо v28: По словам Анны, у её отца Владимира был брат Василий. Это другой человек, не их отец Василий Пунин. Фамилия, отчество, даты жизни и родители брата отдельно не названы; полнородность братьев не установлена. Анна Владимировна Пунина, сообщение Артёму от 31.12.2026 (С27-1). Уточнить полное имя, годы, место жизни; найти семью в похозяйственных книгах, записи о рождении братьев и сестры."
     },
     "shura_vlad_sister": {
       "status": "Сведения семьи · Анна Пунина, 31.12.2026",
-      "note": "v28: Н28-5: поиск по имени Нионила и возможным полным именам братьев и сестры в индексируемой выдаче не позволил установить состав семьи. Новых отождествлений нет.\n\nДо v28: По словам Анны, у её отца Владимира была сестра Шура. «Шура» — семейное имя; вероятная полная форма Александра, но она не установлена. Фамилия, отчество, даты и полнородность не установлены. Анна Владимировна Пунина, сообщение Артёму от 31.12.2026 (С27-1). Уточнить полное имя, фамилию в девичестве и браке, населённый пункт; искать совместно с братьями."
+      "note": "С44-1. С44-1 · Уточнение Артёма от 02.01.2027: «Пунин Владимир с Брянщины. Учился в Ленинградском кораблестроительном институте. Вместе с семьей жил и работал в конструкторском бюро в Красноярске 26. (это до переезда в Николаев)». Приоритет — Владимир, его брат Василий и сестра Шура. «С Брянщины» — происхождение, а не установленный населённый пункт рождения. Не заполнять точный год окончания ЛКИ, факультет, специальность, название КБ, адрес проживания, годы работы, дату переезда и место рождения детей без источника. Прежняя гипотеза о радиотехнике не используется в карточке. ЛКИ не равен Николаевскому кораблестроительному институту (НКИ).\n\nН44-5. Поиск сочетаний «Пунин Василий Васильевич» и «Пунина Александра Васильевна» с Брянщиной, а Владимира с Брянщиной, ЛКИ, Красноярском-26 и Николаевом не выявил уверенного документального совпадения именно с данной семьёй. Васильевич и Васильевна — возможные отчества для поиска, если родители общие; «Александра» — возможная расшифровка Шуры. Не утверждать эти формы и не соединять с однофамильцами. Нет данных о том, что брат и сестра переезжали с Владимиром. Ключ — анкета или автобиография Владимира с семьёй либо установление места рождения, далее посемейные/похозяйственные книги и акты ЗАГС. Щегловка и Тростянка остаются ориентиром v43, не доказанным географическим адресом семьи. Если Василий был достаточно взрослым для службы, после установления даты рождения искать воинский учёт. Старые кандидаты отца Василия и Неонилы сохраняются в резерве, не объединять.\n\nИстория до v44: Н42-8. Порядок получения доказательства: 1) оригиналы ф.249/1/62 и 64 (прочитать полные имена); 2) именная строка 1920 и сведения об Иване Васильевиче из дела 1923–24; 3) найти книгу браков ориентировочно 1926–1933, включая Брасовскую волость и Навлинский район, и акт рождения Владимира около 1933 (точные дата и место не подтверждены); 4) получить похозяйственную запись с Владимиром, Василием, Неонилой, Василием-младшим и Шурой; 5) отдельно сравнить семьи Афанасьевичей. Только документы с прямой связью позволяют убрать вопросительные знаки. Запросы не отправлялись, плата за доступ не вносилась.\n\nИстория до v42: Н41-8. Приоритеты: (1) оригинал рождения Василия 1910 и контрольная запись Анастасии 1912 (0121 и 0320); (2) оригиналы обеих записей Неонилы (д.64/0021 и 0025) и сопоставление с Натальей по 0030, 0231, 0153, 0316; (3) брак Василия с Неонилой и именное хозяйство 1940–1942 либо акт рождения Владимира около 1933; (4) запись о браке Александры 28.01.1926 из пометы 0022 и сведения об Афанасьевичах; (5) акт рождения Павла Савельевича и семья Савелия. Прямой записи Владимира, его брата Василия или сестры Шуры в новом просмотре не обнаружено. Кандидат 1910 получает приоритет над другим Василием только по связи семей через крёстных; это не доказанное родство. Первичные изображения кадров не опубликованы на просмотренном указателе, архивные запросы не отправлялись.\n\nИстория до v41: Н40-7. В ревизских сказках встречаются разные семьи Пуниных и неопределённые чтения фамилии. В 1850 семье №1 записан Василий Васильев, 48 лет, и сын Владимир Васильев 16½ лет (примерно 1833–1834, не дед Владимир 1930-х годов; чтение Пунин/Кунин в 1858 требует оригинала); семья №3 в 1858 отмечена как переведённая в Брасово; отдельные семьи №2 и №61 требуют самостоятельной проверки, не объединять по фамилии. Поимённый указатель Первой мировой войны по строгому месту происхождения Щегловка также даёт Егора Михайловича, Ефима Козьмича и Петра Степановича Пуниных; проверить их военные карточки отдельно, связь с Владимиром не найдена. Прямых именных записей брата Василия и сестры Шуры в новых источниках не выявлено: метрики заканчиваются 1913 годом, это более раннее поколение. Основная цель остаётся: именная строка Владимира около 1933 г. р. с обоими родителями, братом и сестрой в книгах 1940–1942 и актах ЗАГС; сначала доказать географию.\n\nИстория до v40: v28: Н28-5: поиск по имени Нионила и возможным полным именам братьев и сестры в индексируемой выдаче не позволил установить состав семьи. Новых отождествлений нет.\n\nДо v28: По словам Анны, у её отца Владимира была сестра Шура. «Шура» — семейное имя; вероятная полная форма Александра, но она не установлена. Фамилия, отчество, даты и полнородность не установлены. Анна Владимировна Пунина, сообщение Артёму от 31.12.2026 (С27-1). Уточнить полное имя, фамилию в девичестве и браке, населённый пункт; искать совместно с братьями."
     },
     "sister_kostya": {
       "status": "Рождение и родители подтверждены метрикой",
@@ -4690,6 +5191,26 @@ window.FAMILY_DATA = {
     "alexandra_karp_lukasevich": {
       "status": "Имя и участие в крещении документированы; сестринство — гипотеза",
       "note": "Н32-1 · Повторное чтение оригинала ДАМО, ф. 484, оп. 1, д. 1581, л. 78 (номер листа справа), запись № 190: восприемники — кременчугский мещанин Николай Арсентиев Поспеев (современное отчество Арсентьевич; вариант Арсентиевич) и крестьянка Люблинской губернии, Грубешовского уезда Александра Карпова Лукасевич. Отчество Александры совпадает с отчеством матери ребёнка, Анны Карповны. Это основание для проверки возможного сестринства, но не для установления девичьей фамилии Анны или её места рождения. 1916 и 1919 подтверждают того же крёстного отца.\n\nН32-3 · Archiwum Państwowe w Zamościu, 88/673/0/-/11, православный Николаевский приход Грубешова, 1885, стр. 39, запись № 76 (кадр 43; алфавитный указатель, стр. 65, строка 66, кадр 69). Семён Лукасевич, рождён 5 сентября 1885 года (как записано), акт 9 сентября. Отец — Иван Михайлович Лукасевич, крестьянин-земледелец, житель села Бородица (Bohorodyca); мать — Анна Осиповна, её девичья фамилия предварительно читается Демчук. Никакого указания на Карпа и Александру Карповну в этой записи нет. Это документальное присутствие фамилии Лукасевич в конкретном приходе и селе того же уезда; Семён и его родители не внесены в дерево как родственники. Далее проверять семью по Бородице и братьев/сестёр Ивана, браки и рождения детей с отцом Карпом.\n\nН32-4 · Проверены алфавитные разделы о рождениях на букву Л Николаевского прихода (88/673/0): 1883, ед. 9, кадр 92; 1884, ед. 10a, кадр 52; 1885, ед. 11, кадр 69 — акт № 76; 1886, ед. 12, кадр 63; 1887, ед. 13, кадры 86–87; 1889, ед. 15, кадры 80–81; 1890, ед. 16, кадры 128–129. Имена Анна или Александра Лукасевич в просмотренных разделах не установлены. 1888, ед. 14: страницы алфавита обрезаны/утрачены, после К начинается М, поэтому отрицательный результат по букве Л невозможен; требуется просмотр записей, или оригинал многолетней книги 88/673/0/-/7. Успенский приход 88/674/0: ед. 5, кадры 5, 30 — индексы 1886, 1887; ед. 6, кадр 11 — 1888. В названных индексах нужной фамилии нет. Каталожные годы ед. 5–6 не совпадают с отображёнными годами на листах; проверены именно заголовки рукописи. В Geneteka поиск Łukasiewicz/Łukasewicz, Aleksandra и Karp (Люблинское, рождения 1860–1900), а также Sznur (Литва, рождения/браки 1860–1913) прямых совпадений не дал; охват индексов неполный.\n\nН32-7 · Независимая научная статья о генеалогии семьи Ziń в Грубешове (Teka 2023, с. 545–546) приводит Мокрину Łukasiewicz (1833, Bohorodyca), указывает родителей Maciej Łukasiewicz и Helena Demczuk, а также акт венчания Мокрины 1852 № 4. Это отдельный местный носитель фамилии и дополнительный указатель на архивные записи Бородицы; не доказано родство ни с Иваном Михайловичем, ни с Анной или Александрой Карповной. Польское написание Łukasiewicz является поисковым вариантом для этой ветки.\n\nВозможная сестра Анны Карповны. В метрической записи № 190 за 1914 год мать Валентина — Анна Карпова, восприемница — Александра Карпова Лукасевич. Совпадение отчества и участие в крещении дают рабочую гипотезу, но не подтверждают общих родителей. Девичья фамилия Анны неизвестна. (Н32-1)"
+    },
+    "alexey_gavrilovich_kleymenov": {
+      "status": "Адрес документирован; родство не определено",
+      "note": "Н35-1. №7022: Алексей Гаврилович Клейменов, 1924, Садовая 27. Новая именная находка. Отчество отличается от Ильич; присоединение к Андрею в дереве означает только общий адрес, не отцовство и не степень родства. Гавриил как отец не установлен отдельной записью."
+    },
+    "olga_adrianovna_gerasimenko": {
+      "status": "Документированное рождение; сестра Зои с высокой уверенностью",
+      "note": "Н37-3. Ольга, женская запись №171, ДАМО ф.484, оп.1, д.1636, ч.I, л.65 об.–66, кадр 071. Рождена 11.07.1914 ст. ст. (24.07.1914 н. ст.), крещена 29.07.1914 ст. ст. (11.08.1914 н. ст.) в Александро-Невской церкви Николаева. Родители: тот же крестьянин Бужанки Адриан Викторов Герасименко (в скобках вариант фамилии, читается Герменко), законная жена Пелагия Адрианова. Полное совпадение с брачной парой 1911 по имени, отчеству, фамилии и приписке отца, а также имени и отчеству матери. Ольга — документированная дочь этой пары и с высокой уверенностью сестра Зои. Связь с отцом в дереве обозначена как требующая сверки имени Александр/Адриан; отдельного отца-дубля не создаём. Родство с матерью отражено на основе совокупности записей.\n\nН37-1. Брачный алфавит Николаева 1910–1914, кадр 33, Семёновская церковь, 1911, №11, 11.02; оригинал ДАМО ф.484, оп.1, д.1554, ч.II, кадр 091, запись №11, Симеоно-Агрипинская церковь. 11.02.1911 ст. ст. (24.02.1911 н. ст.) венчаны православные, первым браком: крестьянин с. Бужанки Лысянской волости Звенигородского уезда Киевской губ. Адриан Викторов Герасименко (Герман), 24 года; крестьянка-девица деревни Похвальной Малоархангельского уезда Орловской губ. Пелагия Адрианова, 16 лет, фамилия читается предварительно Кентюкова (проверить Кентукова/Кенчукова по ещё одному источнику). Возраст предполагает 1886–1887 год рождения жениха и 1894–1895 год невесты, не точные даты. Поручитель по жениху — мещанин г. Алешек Таврической губернии Николай Михайлов Крючковский.\n\nН37-2. Перечитан оригинал рождения Зои №18, ДАМО 484-1-1634, кадр 008. Отец действительно назван Александр Викторов Герасименко, но отчество матери написано Адрианова, не Андреева: исправлено на Пелагия Адриановна. Крёстный Зои — тот же алешковский мещанин Николай Михайлов Крючковский, что поручитель жениха в браке №11. Крёстная — крестьянка Надежда Леонтиева Ермакова из деревни Похвальной Александровской волости Малоархангельского уезда Орловской губ., той же деревни, к которой приписана невеста. Совпали имя и отчество матери, фамилия и отчество отца, точная приписка отца, поручитель/крёстный и приписка невесты/крёстной; совокупность даёт высокую уверенность, что найден брак родителей Зои. Однако имя отца Александр в метрике Зои и Адриан в браке различается. Не считать это доказанной опиской или вторым именем. Основное имя отца в карточке оставлено по метрике Зои до дополнительной сверки. Девичья фамилия матери и годы рождения сохранены как результаты сопоставления в исследовании, точное написание девичьей фамилии требует проверки."
+    },
+    "neonila_spiridonovna_tolchenova": {
+      "status": "Опубликованный указатель · родство не установлено",
+      "note": "Н43-1. Повторно просмотрены строки опубликованного поимённого указателя: ф.249 оп.1 д.64/0021, 02.02.1913 ст. ст., Неонила Спиридонова Толченова(?) — восприемница Стефана Носова; фамилия прочитана с сомнением. Д.64/0025: Неонила Спиридонова Толченова, восприемница, предположительно 1913 г.; в этой же правой половине разворота следующей/предыдущей строкой указан восприемник Алексей Пунин, отчество утрачено. Это новая непосредственная зацепка между именем Неонилы и фамилией Пунин, но левая половина записей о рождении отсутствует. Нельзя установить, что они крестили одного ребёнка, невозможно приписать им родство или брак. В старой форме записи Спиридонова — отчество (современная форма Спиридоновна), Толченова — фамилия; «Толченовна» не соответствует чтению таблицы. Имя семейной матери Владимира известно как Нионила, имя в указателе — Неонила. В рабочей карточке орфография имени нормализована до Неонила; семейная форма сохранена здесь. Отчество, девичья или брачная фамилия и тождество двух женщин документально не установлены. Отчество и фамилию в основную карточку не внесены.\n\nН43-2. Дореволюционное церковное правило по указам Синода 23.05.1836 и 27.08.1837: минимальный возраст восприемника 15 лет, восприемницы 13 лет (практическое руководство Хойнацкого 1873; Православная богословская энциклопедия, статья «Качества и обязанности восприемников»). Если чтение записи и исполнение правила верны, Неонила из записи 02.02.1913 ст. ст. появилась на свет не позднее начала 1900 г. Это косвенная возрастная оценка, не акт её рождения. В 1933 ей было бы не менее примерно 33 лет. Василий 03.01.1910 ст. ст. (16.01.1910 н. ст.) младше её минимум примерно на 10 лет; Василий 28.12.1911 ст. ст. (10.01.1912 н. ст.) минимум примерно на 12; у мужчин 1916–1917 разница минимум около 16–17 лет. Брак с более молодой по году рождения стороной и рождение детей в 1930-е возможны, но возраст не доказывает тождество; стоит проверить и более старшее поколение отдельно. Указатель 1908–1913 также содержит взрослого Василия Иванова Пунина — отца Иулиании (д.62/0270, 17.12.1911), мать …ия Егорова; это не Василий Иванович 1916/1917 и не родившиеся 1910/1911. Не добавлять нового кандидата без семейной связи. По выборке фамилии Пунин в данном указателе не найдено строки о смерти младенцев Василия 1910 и 1911; указатель неполон и отсутствие строки не доказывает выживание.\n\nН43-3. После поиска Никона Павлова Толченова по всем строкам указателя (8 уверенных упоминаний 1908–1910), найдены новые конкретные контакты. Ф.249 оп.1 д.62/0047: 30.01.1908 первым браком венчался Евсей Космин Пунин (18), невеста Новикова … Васильева, Никон Павлов Толченов — поручитель жениха. Д.62/0095: 26.06.1909 Тимофей Герасимов Артюхов(?) и Пелагея(?) Яковлева Толченова(?), поручители невесты Косма Петров Пунин и Никон Павлов Толченов. Д.62/0130: Дарья Новикова, род.18.03.1910, крещ.19.03; отец Иван Никифоров Новиков, мать Анна с неясным отчеством, восприемники Никон Павлов Толченов и Наталья Сергеева Пунина. Даты старого стиля. Это в дополнение к контактам Н41-1. Имя и отчество Никона совпадают с форумной ветвью Никона Павловича Толчанова из хутора Толчаново недалеко от Щегловки; тождество требует оригинала. В 1908–1913 не найдена бесспорная родительская запись, где Спиридон указан с фамилией Толченов; варианты Лукьянчиков/Толченов у Евфимия Спиридонова (д.64/0005) не доказывают отцовство. Сохранять варианты фамилии Толченов/Толчанов/Толченков для сверки, не выдавать связь за кровное родство.\n\nН43-5. Решение по отображению: оставить в публичном дереве и каталоге «Люди» единственную карточку отца Владимира — Василий Пунин (slot_vlad_m), и единственную карточку матери — Неонила (slot_vlad_f). Брата Владимира Василия сохранить, поскольку это отдельный человек. Шесть карточек-ориентиров по прадеду, кандидатка по Неониле и две уже ранее отведённые архивные супруги помечены как материалы только исследования, без удаления записей, документов и связей из исходных данных. Главный кандидат 1910 и Неонила Спиридоновна Толченова выделены в исследовательской таблице, а не механически слиты с семейными карточками. Даты, отчества, девичья фамилия и биография основных лиц не заполнены непроверенными сведениями. Перед дальнейшим отождествлением необходим акт брака или рождения Владимира и/или хозяйственная книга, где указаны родители и дети. Предложение поиска: имя Неонила, Нионила, Неанила или Неонилия; фамилии Пунина/Толченова/Толчанова, включая более старшее поколение по списку военнообязанных 1920. Запросы не отправлены.\n\nИстория до v43: Н42-3. В новом официальном каталоге подтверждены метрические дела ф.249 оп.1 д.62 (418 листов, крайние даты 1908–1913, заголовок более узкий) и д.64 (23 листа; описание включает начало 1913 года; крайние даты по каталогу шире, 1902–1913). Д.62: кнопка чтения ведёт к форме входа; в д.64 также есть кнопка чтения. Не получены изображения рукописных строк, не куплен доступ. Д.64 небольшой и приоритетный: сверить 0021 и 0025 с Натальей Спиридоновой, не отождествлять до проверки. Д.62: 0121 и 0320 (родители Василия и Анастасии), 0053 (брак Константина), 0030 и 0231 (крёстные), 0153 (Спиридон), 0272 (другой Василий), 0274 (Федина). Номера кадров из вторичного указателя, не гарантированно номера листов. Сохранены снимки каталожных карточек, не оригиналов метрических страниц.\n\nН42-7. ВГД, сообщение от 29.03.2024: исследовательница yana1987 одновременно называет предков Пуниных из Щегловки и прапрадеда Никона Павловича Толчанова с хутора Толчаново. Модератор указывает, что хутор находился примерно в 4 км от Щегловки, по документам известен с начала XX века. Тот же публичный автор искал семью Климентия Афанасьевича Пунина из Тростянки, но точная связь с Никоном по двум сообщениям не вытекает. Алфавитный индекс подготовительных материалов Книги памяти Брянской области (Открытый список) содержит Никона Павловича Толчанова 1873 года рождения; персональная карточка не открылась, тождество с человеком из форума не подтверждено. Никон и его предполагаемые родные не вносятся в семейное древо. Проверять варианты Толчанов, Толченов, Толченков и Толчёнов в оригиналах; совпадение фамилии не доказывает родства.\n\nИстория до v42: Н41-1. Щегловка, Казанская церковь с. Девичье, ГАБО ф.249 оп.1 д.62. Кадр 0030: 14.07.1908 (крещение 15.07) Марина, дочь Феодора Дмитриева Пунина и Агриппины Евсеевой; восприемница Наталья Спиридонова Толченова. На том же кадре 14.07.1908 (крещение 17.07) Илья, сын Егора Сергеева Толченова и Анастасии Николаевой; восприемник Андрей Алексеев Пунин. Кадр 0121: 03.01.1910 (крещение в тот же день) Василий Пунин; восприемница Анастасия Николаева Толченова, в примечании исследователя отождествлена с женой Егора Сергеева (кадр 0030). Восприемник Иван Александров Морозов(?) — фамилию сверить. На этом кадре Наталья Спиридонова Толченова относится к другому младенцу от 02.01, не к Василию Пунину. Кадр 0231: 08.02.1911 Феодора, дочь Андрея Алексеева Пунина и Ольги Сергеевой Пуниной; восприемники Егор Сергеев Толченов и Наталья Спиридонова Толченова. Даты по старому стилю. Четыре записи доказывают по указателю повторяемую связь семей через восприемничество, не кровное родство. Важный аргумент в пользу совместной проверки Неонилы и Василия 1910, но их брак, дети и тождество родственникам Владимира не подтверждены.\n\nН41-3. Наталья Спиридонова Толченова многократно записана восприемницей в 1908–1912 (в том числе д.62 кадры 0030, 0231, 0316 — имя в последнем прочитано предварительно). Д.62 кадр 0153, 26.10.1910: при рождении Анастасии Носовой — отец Феодор Агеев Носов, мать Феодосия Егорова, восприемница Наталья Спиридонова Толченова и восприемник Спиридон Егоров (фамилия спорная, не установлен как Толченов). Д.64 кадр 0021, февраль 1913: Неонила Спиридонова Толченова (фамилия с сомнением) — восприемница Стефана, отец Стефан(?) Агеев Носов, мать Феодосия Егорова. Совпадает мать и отчество записанного отца, но различаются имена отца и восприемницы; это не основание объявлять Неонилу с Натальей сёстрами или одним лицом. Вторая запись Неонилы (д.64/0025) также требует сверки. Отца Спиридона Толченова надёжно выявить не удалось. В строке 0036 за 1908 г. и 0316 за 1912 г. имеются неоднозначно прочитанные имена родителей детей Пуниных — их не отождествлять с Андреем Алексеевичем и Ольгой Сергеевной до сверки.\n\nН41-5. Ревизия 1850, ГАБО ф.121 оп.2 д.39 кадры 1166–1168, семья 8: Егор Антонов Толченов (отчество также допускает чтение Анфонов/Андронов), 40 лет в 1834, умер 1839; сын Андрей Егоров 35, брат Андрея Илья 31, брат Павел с 1849 в рекрутах; у Андрея сыновья Сергей (7) и Василий (3). Ревизия 1858, ф.121 оп.2 д.60 кадры 1776–1777: Андрей Егоров, фамилия Толченков(?) в индексе, 42, жена Мария Семёнова 34, дети Сергей 14, Василий 10, Меркул 6, Кондрат полугода и Елена 8; брат Илья с женой Устиньей Яковлевой. Номер семьи проверять по оригиналу (примечание индекса 1850 отсылает к №8, при поиске в таблице 1858 получена №7). Указатель метрик 1854 ссылается на д.61/0128 для Андрея Егорова Толчёнова и Марии Семёновой; оригинал запросить. Сергей Андреев, около 1843–1844, возможный отец Егора Сергеевича из записей 1908–1911, но связывающего документа нет. Это отдельная историческая семья, не установленные предки Неонилы. Другая семья Якова Матвеева Толченова (1850 №7) и спорные варианты Толкачев/Толченев не объединены.\n\nИстория до v41: Н40-1. В поимённом указателе жителей Щегловки (Казанская церковь с. Девичье) за 1908–1913 гг. дважды упоминается Неонила Спиридонова Толченова: ГАБО ф.249 оп.1 д.64 кадр 0021 — восприемница при крещении 02.02.1913 ст. ст. ребёнка, родившегося 01.02; фамилия прочитана неуверенно; кадр 0025 — восприемница, предположительно 1913 (дата и левая часть записи утрачены, фамилия в индексе без знака сомнения). Спиридонова — форма отчества Спиридоновна. Не дата её рождения. В том же приходе Наталия Спиридонова Толченова упоминается несколько раз в 1908–1912 гг. (например, д.62 кадры 0018, 0030, 0121, 0308); возможно родство или ошибка чтения, но их нельзя отождествлять. Возраст Неонилы не назван. Её фамилия при рождении и брак не установлены. Редкое имя и географический ориентир совпали, однако нет записи о супруге Василии или сыне Владимире; это отдельная кандидатка, а не подтверждённое полное имя прабабушки. Открытый поиск полного имени и вариантов написания фамилии не дал независимого документа."
+    },
+    "vasiliy_punin_1910_met": {
+      "status": "Опубликованный указатель · родство не установлено",
+      "note": "Н43-2. Дореволюционное церковное правило по указам Синода 23.05.1836 и 27.08.1837: минимальный возраст восприемника 15 лет, восприемницы 13 лет (практическое руководство Хойнацкого 1873; Православная богословская энциклопедия, статья «Качества и обязанности восприемников»). Если чтение записи и исполнение правила верны, Неонила из записи 02.02.1913 ст. ст. появилась на свет не позднее начала 1900 г. Это косвенная возрастная оценка, не акт её рождения. В 1933 ей было бы не менее примерно 33 лет. Василий 03.01.1910 ст. ст. (16.01.1910 н. ст.) младше её минимум примерно на 10 лет; Василий 28.12.1911 ст. ст. (10.01.1912 н. ст.) минимум примерно на 12; у мужчин 1916–1917 разница минимум около 16–17 лет. Брак с более молодой по году рождения стороной и рождение детей в 1930-е возможны, но возраст не доказывает тождество; стоит проверить и более старшее поколение отдельно. Указатель 1908–1913 также содержит взрослого Василия Иванова Пунина — отца Иулиании (д.62/0270, 17.12.1911), мать …ия Егорова; это не Василий Иванович 1916/1917 и не родившиеся 1910/1911. Не добавлять нового кандидата без семейной связи. По выборке фамилии Пунин в данном указателе не найдено строки о смерти младенцев Василия 1910 и 1911; указатель неполон и отсутствие строки не доказывает выживание.\n\nН43-4. Сопоставлено шесть отдельных ориентиров по Василию: два метрики, три записи XX в. и один форумный человек без года. Главный рабочий кандидат: рождение 03.01.1910 ст. ст. в Щегловке (23 года при предполагаемом рождении Владимира в 1933; восприемница Анастасия Николаева Толченова). Связь с Неонилой не прямая; имя отца закрыто корешком, кандидат Иван Васильевич и Анна(?) Ивановна по д.62/0320 ещё не доказаны. Второй Василий 28.12.1911 ст. ст. (21 год) с матерью Евфросинией Петровой — подходящий по возрасту, но нет указанного отца и крёстных, нет контакта Толченовых в его записи. Василий Савельевич 1910 — уроженец Щегловки, в военном оригинале названа жена Мария Андреевна Костюченко (Смоленск); это серьёзное несовпадение с семейным именем матери Владимира, но более ранний брак не исключён. Не отождествлять его с Василием 03.01.1910: отчество отца в метрике Васильев, собственное имя отца должно быть Савелий только для Савельевича. Василий Афанасьевич 1916, Тростянка — известная жена Евдокия Васильевна, около 16–17 лет в 1933. Василий Иванович 1916/1917 — мать Екатерина Васильевна, семья спецпоселенцев (1931, Свердловская обл.), около 15–17 лет в 1933. Форумный брат Климентия Афанасьевича не имеет даты и отчества; возможное, но не установленное тождество с Василием Афанасьевичем. Не объединять и не исключать окончательно без первичного акта. Ни в одном из источников нет одновременно имени Неонилы и Владимира как жены/сына этого Василия. Поиск вариантов имени Неонилы и сочетаний с Василием/Владимиром по открытой индексируемой выдаче не выявил уникальной прямой записи.\n\nН43-5. Решение по отображению: оставить в публичном дереве и каталоге «Люди» единственную карточку отца Владимира — Василий Пунин (slot_vlad_m), и единственную карточку матери — Неонила (slot_vlad_f). Брата Владимира Василия сохранить, поскольку это отдельный человек. Шесть карточек-ориентиров по прадеду, кандидатка по Неониле и две уже ранее отведённые архивные супруги помечены как материалы только исследования, без удаления записей, документов и связей из исходных данных. Главный кандидат 1910 и Неонила Спиридоновна Толченова выделены в исследовательской таблице, а не механически слиты с семейными карточками. Даты, отчества, девичья фамилия и биография основных лиц не заполнены непроверенными сведениями. Перед дальнейшим отождествлением необходим акт брака или рождения Владимира и/или хозяйственная книга, где указаны родители и дети. Предложение поиска: имя Неонила, Нионила, Неанила или Неонилия; фамилии Пунина/Толченова/Толчанова, включая более старшее поколение по списку военнообязанных 1920. Запросы не отправлены.\n\nИстория до v43: Н42-1. В ГАБО найдено именное надзорное дело Севского уезда, Р-1617 оп.1 д.360, 1923–1924, 8 листов. В заголовке фигурирует Иван Васильевич Пунин. ФИО и уезд совпадают с кандидатом в отцы Василия 1910 года из v41 (метрика Анастасии 1912, д.62/0320). В каталоге нет возраста, места жительства и семейного состава. Связь с деревней Щегловка и тождество не доказаны, полный текст дела не просмотрен; заголовок надзорного производства не доказывает виновность. Никаких выводов о биографии кандидата и фактах обвинения на семейную карточку не переносить. Заказать в архиве генеалогическую выписку из дела: возраст, место жительства, профессия, имена членов семьи, если присутствуют. Другое однофамильное дело Р-1617/1/723 (Шешуевский сельсовет) без имени не идентифицировано и исключено из приоритетов.\n\nН42-2. Официальный каталог ГАБО: Р-54 оп.1 д.152 «Списки военнообязанных Литовенской волости», 1920, 120 листов; есть заказ копии, электронное чтение не предложено. Отдельно найдена публикация от 29.12.2026: 1224 мужчины, 1879–1903 годов рождения, населённые пункты включают Щегловку, Печки, Девичье. Полная таблица за платным доступом; совпадение публикации с конкретной архивной единицей хранения не проверено. Списки потенциально содержат Ивана Васильевича, Егора Сергеевича и других Пуниных, Толченовых/Толчановых, но ни одна именная строка пока не просмотрена. Василий 1910 не входит в объявленный возрастной интервал. Проверить поколение родителей, не выдавать существование списка за найденные имена.\n\nН42-3. В новом официальном каталоге подтверждены метрические дела ф.249 оп.1 д.62 (418 листов, крайние даты 1908–1913, заголовок более узкий) и д.64 (23 листа; описание включает начало 1913 года; крайние даты по каталогу шире, 1902–1913). Д.62: кнопка чтения ведёт к форме входа; в д.64 также есть кнопка чтения. Не получены изображения рукописных строк, не куплен доступ. Д.64 небольшой и приоритетный: сверить 0021 и 0025 с Натальей Спиридоновой, не отождествлять до проверки. Д.62: 0121 и 0320 (родители Василия и Анастасии), 0053 (брак Константина), 0030 и 0231 (крёстные), 0153 (Спиридон), 0272 (другой Василий), 0274 (Федина). Номера кадров из вторичного указателя, не гарантированно номера листов. Сохранены снимки каталожных карточек, не оригиналов метрических страниц.\n\nИстория до v42: Н41-1. Щегловка, Казанская церковь с. Девичье, ГАБО ф.249 оп.1 д.62. Кадр 0030: 14.07.1908 (крещение 15.07) Марина, дочь Феодора Дмитриева Пунина и Агриппины Евсеевой; восприемница Наталья Спиридонова Толченова. На том же кадре 14.07.1908 (крещение 17.07) Илья, сын Егора Сергеева Толченова и Анастасии Николаевой; восприемник Андрей Алексеев Пунин. Кадр 0121: 03.01.1910 (крещение в тот же день) Василий Пунин; восприемница Анастасия Николаева Толченова, в примечании исследователя отождествлена с женой Егора Сергеева (кадр 0030). Восприемник Иван Александров Морозов(?) — фамилию сверить. На этом кадре Наталья Спиридонова Толченова относится к другому младенцу от 02.01, не к Василию Пунину. Кадр 0231: 08.02.1911 Феодора, дочь Андрея Алексеева Пунина и Ольги Сергеевой Пуниной; восприемники Егор Сергеев Толченов и Наталья Спиридонова Толченова. Даты по старому стилю. Четыре записи доказывают по указателю повторяемую связь семей через восприемничество, не кровное родство. Важный аргумент в пользу совместной проверки Неонилы и Василия 1910, но их брак, дети и тождество родственникам Владимира не подтверждены.\n\nН41-2. ГАБО ф.249 оп.1 д.62 кадр 0121: Василий, 03.01.1910 ст. ст. (16.01 н. ст.), отец Пунин с отчеством Васильевич, мать с отчеством Ивановна и окончанием имени «…на». На кадре 0320 25.12.1912 ст. ст. (07.01.1913 н. ст.) Анастасия Пунина, отец Иван Васильев Пунин, мать Анна(?) Иванова Пунина (имя частично в сгибе). Совпадают село, отцовское и материнское отчества и возможное окончание имени. Иван Васильев и Анна(?) Иванова — конкретные кандидаты в родители Василия 1910, но имя отца в записи 0121 не прочитано, тождество не доказано. Иван Васильев также упомянут как отец умершей Елизаветы Ивановой (кадр 0100, 16.01.1909). Альтернатива: Константин Васильев Пунин, 19 лет, вступил в первый брак 02.06.1908 (кадр 0053); имя жены пока не установлено. Никита Васильев Пунин (кадр 0177, 05.11.1910 первый брак с Домникой Яковлевой) с известной датой первого брака и отчеством супруги не согласуется с записью рождения законного ребёнка в январе 1910. Отчество Василия не изменено и новые родители не внесены в древо. Василий Иванович 1916/1917 из прежнего поиска — отдельный кандидат, не объединять.\n\nИстория до v41: Н40-2. Василий Пунин — родился и крещён 03.01.1910 ст. ст. (16.01.1910 н. ст.), Щегловка. ГАБО ф.249 оп.1 д.62 кадр 0121. Отец — Пунин, имя закрыто корешком, отчество Васильев (Васильевич); мать — законная жена, имя читается только окончанием «…на», отчество Иванова (Ивановна). Таким образом, имя отца и отчество ребёнка не прочитаны. Если предполагаемый год рождения Владимира 1933 верен, этому Василию было около 23 лет; возраст подходит для проверки, не доказывает тождество. Отчество отца не совпадает с предполагаемым именем отца Василия Савельевича; не объединять записи без проверки оригинала."
+    },
+    "vasiliy_punin_1911_met": {
+      "status": "Опубликованный указатель · родство не установлено",
+      "note": "Н43-2. Дореволюционное церковное правило по указам Синода 23.05.1836 и 27.08.1837: минимальный возраст восприемника 15 лет, восприемницы 13 лет (практическое руководство Хойнацкого 1873; Православная богословская энциклопедия, статья «Качества и обязанности восприемников»). Если чтение записи и исполнение правила верны, Неонила из записи 02.02.1913 ст. ст. появилась на свет не позднее начала 1900 г. Это косвенная возрастная оценка, не акт её рождения. В 1933 ей было бы не менее примерно 33 лет. Василий 03.01.1910 ст. ст. (16.01.1910 н. ст.) младше её минимум примерно на 10 лет; Василий 28.12.1911 ст. ст. (10.01.1912 н. ст.) минимум примерно на 12; у мужчин 1916–1917 разница минимум около 16–17 лет. Брак с более молодой по году рождения стороной и рождение детей в 1930-е возможны, но возраст не доказывает тождество; стоит проверить и более старшее поколение отдельно. Указатель 1908–1913 также содержит взрослого Василия Иванова Пунина — отца Иулиании (д.62/0270, 17.12.1911), мать …ия Егорова; это не Василий Иванович 1916/1917 и не родившиеся 1910/1911. Не добавлять нового кандидата без семейной связи. По выборке фамилии Пунин в данном указателе не найдено строки о смерти младенцев Василия 1910 и 1911; указатель неполон и отсутствие строки не доказывает выживание.\n\nН43-4. Сопоставлено шесть отдельных ориентиров по Василию: два метрики, три записи XX в. и один форумный человек без года. Главный рабочий кандидат: рождение 03.01.1910 ст. ст. в Щегловке (23 года при предполагаемом рождении Владимира в 1933; восприемница Анастасия Николаева Толченова). Связь с Неонилой не прямая; имя отца закрыто корешком, кандидат Иван Васильевич и Анна(?) Ивановна по д.62/0320 ещё не доказаны. Второй Василий 28.12.1911 ст. ст. (21 год) с матерью Евфросинией Петровой — подходящий по возрасту, но нет указанного отца и крёстных, нет контакта Толченовых в его записи. Василий Савельевич 1910 — уроженец Щегловки, в военном оригинале названа жена Мария Андреевна Костюченко (Смоленск); это серьёзное несовпадение с семейным именем матери Владимира, но более ранний брак не исключён. Не отождествлять его с Василием 03.01.1910: отчество отца в метрике Васильев, собственное имя отца должно быть Савелий только для Савельевича. Василий Афанасьевич 1916, Тростянка — известная жена Евдокия Васильевна, около 16–17 лет в 1933. Василий Иванович 1916/1917 — мать Екатерина Васильевна, семья спецпоселенцев (1931, Свердловская обл.), около 15–17 лет в 1933. Форумный брат Климентия Афанасьевича не имеет даты и отчества; возможное, но не установленное тождество с Василием Афанасьевичем. Не объединять и не исключать окончательно без первичного акта. Ни в одном из источников нет одновременно имени Неонилы и Владимира как жены/сына этого Василия. Поиск вариантов имени Неонилы и сочетаний с Василием/Владимиром по открытой индексируемой выдаче не выявил уникальной прямой записи.\n\nН43-5. Решение по отображению: оставить в публичном дереве и каталоге «Люди» единственную карточку отца Владимира — Василий Пунин (slot_vlad_m), и единственную карточку матери — Неонила (slot_vlad_f). Брата Владимира Василия сохранить, поскольку это отдельный человек. Шесть карточек-ориентиров по прадеду, кандидатка по Неониле и две уже ранее отведённые архивные супруги помечены как материалы только исследования, без удаления записей, документов и связей из исходных данных. Главный кандидат 1910 и Неонила Спиридоновна Толченова выделены в исследовательской таблице, а не механически слиты с семейными карточками. Даты, отчества, девичья фамилия и биография основных лиц не заполнены непроверенными сведениями. Перед дальнейшим отождествлением необходим акт брака или рождения Владимира и/или хозяйственная книга, где указаны родители и дети. Предложение поиска: имя Неонила, Нионила, Неанила или Неонилия; фамилии Пунина/Толченова/Толчанова, включая более старшее поколение по списку военнообязанных 1920. Запросы не отправлены.\n\nИстория до v43: Н40-3. Василий Пунин — родился 28.12.1911, крещён 29.12.1911 ст. ст. (10 и 11.01.1912 н. ст.), Щегловка. ГАБО ф.249 оп.1 д.62 кадр 0272. Мать — Евфросиния Петрова Пунина (Евфросиния Петровна); имя отца в опубликованных строках отсутствует, причину прочтения требуется проверить по оригиналу. В д.62 кадре 0237 от 24.03.1911 Евфросиния Петрова Пунина также выступает восприемницей. Если Владимир родился в 1933 г., кандидату было 21 год. Не объединять с другими Василиями и не выводить отчество по косвенным признакам."
     }
   },
   "profileArchive": [
@@ -4855,6 +5376,11 @@ window.FAMILY_DATA = {
     "shura_vlad_sister",
     "sister_kostya",
     "valeriy_shnurov",
-    "alexandra_karp_lukasevich"
+    "alexandra_karp_lukasevich",
+    "alexey_gavrilovich_kleymenov",
+    "olga_adrianovna_gerasimenko",
+    "neonila_spiridonovna_tolchenova",
+    "vasiliy_punin_1910_met",
+    "vasiliy_punin_1911_met"
   ]
 };

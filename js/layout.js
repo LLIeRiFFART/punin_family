@@ -21,8 +21,44 @@
     const xs=nodes.map(n=>n.x);
     return (Math.min(...xs)+Math.max(...xs))/2;
   };
-  const order=['sergey','lyalya','valentin_protopopov','vera_shnurov','georgiy','gala','vlad','vasiliy_vlad_brother','shura_vlad_sister','as','adel','victor','vs','vsh'];
-  const priority=id=>order.includes(id)?order.indexOf(id):order.length;
+  // Четыре линии располагаются слева направо. Супруги на стыке соседних линий.
+  // Сама принадлежность вычисляется по связям, а не по фамилии.
+  const branchOrder=['gala','vlad','victor','adel'];
+  const order=['sergey','lyalya','valentin_protopopov','valeriy_shnurov','vera_shnurov','georgiy','gala','vlad','vasiliy_vlad_brother','shura_vlad_sister','vsh','vs','victor','adel','as','alexander_petrovich'];
+  const upperOrder=['olga_adrianovna_gerasimenko','bazhenov','slot_gala_f','kostya','valentin_shnurov','alexander_shnurov','sister_kostya','slot_vlad_m','slot_vlad_f','slot_victor_m','slot_victor_f','olga','andrei','evdokia_il','antonina_il','alexander_il','petr_kleymenov'];
+  const rank=(ids,id)=>ids.includes(id)?ids.indexOf(id):Infinity;
+  const priority=id=>rank(order,id);
+
+  function branchOwners(nodes,edges,side){
+    if(side)return new Map([...nodes.keys()].map(id=>[id,side]));
+    const roots=branchOrder.filter(id=>nodes.has(id)), owners=new Map(), ancestry=new Map();
+    // Общие потомки двух линий — центральная семья, а не принадлежащие
+    // одной из четырёх боковых веток. Не используем их как мост между ветвями.
+    for(const root of roots){
+      const seen=new Set([root]);
+      for(const id of seen){
+        if(!ancestry.has(id))ancestry.set(id,new Set());
+        ancestry.get(id).add(root);
+        for(const e of edges)if(vertical(e)&&e.a===id)seen.add(e.b);
+      }
+    }
+    const shared=new Set([...ancestry].filter(([,roots])=>roots.size>1).map(([id])=>id));
+    for(const id of shared)for(const e of edges){
+      if(!vertical(e)&&[e.a,e.b].includes(id)&&!roots.includes(other(e,id)))shared.add(other(e,id));
+    }
+    const queue=roots.slice();roots.forEach(id=>owners.set(id,id));
+    for(const id of queue)for(const e of edges){
+      if(![e.a,e.b].includes(id))continue;
+      const n=other(e,id);
+      if(!nodes.has(n)||shared.has(n)||owners.has(n))continue;
+      owners.set(n,owners.get(id));queue.push(n);
+    }
+    shared.forEach(id=>owners.set(id,'center'));
+    // Редкие отдельные записи без генеалогического пути не меняют
+    // координаты известных ветвей.
+    for(const id of nodes.keys())if(!owners.has(id))owners.set(id,'center');
+    return owners;
+  }
 
   // Если нескольким семьям тесно, разводим их симметрично.
   function spaceOut(items,margin){
@@ -76,89 +112,162 @@
     }
     const familiesAt=i=>[...families.values()].filter(g=>g.parents[0].level===i);
     const parentCenter=ps=>ps.length===2?joint(...ps):middle(ps);
-    const base=row(0).sort((a,b)=>priority(a.id)-priority(b.id));
-    base.forEach((n,i)=>n.x=(i-(base.length-1)/2)*step);
+    const owners=branchOwners(nodes,edges,side);
+    const rowFor=(i,id)=>row(i).filter(n=>owners.get(n.id)===id);
+    const localWidth=ns=>ns.reduce((sum,n)=>sum+n.w,0)+Math.max(0,ns.length-1)*gap;
+    const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
 
-    // Предки образуют неделимые пары. Единая длина линии сохраняется
-    // при переходе от общего вида к любой из четырёх ветвей.
-    const upperPitch=2*Math.max(116,...row(-2).map(n=>n.w))+gap+20;
+    // Подготовим исследовательские карточки заранее: в своей ветви для них
+    // тоже резервируется место. Они больше не выталкивают соседние семьи.
+    const groups=new Map();
+    for(const e of hypotheses){
+      if(!nodes.has(e.a))continue;
+      const p=scope.people.find(p=>p.id===e.b);
+      if(!p)continue;
+      if(!groups.has(e.a))groups.set(e.a,{anchor:nodes.get(e.a),entries:[]});
+      groups.get(e.a).entries.push({p,e});
+    }
+    const list=[...groups.values()];
+    const cw=140,ch=dense?112:132,cg=24,rg=64,fg=48;
+    // Если архивный документ подтверждает родителей и ребёнка внутри
+    // гипотетической ветви, показываем их как семью. ? остаётся на
+    // внешней связи, а не на документально подтверждённом родительстве.
+    const candidates=new Map(scope.people.filter(p=>p.candidateFor).map(p=>[p.id,p]));
+    for(const g of list){
+      const direct=new Set(g.entries.map(v=>v.p.id)),used=new Set();
+      for(const entry of g.entries){
+        const children=scope.edges.filter(e=>e.kind==='parent'&&!e.uncertain&&e.a===entry.p.id&&candidates.has(e.b)&&!direct.has(e.b)&&!used.has(e.b));
+        if(children.length!==1)continue;
+        const child=candidates.get(children[0].b);
+        const parents=scope.edges.filter(e=>e.kind==='parent'&&!e.uncertain&&e.b===child.id&&e.a!==entry.p.id&&candidates.has(e.a)&&!direct.has(e.a)&&!used.has(e.a));
+        if(parents.length!==1)continue;
+        const coparent=candidates.get(parents[0].a);
+        entry.family={child,coparent};
+        used.add(child.id);used.add(coparent.id);
+      }
+      if(g.entries.some(v=>v.family)){
+        g.family=true;g.rows=1;
+        g.w=g.entries.reduce((a,v)=>a+(v.family?2*cw+fg:cw),0)+(g.entries.length-1)*cg+38;
+        g.before=g.after=g.w/2;
+        continue;
+      }
+      g.cols=Math.min(g.entries.length,g.entries.length>=10?4:g.entries.length>=5?3:Math.min(3,g.entries.length));
+      g.rows=Math.ceil(g.entries.length/g.cols);
+      g.w=g.cols*cw+(g.cols-1)*cg+38;
+      g.before=g.after=g.w/2;
+    }
+
+    const bandKeys=side?[side]:branchOrder.filter(id=>nodes.has(id));
+    if(!bandKeys.length)bandKeys.push('center');
+    const bands=new Map();
+    let cursor=0;
+    for(const id of bandKeys){
+      const ownedCandidates=list.filter(g=>owners.get(g.anchor.id)===id);
+      for(const g of ownedCandidates)g.height=g.family?2*ch+rg+34:g.rows*ch+(g.rows-1)*rg+34;
+      const columns=[],stackGap=36;
+      const maxHeight=Math.max(0,...ownedCandidates.map(g=>g.height))+48;
+      for(const g of ownedCandidates.slice().sort((a,b)=>b.height-a.height)){
+        let col=columns.find(c=>c.height+stackGap+g.height<=maxHeight);
+        if(!col){col={entries:[],height:0,w:0};columns.push(col);}
+        col.height+=(col.entries.length?stackGap:0)+g.height;col.entries.push(g);
+        col.w=Math.max(...col.entries.map(x=>x.w))+10*(col.entries.length-1);
+        col.before=col.after=col.w/2;
+      }
+      const candidateWidth=columns.reduce((sum,c)=>sum+c.w,0)+Math.max(0,columns.length-1)*45;
+      const w=Math.max(146,candidateWidth,...[...rows.keys()].map(i=>localWidth(rowFor(i,id))));
+      bands.set(id,{start:cursor,end:cursor+w,w,columns,stackGap});
+      cursor+=w+gap;
+    }
+    const coreCenter=(cursor-gap)/2;
+    function pack(items,margin,start=-Infinity,end=Infinity){
+      if(!items.length)return;
+      spaceOut(items,margin);
+      const lo=items[0].x-items[0].before,hi=items.at(-1).x+items.at(-1).after;
+      const shift=clamp(0,start-lo,end-hi);
+      for(const item of items)item.x+=shift;
+    }
+    function baseRow(ns,start,end,align='center'){
+      const sorted=ns.slice().sort((a,b)=>priority(a.id)-priority(b.id));
+      const w=localWidth(sorted);
+      let x=align==='left'?start:align==='right'?end-w:(start+end-w)/2;
+      for(const n of sorted){n.x=x+n.w/2;x+=n.w+gap;}
+    }
+    for(const [id,b] of bands){
+      const align=side?'center':['gala','victor'].includes(id)?'right':'left';
+      baseRow(rowFor(0,id),b.start,b.end,align);
+    }
+    if(!bands.has('center'))baseRow(rowFor(0,'center'),0,2*coreCenter);
+
+    // Пары родителей и супруги — неделимые блоки. Два брака Зои
+    // образуют один блок Баженов — Зоя — Константин.
+    function units(ns,compare){
+      const ids=new Set(ns.map(n=>n.id)),adj=new Map(ns.map(n=>[n.id,new Set()]));
+      function connect(a,b){if(a!==b&&ids.has(a)&&ids.has(b)){adj.get(a).add(b);adj.get(b).add(a);}}
+      for(const e of lateral)if(e.kind==='partner')connect(e.a,e.b);
+      for(const g of families.values())for(const a of g.parents)for(const b of g.parents)connect(a.id,b.id);
+      const done=new Set(),out=[];
+      for(const n of ns){
+        if(done.has(n.id))continue;
+        const component=new Set([n.id]);
+        for(const id of component)for(const next of adj.get(id))component.add(next);
+        component.forEach(id=>done.add(id));
+        const members=[...component].map(id=>nodes.get(id)).sort(compare);
+        const w=localWidth(members),offsets=new Map();
+        let x=-w/2;
+        for(const m of members){offsets.set(m.id,x+m.w/2);x+=m.w+gap;}
+        out.push({members,offsets,before:w/2,after:w/2,x:0});
+      }
+      return out;
+    }
+    const avg=xs=>xs.reduce((s,x)=>s+x,0)/xs.length;
+    const sexRank=n=>({m:0,u:1,f:2})[n.p.sex]??1;
+    const unitRank=u=>Math.min(...u.members.map(n=>rank(upperOrder,n.id)));
+    const memberRank=(a,b)=>rank(upperOrder,a.id)-rank(upperOrder,b.id)||sexRank(a)-sexRank(b);
+    function childTargets(group){
+      const children=[];
+      for(const family of families.values()){
+        const ps=family.parents.filter(n=>group.offsets.has(n.id));
+        if(!ps.length||!family.children.length||family.children[0].level<=ps[0].level)continue;
+        const projected=ps.map(n=>({...n,x:group.offsets.get(n.id)}));
+        children.push(middle(family.children)-parentCenter(projected));
+      }
+      return children;
+    }
+    // В каждом поколении остаются ВСЕ родственники этой линии,
+    // даже без потомков. Родительские блоки ориентируются на своих детей,
+    // а не на край общего ряда.
     for(let i=-1;i>=low;i--){
-      const familyGroups=familiesAt(i);
-      // Общая мать может быть известна у двух детей с разным набором известных родителей.
-      // Для позиционирования используем одну карточку, связи с каждым ребёнком рисуем отдельно.
-      let groups=familyGroups.filter(g=>!familyGroups.some(h=>h.parents.length>g.parents.length&&g.parents.every(n=>h.parents.includes(n)))).map(({parents,children})=>{
-        const pair=parents.slice().sort((a,b)=>({m:0,u:1,f:2})[a.p.sex]-({m:0,u:1,f:2})[b.p.sex]);
-        if(pair.some(n=>n.id==='slot_gala_f'))pair.sort((a,b)=>+(b.id==='slot_gala_f')-+(a.id==='slot_gala_f'));
-        const before=pair.length===1?pair[0].w/2:pair[0].w+gap/2;
-        const after=pair.length===1?before:pair.at(-1).w+gap/2;
-        return {pair,before,after,x:middle(children)};
-      }).sort((a,b)=>a.x-b.x);
-      // Два брака с общим супругом: единая плашка Зои между её мужьями.
-      const sh=groups.filter(g=>g.pair.some(n=>n.id==='slot_gala_f'));
-      if(sh.length===2&&sh.every(g=>g.pair.length===2)){
-        const pair=['bazhenov','slot_gala_f','kostya'].map(id=>nodes.get(id));
-        if(pair.every(Boolean)){
-          const [a,b,c]=pair;
-          const before=b.w/2+gap+a.w,after=b.w/2+gap+c.w;
-          const leftGroup=sh.find(g=>g.pair.includes(a)),rightGroup=sh.find(g=>g.pair.includes(c));
-          const x=(leftGroup.x+(b.w+gap)/2+rightGroup.x-(b.w+gap)/2)/2;
-          groups=groups.filter(g=>!sh.includes(g)).concat({pair,before,after,x,shared:true}).sort((a,b)=>a.x-b.x);
+      for(const [id,b] of [...bands,...(!bands.has('center')?[['center',{start:-Infinity,end:Infinity,w:cursor-gap}]]:[])]){
+        const ns=rowFor(i,id);
+        if(!ns.length)continue;
+        const us=units(ns,i===-1?memberRank:(a,b)=>sexRank(a)-sexRank(b));
+        const desired=new Map();
+        for(const u of us){const targets=childTargets(u);if(targets.length)desired.set(u,avg(targets));}
+        for(const u of us){
+          if(desired.has(u))continue;
+          const relatives=us.filter(v=>desired.has(v)&&u.members.some(a=>v.members.some(b=>
+            lateral.some(e=>['sibling','kin'].includes(e.kind)&&[e.a,e.b].includes(a.id)&&[e.a,e.b].includes(b.id))||
+            above(a).some(p=>above(b).includes(p))
+          )));
+          if(relatives.length)desired.set(u,avg(relatives.map(v=>desired.get(v))));
         }
+        const fallback=Number.isFinite(b.start)?(b.start+b.end)/2:coreCenter;
+        for(const u of us)u.x=desired.get(u)??fallback;
+        us.sort((a,b)=>(i===-1?unitRank(a)-unitRank(b):0)||a.x-b.x);
+        pack(us,gap,b.start,b.end);
+        for(const u of us)for(const n of u.members)n.x=u.x+u.offsets.get(n.id);
       }
-      if(!side&&i===-1&&groups.length===4){
-        const outer=2*upperPitch+step/2;
-        // Центральная пара остаётся ровно над двумя дочерьми.
-        const origin=groups[2].x-step;
-        groups.forEach((g,j)=>g.x=j===3&&g.pair.some(n=>n.id==='slot_victor_m')?g.x:origin+[-outer,-step,step,outer][j]);
-      }
-      if(i===-2&&side){
-        const origin=middle(row(-1));
-        groups.forEach((g,j)=>g.x=origin+(j-(groups.length-1)/2)*upperPitch);
-      }
-      // Братья Константина известны как братья, но общие родители не установлены.
-      // Держим их рядом с его карточкой, не добавляя недоказанное родительство.
-      const kostyaGroup=groups.find(g=>g.pair.some(n=>n.id==='kostya'));
-      if(kostyaGroup){
-        kostyaGroup.brothers=['alexander_shnurov','valentin_shnurov','sister_kostya'].map(id=>nodes.get(id)).filter(n=>n&&n.level===i&&!groups.some(g=>g.pair.includes(n)));
-        kostyaGroup.after+=kostyaGroup.brothers.length*step;
-      }
-      spaceOut(groups,i===-1?32:20);
-      if(i===-3&&!side&&groups.length&&row(-2).length){
-        // Дальний ряд помещается в границы основного, если хватает места.
-        const start=Math.min(...row(-2).map(left)),end=Math.max(...row(-2).map(right));
-        const available=end-start,required=groups.at(-1).offset+groups[0].before+groups.at(-1).after;
-        if(required<=available){
-          let cursor=start;
-          for(const g of groups){g.x=Math.max(cursor+g.before,g.x);cursor=g.x+g.after+20}
-          cursor=end;
-          for(const g of groups.slice().reverse()){g.x=Math.min(cursor-g.after,g.x);cursor=g.x-g.before-20}
-        }
-      }
-      // Ось родителей Андрея совпадает с центром его карточки.
-      // Сдвигаем ряд целиком, чтобы не нарушить интервалы между парами.
-      const centered=groups.find(g=>g.pair.some(n=>n.id==='slot_adel_m_m')&&g.pair.some(n=>n.id==='slot_adel_m_f'));
-      if(centered&&nodes.has('andrei')){
-        const delta=nodes.get('andrei').x-centered.x;
-        groups.forEach(g=>g.x+=delta);
-      }
-      for(const {pair,x,shared} of groups){
-        if(shared){
-          const [a,b,c]=pair;b.x=x;a.x=x-(a.w+b.w)/2-gap;c.x=x+(b.w+c.w)/2+gap;
-          continue;
-        }
-        if(pair.length===1)pair[0].x=x;
-        else if(pair.length===2){
-          pair[0].x=x-(gap+pair[0].w)/2;
-          pair[1].x=x+(gap+pair[1].w)/2;
-        }else pair.forEach((n,j)=>n.x=x+(j-(pair.length-1)/2)*step);
-      }
-      if(kostyaGroup?.brothers.length){
-        let edge=Math.max(...kostyaGroup.pair.map(right));
-        for(const n of kostyaGroup.brothers){n.x=edge+gap+n.w/2;edge=right(n);}
-      }
-      const spare=row(i).filter(n=>!groups.some(g=>g.pair.includes(n)||g.brothers?.includes(n)));
-      const end=Math.max(0,...row(i).map(n=>n.x));
-      spare.forEach((n,j)=>n.x=end+step*(j+1));
+    }
+
+    // Если у пары каждого из супругов известны собственные родители
+    // (или оставлены пустые места), выравниваем каждую из двух осей
+    // отдельно. Это особенно важно для Игната и Евдокии.
+    for(const id of bandKeys){
+      const pair=rowFor(-1,id);
+      if(pair.length!==2||pair.some(n=>above(n).length!==2))continue;
+      const centers=pair.map(n=>parentCenter(above(n)));
+      if(Math.abs(centers[1]-centers[0])<(pair[0].w+pair[1].w)/2+gap)continue;
+      pair.forEach((n,j)=>n.x=centers[j]);
     }
 
     // Потомки одной пары располагаются по обе стороны её оси.
@@ -174,7 +283,7 @@
       }
       const dad=nodes.get('father'),mom=nodes.get('mother'),home=nodes.get('artem');
       if(i===1&&dad&&mom&&home&&above(home).includes(dad)&&above(home).includes(mom)){
-        mom.x=dad.x+step;
+        const x=(dad.x+mom.x)/2;dad.x=x-step/2;mom.x=x+step/2;
       }
       for(let j=0;j<current.length;j++){
         let moved=false;
@@ -189,8 +298,11 @@
       }
       let end=Math.max(0,...current.map(n=>n.x));
       for(const n of current)if(!placed.has(n.id))n.x=(end+=step);
-      current.sort((a,b)=>a.x-b.x);
-      spaceOut(current,gap);
+      const blocks=units(current,(a,b)=>a.x-b.x);
+      for(const block of blocks)block.x=avg(block.members.map(n=>n.x-block.offsets.get(n.id)));
+      blocks.sort((a,b)=>a.x-b.x);
+      pack(blocks,gap);
+      for(const block of blocks)for(const n of block.members)n.x=block.x+block.offsets.get(n.id);
     }
 
     let height=0;
@@ -234,12 +346,29 @@
       line('M'+x+' '+y+'V'+(mid-r)+'Q'+x+' '+mid+' '+(x+s*r)+' '+mid+'H'+(u-s*r)+'Q'+u+' '+mid+' '+u+' '+(mid+r)+'V'+v,type,dash);
     }
     const branches=[];
-    for(const {parents,children} of families.values()){
+    const familyTracks=new Map(),layers=new Map();
+    for(const f of families.values()){
+      const level=f.children[0].level, xs=[parentCenter(f.parents),...f.children.map(n=>n.x)];
+      if(!layers.has(level))layers.set(level,[]);
+      layers.get(level).push({f,start:Math.min(...xs),end:Math.max(...xs)});
+    }
+    for(const [level,items] of layers){
+      const ends=[];
+      for(const item of items.sort((a,b)=>a.start-b.start||a.end-b.end)){
+        let lane=ends.findIndex(end=>end+8<=item.start);
+        if(lane<0){lane=ends.length;ends.push(item.end);}else ends[lane]=item.end;
+        item.lane=lane;
+      }
+      const topY=bounds.get(level).top-height/2-rowGap;
+      for(const item of items)familyTracks.set(item.f,topY+rowGap*(item.lane+1)/(ends.length+1));
+    }
+    for(const family of families.values()){
+      const {parents,children}=family;
       const [a,b]=parents;
       const rel=b&&relation(a,b);
       if(b)bridge(a,b,rel?.kind==='partner'?'partner':'parents',rel?.note||'',false,rel?.marriage);
       const x=parentCenter(parents),y=b?a.y:a.y+a.h/2;
-      const mid=bounds.get(children[0].level).top-height/2-rowGap/2;
+      const mid=familyTracks.get(family);
       const type=parents.some(n=>n.p.empty)?'vacant':'';
       const dash=children.some(n=>up(n).some(e=>e.uncertain));
       const kids=children.slice().sort((a,b)=>a.x-b.x);
@@ -249,25 +378,17 @@
         if(dash)badges.push({x:(x+kids[0].x)/2,y:x===kids[0].x?(y+top(kids[0]))/2:mid,kind:'question',caption:up(kids[0]).find(e=>e.uncertain)?.note||'Родство требует проверки',a:a.id,b:kids[0].id});
         continue;
       }
-      // При разной степени уверенности не превращаем документированные связи других детей в гипотезы.
-      if(dash && kids.some(n=>!up(n).some(e=>e.uncertain))){
-        const l=kids[0],r=kids.at(-1),cx=middle(kids);
-        elbow(x,y,cx,mid,mid-rowGap/4,type,false);
-        line('M'+l.x+' '+mid+'H'+r.x,type,false);
-        for(const n of kids){
-          const doubt=up(n).find(e=>e.uncertain);
-          line('M'+n.x+' '+mid+'V'+top(n),doubt?'hypothesis':type,!!doubt);
-          if(doubt)badges.push({x:n.x,y:(mid+top(n))/2,kind:'question',caption:doubt.note||'Родство требует проверки',a:a.id,b:n.id});
-        }
-        continue;
+      // Развилка имеет один горизонтальный уровень на семью.
+      // Неуверенность принадлежит конкретной связи, а не всем братьям и сёстрам.
+      const allDoubt=kids.every(n=>up(n).some(e=>e.uncertain));
+      const l=Math.min(x,kids[0].x),r=Math.max(x,kids.at(-1).x);
+      line('M'+x+' '+y+'V'+mid,allDoubt?'hypothesis':type,allDoubt);
+      line('M'+l+' '+mid+'H'+r,allDoubt?'hypothesis':type,allDoubt);
+      for(const n of kids){
+        const doubt=up(n).find(e=>e.uncertain);
+        line('M'+n.x+' '+mid+'V'+top(n),doubt?'hypothesis':type,!!doubt);
+        if(doubt)badges.push({x:n.x,y:(mid+top(n))/2,kind:'question',caption:doubt.note||'Родство требует проверки',a:a.id,b:n.id});
       }
-      // Один общий ствол и симметричная развилка вместо отдельных пересекающихся линий.
-      const l=kids[0],r=kids.at(-1),cx=middle(kids);
-      const radius=Math.min(10,rowGap/4,(r.x-l.x)/4);
-      elbow(x,y,cx,mid,mid-rowGap/4,type,dash);
-      line('M'+l.x+' '+top(l)+'V'+(mid+radius)+'Q'+l.x+' '+mid+' '+(l.x+radius)+' '+mid+
-        'H'+(r.x-radius)+'Q'+r.x+' '+mid+' '+r.x+' '+(mid+radius)+'V'+top(r),type,dash);
-      for(const n of kids.slice(1,-1))line('M'+n.x+' '+mid+'V'+top(n),type,dash);
     }
     for(const e of lateral){
       const a=nodes.get(e.a),b=nodes.get(e.b);
@@ -276,56 +397,41 @@
     }
     // Кандидаты не занимают поколения: отдельные группы над основным деревом.
     const coreMinY=Math.min(...all.map(top));
-    const groups=new Map();
-    for(const e of hypotheses){
-      if(!nodes.has(e.a))continue;
-      const p=scope.people.find(p=>p.id===e.b);
-      if(!p)continue;
-      if(!groups.has(e.a))groups.set(e.a,{anchor:nodes.get(e.a),entries:[]});
-      groups.get(e.a).entries.push({p,e});
-    }
-    const list=[...groups.values()].sort((a,b)=>a.anchor.x-b.anchor.x||a.anchor.y-b.anchor.y);
-    const cw=140,ch=dense?112:132,cg=24,rg=64,fg=48;
-    // Если архивный документ подтверждает родителей и ребёнка внутри
-    // гипотетической ветви, показываем их как семью. ? остаётся на
-    // внешней связи, а не на документально подтверждённом родительстве.
-    const candidates=new Map(scope.people.filter(p=>p.candidateFor).map(p=>[p.id,p]));
-    for(const g of list){
-      const direct=new Set(g.entries.map(v=>v.p.id)),used=new Set();
-      for(const entry of g.entries){
-        const children=scope.edges.filter(e=>e.kind==='parent'&&!e.uncertain&&e.a===entry.p.id&&candidates.has(e.b)&&!direct.has(e.b)&&!used.has(e.b));
-        if(children.length!==1)continue;
-        const child=candidates.get(children[0].b);
-        const parents=scope.edges.filter(e=>e.kind==='parent'&&!e.uncertain&&e.b===child.id&&e.a!==entry.p.id&&candidates.has(e.a)&&!direct.has(e.a)&&!used.has(e.a));
-        if(parents.length!==1)continue;
-        const coparent=candidates.get(parents[0].a);
-        entry.family={child,coparent};
-        used.add(child.id);used.add(coparent.id);
+    // Гипотезы над своей линией, с теми же границами и интервалами,
+    // что у основной схемы. Положения не зависят от числа карточек других ветвей.
+    for(const [id,b] of bands){
+      for(const col of b.columns)col.x=avg(col.entries.map(g=>g.anchor.x));
+      const cols=b.columns.slice().sort((a,b)=>a.x-b.x);
+      pack(cols,45,b.start-axis,b.end-axis);
+      let track=0;
+      for(const col of cols){
+        let bottom=coreMinY-94;
+        // Верхний блок имеет свою дорожку левее нижнего, поэтому ни одна
+        // гипотеза не проходит сквозь другую карточку на этой колонке.
+        const stack=col.entries.slice().sort((a,b)=>a.anchor.x-b.anchor.x);
+        stack.forEach((g,j)=>{
+          const start=col.x-col.w/2+10*(stack.length-1-j);
+          g.x=start+g.w/2;g.railBottom=bottom;g.roofTrack=track++;
+          bottom-=g.height+b.stackGap;
+        });
       }
-      if(g.entries.some(v=>v.family)){
-        g.family=true;g.rows=1;
-        g.w=g.entries.reduce((a,v)=>a+(v.family?2*cw+fg:cw),0)+(g.entries.length-1)*cg+38;
-        g.x=g.anchor.x;g.before=g.after=g.w/2;
-        continue;
-      }
-      g.cols=Math.min(g.entries.length,g.entries.length>=10?4:g.entries.length>=5?3:Math.min(3,g.entries.length));
-      g.rows=Math.ceil(g.entries.length/g.cols);
-      g.w=g.cols*cw+(g.cols-1)*cg+38;
-      g.x=g.anchor.x;g.before=g.after=g.w/2;
     }
-    spaceOut(list,45);
-    function roofLink(anchor,targetX,targetY){
+    const remaining=list.filter(g=>!bands.has(owners.get(g.anchor.id))).sort((a,b)=>a.anchor.x-b.anchor.x);
+    remaining.forEach((g,j)=>{g.x=g.anchor.x;g.railBottom=coreMinY-94;g.roofTrack=j;});
+    if(remaining.length)pack(remaining,45);
+    list.sort((a,b)=>a.x-b.x);
+    function roofLink(anchor,targetX,targetY,track=0){
       const sameRow=row(anchor.level);
       const turn=Math.min(...sameRow.map(top))-rowGap/2;
       const upper=all.filter(n=>!n.p.candidateFor&&n.y<anchor.y);
       const choices=[anchor.x,...upper.flatMap(n=>[left(n)-12,right(n)+12])].filter(x=>!upper.some(n=>x>left(n)-8&&x<right(n)+8));
       const lane=choices.sort((x,y)=>Math.abs(x-anchor.x)+.18*Math.abs(x-targetX)-Math.abs(y-anchor.x)-.18*Math.abs(y-targetX))[0]??anchor.x;
-      const roof=coreMinY-28;
+      const roof=coreMinY-22-(track%5)*12;
       line('M'+anchor.x+' '+top(anchor)+'V'+turn+'H'+lane+'V'+roof+'H'+targetX+'V'+targetY,'hypothesis',true);
     }
     for(const g of list){
-      const railX=g.x-g.w/2+9, railBottom=coreMinY-94;
-      roofLink(g.anchor,railX,railBottom);
+      const railX=g.x-g.w/2+9, railBottom=g.railBottom;
+      roofLink(g.anchor,railX,railBottom,g.roofTrack);
       if(g.family){
         let start=railX+34;
         const lowerY=railBottom-34-ch/2;
@@ -364,11 +470,28 @@
       }
     }
     for(const e of associations){
-      const a=nodes.get(e.a),b=nodes.get(e.b);if(!a||!b)continue;
-      const x=a.x,u=b.x,y=a.y<=b.y?a.y+a.h/2:top(a),v=a.y<=b.y?top(b):b.y+b.h/2;
-      const m=(y+v)/2;
-      line('M'+x+' '+y+'V'+m+'H'+u+'V'+v,e.uncertain?'hypothesis':'known-association',true);
-      if(e.uncertain)badges.push({x:(x+u)/2,y:m,kind:'question',caption:e.note,a:e.a,b:e.b});
+      let a=nodes.get(e.a),b=nodes.get(e.b);if(!a||!b)continue;
+      const type=e.uncertain?'hypothesis':'known-association';
+      let badgeX,badgeY;
+      if(Math.abs(a.y-b.y)<1){
+        const y=Math.min(...all.filter(n=>Math.abs(n.y-a.y)<1).map(top))-rowGap/4;
+        line('M'+a.x+' '+top(a)+'V'+y+'H'+b.x+'V'+top(b),type,true);
+        badgeX=(a.x+b.x)/2;badgeY=y;
+      }else{
+        if(a.y>b.y)[a,b]=[b,a];
+        const from=a.y+a.h/2,to=top(b);
+        const buffer=Math.min(rowGap/3,Math.max(0,(to-from)/3));
+        const y=from+buffer,v=to-buffer;
+        // Выбираем вертикальный коридор среди свободных краёв карточек
+        // на всех промежуточных поколениях.
+        const obstacles=all.filter(n=>n!==a&&n!==b&&top(n)<v&&n.y+n.h/2>y);
+        const lanes=[a.x,b.x,...obstacles.flatMap(n=>[left(n)-12,right(n)+12])].filter(x=>
+          !obstacles.some(n=>x>left(n)-7&&x<right(n)+7));
+        const lane=lanes.sort((x,u)=>Math.abs(x-a.x)+Math.abs(x-b.x)-Math.abs(u-a.x)-Math.abs(u-b.x))[0]??a.x;
+        line('M'+a.x+' '+from+'V'+y+'H'+lane+'V'+v+'H'+b.x+'V'+to,type,true);
+        badgeX=lane;badgeY=(y+v)/2;
+      }
+      if(e.uncertain)badges.push({x:badgeX,y:badgeY,kind:'question',caption:e.note,a:e.a,b:e.b});
     }
     const minX=Math.min(...all.map(left)),maxX=Math.max(...all.map(right)),minY=Math.min(...all.map(top)),maxY=Math.max(...all.map(n=>n.y+n.h/2));
     const shiftX=(maxX+minX)/2,shiftY=(maxY+minY)/2;

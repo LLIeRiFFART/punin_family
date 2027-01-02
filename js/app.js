@@ -26,7 +26,7 @@
     menu.hidden=true;viewButton.setAttribute('aria-expanded','false');
   }
   function directoryList(){
-    const list=[...(K.side?K.scope.record:K.family.people)].sort((a,b)=>full(a).localeCompare(full(b),'ru'));
+    const list=[...(K.side?K.scope.record:K.family.people)].filter(p=>!p.researchOnly).sort((a,b)=>full(a).localeCompare(full(b),'ru'));
     directory.innerHTML=list.map(p=>{
       const yearsText=years(p);
       return '<button type="button" class="directory-item'+(p.id===K.focus?' selected':'')+'" aria-current="'+(p.id===K.focus)+'" data-person="'+p.id+'">'+face(p)+
@@ -56,7 +56,7 @@
     const current=K.side?short(person(K.side)):'Вся семья';
     const title=K.focus!==f.home||K.side||K.located||K.explicitFocus?short(person(K.focus)):f.title;
     q('#treeTitle').textContent=people?(K.side?current:'Люди'):title;
-    q('#counts').innerHTML='<span>'+count(scope.generations,'поколение','поколения','поколений')+'</span><b></b><span>'+count(countPeople((people&&!K.side?f.people:scope.record).filter(p=>!p.candidateFor)),'человек','человека','человек')+(scope.record.some(p=>p.candidateFor)?' · '+scope.record.filter(p=>p.candidateFor).length+' для сверки':'')+'</span>';
+    q('#counts').innerHTML='<span>'+count(scope.generations,'поколение','поколения','поколений')+'</span><b></b><span>'+count(countPeople((people&&!K.side?f.people:scope.record).filter(p=>!p.candidateFor&&!p.researchOnly)),'человек','человека','человек')+(scope.record.some(p=>p.candidateFor)?' · '+scope.record.filter(p=>p.candidateFor).length+' для сверки':'')+'</span>';
     q('span',viewButton).textContent=current;
     viewButton.setAttribute('aria-label','Фильтры · '+current);
     viewButton.classList.toggle('filtered',!!K.side);
